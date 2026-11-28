@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T07:44:19+00:00",
+ "generated_at": "2026-11-28T19:58:54+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 423,
+  "candidates_seen_30d": 424,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -87,10 +87,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 13,
+   "items_7d": 11,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 159.6
+   "score": 136.8
   },
   {
    "domain": "hubspot.com",
@@ -106,10 +106,10 @@
    "robots": "허용",
    "feed": "https://hubspot.com/feed/",
    "has_dates": true,
-   "items_7d": 2,
+   "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 37.2
+   "score": 24.8
   },
   {
    "domain": "whatsapp.com",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 11
+   "spacex_items": 10
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 21
+   "spacex_items": 18
   },
   {
    "name": "Federal Register SpaceX",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Light Reading",
@@ -412,7 +412,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 35,
+   "items": 34,
    "spacex_items": 1
   },
   {
@@ -443,7 +443,7 @@
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Crunchbase News",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 39
   }
  ],
  "blocked_cited": {
-  "twitter.com": 43,
+  "twitter.com": 45,
   "x.com": 41,
   "reddit.com": 13,
-  "t.co": 12,
+  "t.co": 13,
   "google.com": 9,
-  "fcc.gov": 4,
-  "bloomberg.com": 4,
-  "reuters.com": 4,
+  "cnbc.com": 6,
+  "reuters.com": 6,
+  "bloomberg.com": 5,
   "arstechnica.com": 3,
-  "cnbc.com": 3
+  "theguardian.com": 3
  },
  "stats": {
-  "requests": 161,
+  "requests": 159,
   "blocked_skipped": 0,
   "robots_denied": 2,
-  "errors": 10,
+  "errors": 8,
   "blocked_contacted": 0
  }
 }
