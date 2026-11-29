@@ -1,8 +1,35 @@
 {
- "generated_at": "2026-11-28T19:58:54+00:00",
- "count_48h": 21,
- "new_this_run": 6,
+ "generated_at": "2026-11-29T07:23:02+00:00",
+ "count_48h": 20,
+ "new_this_run": 2,
  "items": [
+  {
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-11-28T22:28+00:00",
+   "topics": [
+    "국방",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-11-28T21:44+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
@@ -241,46 +268,6 @@
    "published": "2026-11-27T08:58+00:00",
    "topics": [
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Problems over SpaceX’s Louisiana plans",
-   "url": "https://www.advanced-television.com/2026/11/27/problems-over-spacexs-louisiana-plans/",
-   "domains": [
-    "advanced-television.com"
-   ],
-   "published": "2026-11-27T04:32+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-   "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-11-26T22:40+00:00",
-   "topics": [
-    "정부·규제",
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink offers 50% off Residential service in Canada and U.S. for Black Friday",
-   "url": "https://driveteslacanada.ca/news/starlink-black-friday-50-off-residential-canada/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-black-friday-50-off-residential-canada",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-26T20:58+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1
