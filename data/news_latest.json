@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T20:29:12+00:00",
- "count_48h": 14,
- "new_this_run": 5,
+ "generated_at": "2026-11-30T08:15:35+00:00",
+ "count_48h": 16,
+ "new_this_run": 3,
  "items": [
   {
    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
@@ -17,6 +17,19 @@
    "score": 3
   },
   {
+   "title": "Starlink Limits Force Ukraine to Fight with the Brakes On",
+   "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-11-29T21:24+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
    "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
    "domains": [
@@ -26,6 +39,32 @@
    "topics": [
     "국방",
     "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Users note quirks and flaws in the FSD v15 Tesla Reality View",
+   "url": "https://www.teslaoracle.com/2026/11/29/users-note-quirks-and-flaws-in-the-fsd-v15-tesla-reality-view/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-11-29T19:19+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What’s Happening in Space Policy November 29-December 5, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-11-29T18:38+00:00",
+   "topics": [
+    "기타"
    ],
    "official": false,
    "score": 1
@@ -175,19 +214,6 @@
     "정부·규제",
     "AI·xAI",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The ESO is Deeply Concerned About Space Data Centers, and the Rest of Us Should Be Too",
-   "url": "https://www.universetoday.com/articles/the-eso-is-deeply-concerned-about-space-data-centers-and-the-rest-of-us-should-be-too",
-   "domains": [
-    "universetoday.com"
-   ],
-   "published": "2026-11-27T22:51+00:00",
-   "topics": [
-    "AI·xAI"
    ],
    "official": false,
    "score": 1
