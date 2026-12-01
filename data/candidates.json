@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-11-30T08:15:35+00:00",
+ "generated_at": "2026-12-01T01:58:34+00:00",
  "signals": {
-  "candidates_passed": 0,
-  "candidates_seen_30d": 429,
+  "candidates_passed": 1,
+  "candidates_seen_30d": 436,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
    "GDELT Starlink",
    "Orbital Today",
-   "Spaceflight Insider",
    "Telecompetitor",
    "US Space Force",
    "VentureBeat"
@@ -18,33 +17,33 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 84,
+   "citations": 88,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5mac.com/",
    "titles": [
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
-    "SpaceX could announce $1.5 trillion Tesla merger in December: report"
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
    ],
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
    "items_7d": 100,
-   "kw_ratio": 0.0,
-   "verdict": "부분(SpaceX 글 없음)",
-   "score": 1696.8
+   "kw_ratio": 0.01,
+   "verdict": "기계 시험 통과(본문·신뢰도는 봇이 확인)",
+   "score": 1866.48
   },
   {
    "domain": "9to5google.com",
-   "citations": 63,
+   "citations": 66,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5google.com/",
    "titles": [
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
-    "SpaceX could announce $1.5 trillion Tesla merger in December: report"
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
    ],
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
@@ -52,18 +51,18 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1272.6
+   "score": 1333.2
   },
   {
    "domain": "9to5toys.com",
-   "citations": 63,
+   "citations": 66,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5toys.com/",
    "titles": [
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
-    "SpaceX could announce $1.5 trillion Tesla merger in December: report"
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
    ],
    "robots": "허용",
    "feed": "https://9to5toys.com/feed/",
@@ -71,57 +70,38 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 642.6
+   "score": 673.2
   },
   {
    "domain": "dronedj.com",
-   "citations": 63,
+   "citations": 66,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://dronedj.com",
    "titles": [
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
-    "SpaceX could announce $1.5 trillion Tesla merger in December: report"
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
    ],
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 8,
+   "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 113.4
-  },
-  {
-   "domain": "hubspot.com",
-   "citations": 63,
-   "cited_by": [
-    "Broadband Breakfast"
-   ],
-   "sample": "https://payments-na1.hubspot.com/payments/7TyXGqH4bm?referrer=PAYMENT_LINK&ref=broadbandbreakfast.com",
-   "titles": [
-    "Privacy Group EPIC Contends No President or Agency Can Erase State AI Laws",
-    "FCC Approves SpaceX to Launch 1 Million Orbital Data Centers"
-   ],
-   "robots": "허용",
-   "feed": "https://hubspot.com/feed/",
-   "has_dates": true,
-   "items_7d": 1,
-   "kw_ratio": 0.0,
-   "verdict": "부분(SpaceX 글 없음)",
-   "score": 25.2
+   "score": 132.0
   },
   {
    "domain": "whatsapp.com",
-   "citations": 204,
+   "citations": 211,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "Ukraine defense-tech markeplace coordinator/investor Brave1: Remove Starlink geo-fencing a",
-    "Users note quirks and flaws in the FSD v15 Tesla Reality View"
+    "Users note quirks and flaws in the FSD v15 Tesla Reality View",
+    "Tesla expands Dallas, TX, Robotaxi geofence by 83% just days after Cybercab launch, watch "
    ],
    "robots": "허용",
    "feed": "",
@@ -129,18 +109,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 20.4
+   "score": 21.1
   },
   {
    "domain": "futureplc.com",
-   "citations": 84,
+   "citations": 87,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-    "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets"
+    "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1:",
+    "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -148,39 +128,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 16.8
-  },
-  {
-   "domain": "addtoany.com",
-   "citations": 128,
-   "cited_by": [
-    "Advanced Television",
-    "Data Center Dynamics",
-    "SpacePolicyOnline"
-   ],
-   "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
-   "titles": [
-    "Problems over SpaceX’s Louisiana plans",
-    "What’s Happening in Space Policy November 29-December 5, 2026"
-   ],
-   "robots": "허용",
-   "feed": "",
-   "has_dates": false,
-   "items_7d": 0,
-   "kw_ratio": 0.0,
-   "verdict": "부분(피드 없음)",
-   "score": 12.8
+   "score": 17.4
   },
   {
    "domain": "future-advertising.com",
-   "citations": 63,
+   "citations": 66,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-    "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets"
+    "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1:",
+    "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -188,11 +147,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 12.6
+   "score": 13.2
   },
   {
    "domain": "informatechtarget.com",
-   "citations": 63,
+   "citations": 66,
    "cited_by": [
     "Light Reading"
    ],
@@ -207,7 +166,47 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 12.6
+   "score": 13.2
+  },
+  {
+   "domain": "addtoany.com",
+   "citations": 131,
+   "cited_by": [
+    "Advanced Television",
+    "Data Center Dynamics",
+    "SpacePolicyOnline"
+   ],
+   "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
+   "titles": [
+    "What’s Happening in Space Policy November 29-December 5, 2026",
+    "FCC Approves Elon Musk’s One Million Orbital Data Centers"
+   ],
+   "robots": "허용",
+   "feed": "",
+   "has_dates": false,
+   "items_7d": 0,
+   "kw_ratio": 0.0,
+   "verdict": "부분(피드 없음)",
+   "score": 13.1
+  },
+  {
+   "domain": "apple.news",
+   "citations": 66,
+   "cited_by": [
+    "Electrek SpaceX"
+   ],
+   "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
+   "titles": [
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+   ],
+   "robots": "허용",
+   "feed": "",
+   "has_dates": false,
+   "items_7d": 0,
+   "kw_ratio": 0.0,
+   "verdict": "부분(피드 없음)",
+   "score": 6.6
   }
  ],
  "seeds": [
@@ -226,8 +225,8 @@
   {
    "name": "Electrek SpaceX",
    "result": "성공",
-   "items": 80,
-   "spacex_items": 74
+   "items": 81,
+   "spacex_items": 75
   },
   {
    "name": "CBS News Technology",
@@ -239,19 +238,19 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 8
+   "spacex_items": 7
   },
   {
    "name": "Advanced Television",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 12
+   "spacex_items": 9
   },
   {
    "name": "Federal Register SpaceX",
@@ -287,7 +286,7 @@
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Universe Today",
@@ -299,7 +298,7 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "European Spaceflight",
@@ -311,11 +310,11 @@
    "name": "Space Intel Report",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -323,11 +322,11 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Spaceflight Insider",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "성공",
    "items": 0,
    "spacex_items": 0
   },
@@ -345,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,7 +364,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 1
+   "spacex_items": 3
   },
   {
    "name": "Light Reading",
@@ -383,7 +382,7 @@
    "name": "Fierce Network",
    "result": "성공",
    "items": 25,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Breaking Defense",
@@ -401,7 +400,7 @@
    "name": "Air & Space Forces",
    "result": "성공",
    "items": 9,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Defense News",
@@ -412,14 +411,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 32,
-   "spacex_items": 1
+   "items": 25,
+   "spacex_items": 0
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Tesla Oracle",
@@ -429,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -437,7 +436,7 @@
    "name": "The Decoder",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Data Center Dynamics",
@@ -453,13 +452,13 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: URLError",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 14
+   "spacex_items": 17
   }
  ],
  "blocked_cited": {
-  "x.com": 46,
-  "twitter.com": 40,
-  "t.co": 15,
-  "reddit.com": 12,
+  "twitter.com": 44,
+  "x.com": 42,
+  "reddit.com": 13,
+  "t.co": 12,
   "google.com": 9,
   "cnbc.com": 7,
-  "washingtonpost.com": 4,
+  "washingtonpost.com": 5,
   "bloomberg.com": 4,
-  "yahoo.com": 3,
-  "fcc.gov": 2
+  "fcc.gov": 3,
+  "yahoo.com": 2
  },
  "stats": {
-  "requests": 161,
+  "requests": 174,
   "blocked_skipped": 0,
-  "robots_denied": 2,
-  "errors": 8,
+  "robots_denied": 5,
+  "errors": 10,
   "blocked_contacted": 0
  }
 }

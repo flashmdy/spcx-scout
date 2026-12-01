@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T08:15:35+00:00",
- "count_48h": 16,
- "new_this_run": 3,
+ "generated_at": "2026-12-01T01:58:34+00:00",
+ "count_48h": 28,
+ "new_this_run": 20,
  "items": [
   {
    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
@@ -15,6 +15,269 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Space Force Wants More SATCOM Providers in Vendor Pool",
+   "url": "https://www.airandspaceforces.com/space-force-wants-more-satcom-providers-in-vendor-pool/",
+   "domains": [
+    "airandspaceforces.com"
+   ],
+   "published": "2026-12-01T00:20+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Cursor is now Grok Build after SpaceX’s US$60 billion acquisition",
+   "url": "https://driveteslacanada.ca/news/cursor-now-grok-build/?utm_source=rss&utm_medium=rss&utm_campaign=cursor-now-grok-build",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-11-30T23:14+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-11-30T23:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Kepler Raises $430M for Space Data Relay Infrastructure",
+   "url": "https://www.satellitetoday.com/finance/2026/11/30/kepler-raises-430m-for-space-data-relay-infrastructure/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-11-30T21:23+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-11-30T21:17+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Bojack Horseman Predicting SpaceXAI-Tesla Mega-Merger",
+   "url": "https://bojackhorseman.fandom.com/wiki/AOL-Time-Warner-Pepsico-Viacom-Halliburton-Skynet-Toyota-Trader-Joe%27s",
+   "domains": [
+    "fandom.com"
+   ],
+   "published": "2026-11-30T20:52+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Fire Chiefs Reverse Opposition to NextNav Proposal, Urge FCC to Continue Review",
+   "url": "https://broadbandbreakfast.com/fire-chiefs-reverse-opposition-to-nextnav-proposal-urge-fcc-to-continue-review/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-11-30T20:13+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "published": "2026-11-30T20:00+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+   "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-11-30T19:31+00:00",
+   "topics": [
+    "국방",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX’s Colossus 2 gains nearly 1 GW of additional power with new grid connection",
+   "url": "https://driveteslacanada.ca/news/spacex-colossus-2-tva-grid-memphis/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-colossus-2-tva-grid-memphis",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-11-30T18:01+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX denies report Iran used Starlink to attack U.S. forces",
+   "url": "https://www.upi.com/Top_News/US/2026/11/30/SpaceX-denies-Washington-Post-Starlink-Iran-attack/7651796015974/",
+   "domains": [
+    "upi.com"
+   ],
+   "published": "2026-11-30T17:36+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Iran hints at use of Starlink in war, despite SpaceX denial",
+   "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
+   "domains": [
+    "cbsnews.com"
+   ],
+   "published": "2026-11-30T11:46-05:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-11-30T16:01+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Canada's Kepler raises $430M for the only commercial space relay besides SpaceX",
+   "url": "https://betakit.com/keplers-430-million-usd-series-d-launches-canadian-space-tech-into-a-new-orbit/",
+   "domains": [
+    "betakit.com"
+   ],
+   "published": "2026-11-30T15:38+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Accuses Washington Post of Publishing ‘Patently False’ Story about Iran’s Use of Starlink to Kill Americans in the Gulf",
+   "url": "https://broadbandbreakfast.com/spacex-accuses-washington-post-of-publishing-patently-false-story-about-irans-use-of-starlink-to-kill-americans-in-the-gulf/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-11-30T15:34+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+   "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+   "domains": [
+    "electrek.co"
+   ],
+   "published": "2026-11-30T14:42+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX denies Iran's claim it used Starlink to attack U.S. forces",
+   "url": "https://www.cbsnews.com/video/spacex-denies-irans-claim-it-used-starlink-to-attack-us-forces/",
+   "domains": [
+    "cbsnews.com"
+   ],
+   "published": "2026-11-30T08:30-05:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+   "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-11-30T13:25+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
+   "url": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-11-30T12:22+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC chief makes bold SpaceX prediction after historic approval",
+   "url": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-11-30T08:20+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Starlink Limits Force Ukraine to Fight with the Brakes On",
@@ -104,115 +367,6 @@
    ],
    "published": "2026-11-29T11:00+00:00",
    "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Iran reportedly used Starlink in military operations against U.S.",
-   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-11-28T22:28+00:00",
-   "topics": [
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-11-28T21:44+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-11-28T19:17+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Google wants more of SpaceX, reveals Elon Musk",
-   "url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-11-28T18:52+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX to launch a million satellites but their environmental impact isn't known",
-   "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-   "domains": [
-    "theconversation.com"
-   ],
-   "published": "2026-11-28T18:02+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla Cybercabs spotted headed to Florida ahead of possible launch",
-   "url": "https://driveteslacanada.ca/news/tesla-cybercabs-spotted-on-trucks-in-florida/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-cybercabs-spotted-on-trucks-in-florida",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-28T17:25+00:00",
-   "topics": [
-    "발사·Starship",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-11-28T14:05+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AAS on FCC Approval of SpaceX's Orbital Data Center System",
-   "url": "https://aas.org/press/spacex-data-center-fcc-approval",
-   "domains": [
-    "aas.org"
-   ],
-   "published": "2026-11-28T08:26+00:00",
-   "topics": [
-    "정부·규제",
-    "AI·xAI",
     "발사·Starship"
    ],
    "official": false,
