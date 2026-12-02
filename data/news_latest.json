@@ -1,20 +1,274 @@
 {
- "generated_at": "2026-12-01T01:58:34+00:00",
- "count_48h": 28,
+ "generated_at": "2026-12-02T02:20:53+00:00",
+ "count_48h": 40,
  "new_this_run": 20,
  "items": [
   {
-   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
+   "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
    "domains": [
-    "nasa.gov"
+    "satellitetoday.com"
    ],
-   "published": "2026-11-29T20:17+00:00",
+   "published": "2026-12-01T22:06+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-01T21:00+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-01T20:16+00:00",
+   "topics": [
+    "정부·규제",
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-01T20:00+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
+   "url": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-01T19:04+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC OKs SpaceX Data Center Plan",
+   "url": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-01T18:45+00:00",
+   "topics": [
+    "정부·규제",
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Thune Might Package Danielle Thumann Severs with Dozens of Trump Nominees, Perhaps This Week",
+   "url": "https://broadbandbreakfast.com/thune-might-package-danielle-thumann-severs-with-dozens-of-trump-nominees-perhaps-this-week/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-01T16:52+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-01T16:45+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NVIDIA and SpaceX unveil Kyber Galaxy for orbital data centres",
+   "url": "https://driveteslacanada.ca/news/nvidia-spacex-kyber-galaxy-orbital-data-centres/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-spacex-kyber-galaxy-orbital-data-centres",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-01T15:59+00:00",
    "topics": [
     "발사·Starship"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starship V3 build and test timelines point toward rapid cadence",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-01T15:44+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia, SpaceX team on 'Space Computing' platform",
+   "url": "https://www.lightreading.com/satellite/nvidia-spacex-team-on-space-computing-platform",
+   "domains": [
+    "lightreading.com"
+   ],
+   "published": "2026-12-01T15:38+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Kimbal Musk Reveals Size of Tesla’s Austin and Dallas Robotaxi Fleets",
+   "url": "https://driveteslacanada.ca/news/kimbal-musk-robotaxi-austin-dallas/?utm_source=rss&utm_medium=rss&utm_campaign=kimbal-musk-robotaxi-austin-dallas",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-01T15:25+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
+   "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/",
+   "domains": [
+    "europeanspaceflight.com"
+   ],
+   "published": "2026-12-01T13:22+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Exclusive: General Galactic Launches First In-Space Mission",
+   "url": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-01T13:18+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-01T13:00+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink: Mini X",
+   "url": "https://starlink.com/specifications/8",
+   "domains": [
+    "starlink.com"
+   ],
+   "published": "2026-12-01T12:39+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "published": "2026-12-01T12:31+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla opens Semi Megachargers in Texas, Illinois, and North Carolina, delivers 50 trucks to HMD Trucking",
+   "url": "https://www.teslaoracle.com/2026/12/01/tesla-opens-semi-megachargers-in-texas-illinois-and-north-carolina-delivers-50-trucks-to-hmd-trucking/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-01T12:13+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+   "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-01T12:00+00:00",
+   "topics": [
+    "금융·IPO",
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
+   "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-01T06:31+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Space Force Wants More SATCOM Providers in Vendor Pool",
@@ -275,99 +529,6 @@
    "published": "2026-11-30T08:20+00:00",
    "topics": [
     "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink Limits Force Ukraine to Fight with the Brakes On",
-   "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605",
-   "domains": [
-    "wsj.com"
-   ],
-   "published": "2026-11-29T21:24+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-11-29T19:46+00:00",
-   "topics": [
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Users note quirks and flaws in the FSD v15 Tesla Reality View",
-   "url": "https://www.teslaoracle.com/2026/11/29/users-note-quirks-and-flaws-in-the-fsd-v15-tesla-reality-view/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-11-29T19:19+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What’s Happening in Space Policy November 29-December 5, 2026",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
-   "domains": [
-    "spacepolicyonline.com"
-   ],
-   "published": "2026-11-29T18:38+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX and Pentagon push back against report on Iranian Starlink use",
-   "url": "https://driveteslacanada.ca/spacex/spacex-washington-post-iran-starlink/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-washington-post-iran-starlink",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-29T18:10+00:00",
-   "topics": [
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Drive Tesla Download: Top Stories for November 23-29",
-   "url": "https://driveteslacanada.ca/news/drive-tesla-download-top-stories-for-november-23-29/?utm_source=rss&utm_medium=rss&utm_campaign=drive-tesla-download-top-stories-for-november-23-29",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-29T16:14+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-11-29T11:00+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
