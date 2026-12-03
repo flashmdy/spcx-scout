@@ -1,8 +1,341 @@
 {
- "generated_at": "2026-12-02T02:20:53+00:00",
- "count_48h": 40,
- "new_this_run": 20,
+ "generated_at": "2026-12-03T07:12:31+00:00",
+ "count_48h": 44,
+ "new_this_run": 25,
  "items": [
+  {
+   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-02T20:22+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "Leaked release notes suggest that Tesla FSD/TAD v14.3.13 is coming to Europe soon",
+   "url": "https://www.teslaoracle.com/2026/12/02/leaked-release-notes-suggest-that-fsd-tad-v14-3-13-is-coming-to-europe-soon/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-03T06:59+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC approves Musk's plan to send a million SpaceX data satellites into space",
+   "url": "https://www.bbc.com/news/articles/cwp836l8n1jgo",
+   "domains": [
+    "bbc.com"
+   ],
+   "published": "2026-12-03T02:37+00:00",
+   "topics": [
+    "정부·규제",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink to Deorbit About 1k Satellites Under New Safety Rule",
+   "url": "https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/",
+   "domains": [
+    "teslanorth.com"
+   ],
+   "published": "2026-12-03T02:29+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-02T22:06+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "AT&T to FCC: Take a Close Look at SpaceX-Grain Deal",
+   "url": "https://broadbandbreakfast.com/at-t-to-fcc-take-a-close-look-at-spacex-grain-deal/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-02T21:55+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+   "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+   "domains": [
+    "electrek.co"
+   ],
+   "published": "2026-12-02T20:11+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Astronomers Warn SpaceX's Orbital Data Centers Could Threaten Night Sky",
+   "url": "https://broadbandbreakfast.com/astronomers-warn-spacexs-orbital-data-centers-could-threaten-night-sky/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-02T18:57+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-02T18:03+00:00",
+   "topics": [
+    "발사·Starship",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+   "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-02T18:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Contested Skies: The Push to Build Drone Satcom for a New Era of Conflict",
+   "url": "https://www.satellitetoday.com/technology/2026/12/02/contested-skies-the-push-to-build-drone-satcom-for-a-new-era-of-conflict/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-02T16:55+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "10 Tech Trends That Will Impact the Space and Satellite Industry in 2027",
+   "url": "https://www.satellitetoday.com/technology/2026/12/02/10-tech-trends-that-will-impact-the-space-and-satellite-industry-in-2027/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-02T16:55+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Deciphering the D2D Market After the Spectrum Gold Rush of 2026",
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-02T16:54+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What Goes Up: Re-entry Issues in Low Earth Orbit",
+   "url": "https://www.satellitetoday.com/opinion/2026/12/02/what-goes-up-re-entry-issues-in-low-earth-orbit/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-02T16:53+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Drones, D2D, and the Tech That’s Shaping 2027",
+   "url": "https://www.satellitetoday.com/magazine/2026/12/02/drones-d2d-and-the-tech-thats-shaping-2027/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-02T16:52+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia Launches Vera Rubin Space Computing Platform in Partnership with SpaceX",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "domains": [
+    "nvidia.com"
+   ],
+   "published": "2026-12-02T16:23+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Veterans call for protecting public lands amid data center push",
+   "url": "https://www.defensenews.com/veterans/2026/12/02/veterans-call-for-protecting-public-lands-amid-data-center-push/",
+   "domains": [
+    "defensenews.com"
+   ],
+   "published": "2026-12-02T16:14+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink to Proactively Deorbit About 1,000 Satellites to Improve Safety",
+   "url": "https://driveteslacanada.ca/news/starlink-deorbit-1000-satellites/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-deorbit-1000-satellites",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-02T15:58+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "domains": [
+    "nextplatform.com"
+   ],
+   "published": "2026-12-02T15:41+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Sen. Ben Ray Luján, But No One Else, Keeps Bashing Trump’s FCC Pick as a Liar",
+   "url": "https://broadbandbreakfast.com/sen-ben-ray-lujan-but-no-one-else-keeps-bashing-trumps-fcc-pick-as-a-liar/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-02T14:24+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "EU ministers agree Starlink may bid for only third of satellite band for phones",
+   "url": "https://maccus.fr/en/eu-satellite-band-starlink/",
+   "domains": [
+    "maccus.fr"
+   ],
+   "published": "2026-12-02T13:52+00:00",
+   "topics": [
+    "정부·규제",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Europe-wide Tesla FSD/Assisted Driving (TAD) approval expected in TCMV’s December meeting",
+   "url": "https://www.teslaoracle.com/2026/12/02/europe-wide-tesla-fsd-assisted-driving-tad-approval-expected-in-tcmvs-december-meeting/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-02T13:30+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
+   "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-02T12:04+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX is planning to launch $19B of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-02T11:10+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Meridian Space UK Wins its First ESA Contract",
+   "url": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-02T06:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
    "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
@@ -199,336 +532,6 @@
    "topics": [
     "Starlink·통신",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink: Mini X",
-   "url": "https://starlink.com/specifications/8",
-   "domains": [
-    "starlink.com"
-   ],
-   "published": "2026-12-01T12:39+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "published": "2026-12-01T12:31+00:00",
-   "topics": [
-    "AI·xAI",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla opens Semi Megachargers in Texas, Illinois, and North Carolina, delivers 50 trucks to HMD Trucking",
-   "url": "https://www.teslaoracle.com/2026/12/01/tesla-opens-semi-megachargers-in-texas-illinois-and-north-carolina-delivers-50-trucks-to-hmd-trucking/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-01T12:13+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
-   "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-01T12:00+00:00",
-   "topics": [
-    "금융·IPO",
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
-   "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-01T06:31+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Space Force Wants More SATCOM Providers in Vendor Pool",
-   "url": "https://www.airandspaceforces.com/space-force-wants-more-satcom-providers-in-vendor-pool/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-01T00:20+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Cursor is now Grok Build after SpaceX’s US$60 billion acquisition",
-   "url": "https://driveteslacanada.ca/news/cursor-now-grok-build/?utm_source=rss&utm_medium=rss&utm_campaign=cursor-now-grok-build",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-30T23:14+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-11-30T23:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Kepler Raises $430M for Space Data Relay Infrastructure",
-   "url": "https://www.satellitetoday.com/finance/2026/11/30/kepler-raises-430m-for-space-data-relay-infrastructure/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-11-30T21:23+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-11-30T21:17+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Bojack Horseman Predicting SpaceXAI-Tesla Mega-Merger",
-   "url": "https://bojackhorseman.fandom.com/wiki/AOL-Time-Warner-Pepsico-Viacom-Halliburton-Skynet-Toyota-Trader-Joe%27s",
-   "domains": [
-    "fandom.com"
-   ],
-   "published": "2026-11-30T20:52+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Fire Chiefs Reverse Opposition to NextNav Proposal, Urge FCC to Continue Review",
-   "url": "https://broadbandbreakfast.com/fire-chiefs-reverse-opposition-to-nextnav-proposal-urge-fcc-to-continue-review/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-11-30T20:13+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "published": "2026-11-30T20:00+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
-   "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-11-30T19:31+00:00",
-   "topics": [
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX’s Colossus 2 gains nearly 1 GW of additional power with new grid connection",
-   "url": "https://driveteslacanada.ca/news/spacex-colossus-2-tva-grid-memphis/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-colossus-2-tva-grid-memphis",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-11-30T18:01+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX denies report Iran used Starlink to attack U.S. forces",
-   "url": "https://www.upi.com/Top_News/US/2026/11/30/SpaceX-denies-Washington-Post-Starlink-Iran-attack/7651796015974/",
-   "domains": [
-    "upi.com"
-   ],
-   "published": "2026-11-30T17:36+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Iran hints at use of Starlink in war, despite SpaceX denial",
-   "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
-   "domains": [
-    "cbsnews.com"
-   ],
-   "published": "2026-11-30T11:46-05:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-11-30T16:01+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Canada's Kepler raises $430M for the only commercial space relay besides SpaceX",
-   "url": "https://betakit.com/keplers-430-million-usd-series-d-launches-canadian-space-tech-into-a-new-orbit/",
-   "domains": [
-    "betakit.com"
-   ],
-   "published": "2026-11-30T15:38+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Accuses Washington Post of Publishing ‘Patently False’ Story about Iran’s Use of Starlink to Kill Americans in the Gulf",
-   "url": "https://broadbandbreakfast.com/spacex-accuses-washington-post-of-publishing-patently-false-story-about-irans-use-of-starlink-to-kill-americans-in-the-gulf/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-11-30T15:34+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-   "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-11-30T14:42+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX denies Iran's claim it used Starlink to attack U.S. forces",
-   "url": "https://www.cbsnews.com/video/spacex-denies-irans-claim-it-used-starlink-to-attack-us-forces/",
-   "domains": [
-    "cbsnews.com"
-   ],
-   "published": "2026-11-30T08:30-05:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-   "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7",
-   "domains": [
-    "wsj.com"
-   ],
-   "published": "2026-11-30T13:25+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
-   "url": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-11-30T12:22+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC chief makes bold SpaceX prediction after historic approval",
-   "url": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-11-30T08:20+00:00",
-   "topics": [
-    "정부·규제"
    ],
    "official": false,
    "score": 1

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T02:20:53+00:00",
+ "generated_at": "2026-12-03T07:12:31+00:00",
  "signals": {
   "candidates_passed": 1,
-  "candidates_seen_30d": 447,
+  "candidates_seen_30d": 460,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -17,14 +17,14 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 92,
+   "citations": 96,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5mac.com/",
    "titles": [
-    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+    "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January"
    ],
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
@@ -32,18 +32,18 @@
    "items_7d": 100,
    "kw_ratio": 0.01,
    "verdict": "기계 시험 통과(본문·신뢰도는 봇이 확인)",
-   "score": 1951.32
+   "score": 2036.16
   },
   {
    "domain": "9to5google.com",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5google.com/",
    "titles": [
-    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+    "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January"
    ],
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
@@ -51,18 +51,18 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1393.8
+   "score": 1454.4
   },
   {
    "domain": "9to5toys.com",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://9to5toys.com/",
    "titles": [
-    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+    "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January"
    ],
    "robots": "허용",
    "feed": "https://9to5toys.com/feed/",
@@ -70,38 +70,38 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 703.8
+   "score": 734.4
   },
   {
    "domain": "dronedj.com",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://dronedj.com",
    "titles": [
-    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+    "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January"
    ],
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 11,
+   "items_7d": 10,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 165.6
+   "score": 158.4
   },
   {
    "domain": "whatsapp.com",
-   "citations": 219,
+   "citations": 227,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "Tesla opens Semi Megachargers in Texas, Illinois, and North Carolina, delivers 50 trucks t",
-    "Users note quirks and flaws in the FSD v15 Tesla Reality View"
+    "Leaked release notes suggest that Tesla FSD/TAD v14.3.13 is coming to Europe soon",
+    "Europe-wide Tesla FSD/Assisted Driving (TAD) approval expected in TCMV’s December meeting"
    ],
    "robots": "허용",
    "feed": "",
@@ -109,18 +109,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 21.9
+   "score": 22.7
   },
   {
    "domain": "futureplc.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-    "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket"
+    "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+    "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -128,18 +128,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 18.0
+   "score": 18.6
   },
   {
    "domain": "future-advertising.com",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-    "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket"
+    "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+    "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -147,11 +147,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 13.8
+   "score": 14.4
   },
   {
    "domain": "informatechtarget.com",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Light Reading"
    ],
@@ -166,11 +166,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 13.8
+   "score": 14.4
   },
   {
    "domain": "addtoany.com",
-   "citations": 135,
+   "citations": 138,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -187,18 +187,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 13.5
+   "score": 13.8
   },
   {
    "domain": "apple.news",
-   "citations": 69,
+   "citations": 72,
    "cited_by": [
     "Electrek SpaceX"
    ],
    "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
    "titles": [
-    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-    "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress"
+    "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January"
    ],
    "robots": "허용",
    "feed": "",
@@ -206,7 +206,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 6.9
+   "score": 7.2
   }
  ],
  "seeds": [
@@ -225,20 +225,20 @@
   {
    "name": "Electrek SpaceX",
    "result": "성공",
-   "items": 81,
-   "spacex_items": 75
+   "items": 82,
+   "spacex_items": 76
   },
   {
    "name": "CBS News Technology",
    "result": "성공",
    "items": 30,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 8
   },
   {
    "name": "Advanced Television",
@@ -250,7 +250,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 9
   },
   {
    "name": "Federal Register SpaceX",
@@ -261,7 +261,7 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 12,
+   "items": 14,
    "spacex_items": 0
   },
   {
@@ -286,19 +286,19 @@
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 5
+   "spacex_items": 6
   },
   {
    "name": "Universe Today",
    "result": "성공",
    "items": 20,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 5
   },
   {
    "name": "European Spaceflight",
@@ -314,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -344,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -364,13 +364,13 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 6
   },
   {
    "name": "RCR Wireless",
@@ -382,7 +382,7 @@
    "name": "Fierce Network",
    "result": "성공",
    "items": 25,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "Breaking Defense",
@@ -406,19 +406,19 @@
    "name": "Defense News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 29,
+   "items": 32,
    "spacex_items": 0
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -428,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -436,29 +436,29 @@
    "name": "The Decoder",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Crunchbase News",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 4
+   "result": "robots 거부",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -466,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 32
+   "spacex_items": 15
   }
  ],
  "blocked_cited": {
-  "twitter.com": 45,
-  "x.com": 44,
+  "x.com": 42,
+  "twitter.com": 40,
   "reddit.com": 13,
-  "t.co": 12,
+  "t.co": 11,
   "google.com": 10,
-  "cnbc.com": 7,
-  "bloomberg.com": 5,
+  "cnbc.com": 5,
+  "fcc.gov": 5,
   "washingtonpost.com": 4,
-  "fcc.gov": 4,
-  "yahoo.com": 2
+  "bloomberg.com": 3,
+  "cnn.com": 1
  },
  "stats": {
-  "requests": 175,
+  "requests": 158,
   "blocked_skipped": 0,
-  "robots_denied": 5,
-  "errors": 12,
+  "robots_denied": 3,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }
