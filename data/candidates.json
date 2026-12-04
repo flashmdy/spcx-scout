@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-12-04T07:54:41+00:00",
+ "generated_at": "2026-12-04T20:47:54+00:00",
  "signals": {
-  "candidates_passed": 1,
-  "candidates_seen_30d": 467,
+  "candidates_passed": 0,
+  "candidates_seen_30d": 470,
   "feeds_failing_3x": [
+   "Crunchbase News",
    "DoD Contracts",
    "GDELT SpaceX",
    "GDELT Starlink",
@@ -31,9 +32,9 @@
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
    "items_7d": 100,
-   "kw_ratio": 0.01,
-   "verdict": "기계 시험 통과(본문·신뢰도는 봇이 확인)",
-   "score": 2121.0
+   "kw_ratio": 0.0,
+   "verdict": "부분(SpaceX 글 없음)",
+   "score": 2020.0
   },
   {
    "domain": "9to5google.com",
@@ -87,10 +88,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 7,
+   "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 120.0
+   "score": 150.0
   },
   {
    "domain": "futureplc.com",
@@ -100,8 +101,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-    "Russia tells the UN it will no longer report its military satellites, violating a 50-year "
+    "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit fro",
+    "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -119,8 +120,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-    "Russia tells the UN it will no longer report its military satellites, violating a 50-year "
+    "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit fro",
+    "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -233,13 +234,13 @@
    "name": "CBS News Technology",
    "result": "성공",
    "items": 30,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 10
   },
   {
    "name": "Advanced Television",
@@ -251,7 +252,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 12
+   "spacex_items": 13
   },
   {
    "name": "Federal Register SpaceX",
@@ -267,9 +268,9 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 7
   },
   {
    "name": "Spaceflight Now",
@@ -287,7 +288,7 @@
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "Universe Today",
@@ -299,7 +300,7 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 4
   },
   {
    "name": "European Spaceflight",
@@ -323,7 +324,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Spaceflight Insider",
@@ -365,7 +366,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -381,9 +382,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 25,
+   "spacex_items": 4
   },
   {
    "name": "Breaking Defense",
@@ -419,7 +420,7 @@
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 0
   },
   {
    "name": "Tesla Oracle",
@@ -467,26 +468,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 25
+   "spacex_items": 36
   }
  ],
  "blocked_cited": {
-  "x.com": 35,
-  "twitter.com": 33,
+  "twitter.com": 38,
+  "x.com": 36,
   "reddit.com": 11,
+  "t.co": 11,
   "google.com": 10,
-  "t.co": 8,
-  "cnbc.com": 7,
-  "yahoo.com": 5,
-  "bloomberg.com": 3,
-  "washingtonpost.com": 3,
-  "reuters.com": 3
+  "cnbc.com": 6,
+  "bloomberg.com": 5,
+  "reuters.com": 4,
+  "yahoo.com": 4,
+  "washingtonpost.com": 3
  },
  "stats": {
-  "requests": 150,
+  "requests": 152,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 12,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }

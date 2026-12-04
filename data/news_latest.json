@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T07:54:41+00:00",
- "count_48h": 46,
- "new_this_run": 22,
+ "generated_at": "2026-12-04T20:47:54+00:00",
+ "count_48h": 34,
+ "new_this_run": 7,
  "items": [
   {
    "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
@@ -17,17 +17,82 @@
    "score": 3
   },
   {
-   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "title": "Nationalize SpaceX",
+   "url": "https://www.profgmedia.com/p/nationalize-spacex",
    "domains": [
-    "nasa.gov"
+    "profgmedia.com"
    ],
-   "published": "2026-12-02T20:22+00:00",
+   "published": "2026-12-04T20:34+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
+   "url": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-04T18:17+00:00",
    "topics": [
     "발사·Starship"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+   "url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-04T18:01+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "MDA CHORUS radar satellites launch on SpaceX Falcon 9",
+   "url": "https://spaceq.ca/mda-chorus-radar-satellites-launch-falcon-9/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-04T16:13+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Cable One Asks Judge to Make CoBank Post a $480 Million Bond if TRO Stays in Place",
+   "url": "https://broadbandbreakfast.com/cable-one-asks-judge-to-make-cobank-post-a-480-million-bond-if-tro-stays-in-place/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-04T16:01+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-04T13:41+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
@@ -154,6 +219,19 @@
     "satellitetoday.com"
    ],
    "published": "2026-12-03T21:07+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-03T21:01+00:00",
    "topics": [
     "기타"
    ],
@@ -368,166 +446,6 @@
    "published": "2026-12-02T21:55+00:00",
    "topics": [
     "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
-   "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-02T20:11+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Astronomers Warn SpaceX's Orbital Data Centers Could Threaten Night Sky",
-   "url": "https://broadbandbreakfast.com/astronomers-warn-spacexs-orbital-data-centers-could-threaten-night-sky/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-02T18:57+00:00",
-   "topics": [
-    "AI·xAI",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
-   "url": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-02T18:03+00:00",
-   "topics": [
-    "발사·Starship",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
-   "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-02T18:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Contested Skies: The Push to Build Drone Satcom for a New Era of Conflict",
-   "url": "https://www.satellitetoday.com/technology/2026/12/02/contested-skies-the-push-to-build-drone-satcom-for-a-new-era-of-conflict/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-02T16:55+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "10 Tech Trends That Will Impact the Space and Satellite Industry in 2027",
-   "url": "https://www.satellitetoday.com/technology/2026/12/02/10-tech-trends-that-will-impact-the-space-and-satellite-industry-in-2027/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-02T16:55+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Deciphering the D2D Market After the Spectrum Gold Rush of 2026",
-   "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-02T16:54+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What Goes Up: Re-entry Issues in Low Earth Orbit",
-   "url": "https://www.satellitetoday.com/opinion/2026/12/02/what-goes-up-re-entry-issues-in-low-earth-orbit/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-02T16:53+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Drones, D2D, and the Tech That’s Shaping 2027",
-   "url": "https://www.satellitetoday.com/magazine/2026/12/02/drones-d2d-and-the-tech-thats-shaping-2027/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-02T16:52+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nvidia Launches Vera Rubin Space Computing Platform in Partnership with SpaceX",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-   "domains": [
-    "nvidia.com"
-   ],
-   "published": "2026-12-02T16:23+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Veterans call for protecting public lands amid data center push",
-   "url": "https://www.defensenews.com/veterans/2026/12/02/veterans-call-for-protecting-public-lands-amid-data-center-push/",
-   "domains": [
-    "defensenews.com"
-   ],
-   "published": "2026-12-02T16:14+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink to Proactively Deorbit About 1,000 Satellites to Improve Safety",
-   "url": "https://driveteslacanada.ca/news/starlink-deorbit-1000-satellites/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-deorbit-1000-satellites",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-02T15:58+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
