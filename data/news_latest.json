@@ -1,8 +1,35 @@
 {
- "generated_at": "2026-12-05T07:41:31+00:00",
- "count_48h": 31,
- "new_this_run": 5,
+ "generated_at": "2026-12-05T20:27:18+00:00",
+ "count_48h": 24,
+ "new_this_run": 2,
  "items": [
+  {
+   "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-05T18:44+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Where do fast radio bursts come from?",
+   "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-05T15:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Rep. Barragán Wants the EPA to Publish Annual Data on AI Data Center Pollution and Water Use",
    "url": "https://broadbandbreakfast.com/rep-barragan-wants-the-epa-to-publish-annual-data-on-ai-data-center-pollution-and-water-use/",
@@ -286,125 +313,6 @@
    "published": "2026-12-03T21:01+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-03T20:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX's 1 TW/yr Terafab goal vs. 1.7 GW of installed nameplate compute",
-   "url": "https://theorbiteconomy.com/company/spacex",
-   "domains": [
-    "theorbiteconomy.com"
-   ],
-   "published": "2026-12-03T18:50+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla begins the rollout of FSD v15.0.2 (official release notes, first impressions)",
-   "url": "https://www.teslaoracle.com/2026/12/03/tesla-begins-the-rollout-of-fsd-v15-0-2-official-release-notes-first-impressions/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-03T18:18+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
-   "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-03T16:00+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups",
-   "url": "https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-03T15:33+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "EchoStar, Consumer Groups Urge FCC to Require Phone Unlocking After 180 Days",
-   "url": "https://broadbandbreakfast.com/echostar-consumer-groups-urge-fcc-to-require-phone-unlocking-after-180-days/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-03T15:10+00:00",
-   "topics": [
-    "정부·규제",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-   "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-03T14:25+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Is Republican Sen. Thom Tillis Settling an Old Score with the Trump Administration?",
-   "url": "https://broadbandbreakfast.com/is-republican-sen-thom-tillis-settling-an-old-score-with-the-trump-administration/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-03T13:09+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-   "url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-03T13:00+00:00",
-   "topics": [
-    "국방"
    ],
    "official": false,
    "score": 1

@@ -1,29 +1,25 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-05 16:41 (한국 시간) · 글 31건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-06 05:27 (한국 시간) · 글 24건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
-## 정부·규제 (3)
+## 정부·규제 (1)
 
 - [AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal](https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/) — datacenterdynamics.com · 12-05 03:01
-- [SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups](https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups) — lightreading.com · 12-04 00:33
-- [EchoStar, Consumer Groups Urge FCC to Require Phone Unlocking After 180 Days](https://broadbandbreakfast.com/echostar-consumer-groups-urge-fcc-to-require-phone-unlocking-after-180-days/) — broadbandbreakfast.com · 12-04 00:10
 
 ## 국방 (1)
 
-- [Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement](https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement) — space.com · 12-03 22:00
+- [Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO](https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/) — spaceflightnow.com · 12-06 03:44
 
-## AI·xAI (4)
+## AI·xAI (2)
 
 - [Rep. Barragán Wants the EPA to Publish Annual Data on AI Data Center Pollution and Water Use](https://broadbandbreakfast.com/rep-barragan-wants-the-epa-to-publish-annual-data-on-ai-data-center-pollution-and-water-use/) — broadbandbreakfast.com · 12-05 07:40
 - [Tesla says first test chip expected around June 2027, details Terafab timeline](https://driveteslacanada.ca/news/tesla-terafab-timeline-shareholder-meeting/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-terafab-timeline-shareholder-meeting) — driveteslacanada.ca · 12-04 09:27
-- [SpaceX's 1 TW/yr Terafab goal vs. 1.7 GW of installed nameplate compute](https://theorbiteconomy.com/company/spacex) — theorbiteconomy.com · 12-04 03:50
-- [Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report](https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/) — datacenterdynamics.com · 12-04 01:00
 
 ## Starlink·통신 (1)
 
 - [The UK Sanctions Russian Equivalent to Starlink](https://www.satellitetoday.com/government-military/2026/12/03/the-uk-sanctions-russian-equivalent-to-starlink/) — satellitetoday.com · 12-04 07:00
 
-## 발사·Starship (10)
+## 발사·Starship (9)
 
 - [SpaceX launches Canadian radar-imaging satellites from Cape Canaveral](https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/) — spaceflightnow.com · 12-05 06:48
 - [Ship 43 set for static fire as Booster 24 preps for KSC](https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/) — nasaspaceflight.com · 12-05 06:08
@@ -34,17 +30,15 @@
 - [Lori Glaze, NASA’s Head of Human Spaceflight, To Retire](https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/) — spacepolicyonline.com · 12-04 08:34
 - [Amazon Locks in 120 More Launches with Blue Origin](https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/) — broadbandbreakfast.com · 12-04 06:23
 - [Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend](https://www.satellitetoday.com/launch/2026/12/03/eutelsat-set-to-begin-oneweb-renewal-launches-with-spacex-this-weekend/) — satellitetoday.com · 12-04 06:20
-- [Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn](https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn) — space.com · 12-04 05:00
 
-## 테슬라·머스크 (4)
+## 테슬라·머스크 (2)
 
 - [Tesla says SpaceX merger talks are progressing, but no deal yet](https://driveteslacanada.ca/news/tesla-spacex-merger-no-agreement-denholm/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-spacex-merger-no-agreement-denholm) — driveteslacanada.ca · 12-04 08:42
 - [Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/) — techcrunch.com · 12-04 06:58
-- [Tesla begins the rollout of FSD v15.0.2 (official release notes, first impressions)](https://www.teslaoracle.com/2026/12/03/tesla-begins-the-rollout-of-fsd-v15-0-2-official-release-notes-first-impressions/) — teslaoracle.com · 12-04 03:18
-- [Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea](https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/) — electrek.co · 12-03 23:25
 
 ## 기타 (8)
 
+- [Where do fast radio bursts come from?](https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from) — space.com · 12-06 00:00
 - [Nationalize SpaceX](https://www.profgmedia.com/p/nationalize-spacex) — profgmedia.com · 12-05 05:34
 - [Many Fiber Market can Support Multiple ISPs, CostQuest Says](https://broadbandbreakfast.com/many-fiber-market-can-support-multiple-isps-costquest-says/) — broadbandbreakfast.com · 12-05 04:46
 - [Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms](https://broadbandbreakfast.com/beyond-nvidia-democrats-set-sights-on-preventing-ais-worst-harms/) — broadbandbreakfast.com · 12-05 02:24
@@ -52,6 +46,5 @@
 - [SpaceX breaks its silence as Texas revives Boca Chica park sale](https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/) — teslarati.com · 12-04 14:40
 - [New Manufacturer Parallax Space Targets Constellation-Building](https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/) — satellitetoday.com · 12-04 06:07
 - [Europa Clipper completes flyby of Earth on way to Jupiter system](https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/) — nasaspaceflight.com · 12-04 06:01
-- [Is Republican Sen. Thom Tillis Settling an Old Score with the Trump Administration?](https://broadbandbreakfast.com/is-republican-sen-thom-tillis-settling-an-old-score-with-the-trump-administration/) — broadbandbreakfast.com · 12-03 22:09
 
 ※ 제목·링크 모음입니다. 내용 확인과 신뢰도 판정은 봇·사람이 따로 합니다. 정보 제공용이며 투자 자문이 아닙니다.
