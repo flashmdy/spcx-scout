@@ -1,20 +1,46 @@
 {
- "generated_at": "2026-12-04T20:47:54+00:00",
- "count_48h": 34,
- "new_this_run": 7,
+ "generated_at": "2026-12-05T07:41:31+00:00",
+ "count_48h": 31,
+ "new_this_run": 5,
  "items": [
   {
-   "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+   "title": "Rep. Barragán Wants the EPA to Publish Annual Data on AI Data Center Pollution and Water Use",
+   "url": "https://broadbandbreakfast.com/rep-barragan-wants-the-epa-to-publish-annual-data-on-ai-data-center-pollution-and-water-use/",
    "domains": [
-    "federalregister.gov"
+    "broadbandbreakfast.com"
    ],
-   "published": "2026-12-03T00:00+00:00",
+   "published": "2026-12-04T22:40+00:00",
    "topics": [
-    "Starlink·통신"
+    "AI·xAI"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-04T21:48+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-04T21:08+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Nationalize SpaceX",
@@ -23,6 +49,19 @@
     "profgmedia.com"
    ],
    "published": "2026-12-04T20:34+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Many Fiber Market can Support Multiple ISPs, CostQuest Says",
+   "url": "https://broadbandbreakfast.com/many-fiber-market-can-support-multiple-isps-costquest-says/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-04T19:46+00:00",
    "topics": [
     "기타"
    ],
@@ -51,6 +90,19 @@
    "published": "2026-12-04T18:01+00:00",
    "topics": [
     "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms",
+   "url": "https://broadbandbreakfast.com/beyond-nvidia-democrats-set-sights-on-preventing-ais-worst-harms/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-04T17:24+00:00",
+   "topics": [
+    "기타"
    ],
    "official": false,
    "score": 1
@@ -353,99 +405,6 @@
    "published": "2026-12-03T13:00+00:00",
    "topics": [
     "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Leaked release notes suggest that Tesla FSD/TAD v14.3.13 is coming to Europe soon",
-   "url": "https://www.teslaoracle.com/2026/12/02/leaked-release-notes-suggest-that-fsd-tad-v14-3-13-is-coming-to-europe-soon/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-03T06:59+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
-   "url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-03T05:55+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC approves Musk's plan to send a million SpaceX data satellites into space",
-   "url": "https://www.bbc.com/news/articles/cwp836l8n1jgo",
-   "domains": [
-    "bbc.com"
-   ],
-   "published": "2026-12-03T02:37+00:00",
-   "topics": [
-    "정부·규제",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink to Deorbit About 1k Satellites Under New Safety Rule",
-   "url": "https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/",
-   "domains": [
-    "teslanorth.com"
-   ],
-   "published": "2026-12-03T02:29+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-03T02:10+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-02T22:06+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AT&T to FCC: Take a Close Look at SpaceX-Grain Deal",
-   "url": "https://broadbandbreakfast.com/at-t-to-fcc-take-a-close-look-at-spacex-grain-deal/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-02T21:55+00:00",
-   "topics": [
-    "정부·규제"
    ],
    "official": false,
    "score": 1

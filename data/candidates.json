@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-12-04T20:47:54+00:00",
+ "generated_at": "2026-12-05T07:41:31+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 470,
+  "candidates_seen_30d": 473,
   "feeds_failing_3x": [
-   "Crunchbase News",
    "DoD Contracts",
    "GDELT SpaceX",
    "GDELT Starlink",
@@ -19,7 +18,7 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 100,
+   "citations": 104,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -34,11 +33,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2020.0
+   "score": 2100.8
   },
   {
    "domain": "9to5google.com",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -53,11 +52,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1515.0
+   "score": 1575.6
   },
   {
    "domain": "9to5toys.com",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -72,11 +71,11 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 765.0
+   "score": 795.6
   },
   {
    "domain": "dronedj.com",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -91,11 +90,11 @@
    "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 150.0
+   "score": 156.0
   },
   {
    "domain": "futureplc.com",
-   "citations": 96,
+   "citations": 99,
    "cited_by": [
     "Space.com"
    ],
@@ -110,11 +109,11 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 38.4
+   "score": 39.6
   },
   {
    "domain": "future-advertising.com",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Space.com"
    ],
@@ -129,11 +128,11 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 30.0
+   "score": 31.2
   },
   {
    "domain": "whatsapp.com",
-   "citations": 235,
+   "citations": 243,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -149,11 +148,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 23.5
+   "score": 24.3
   },
   {
    "domain": "informatechtarget.com",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Light Reading"
    ],
@@ -168,11 +167,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 15.0
+   "score": 15.6
   },
   {
    "domain": "addtoany.com",
-   "citations": 143,
+   "citations": 148,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -189,11 +188,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 14.3
+   "score": 14.8
   },
   {
    "domain": "apple.news",
-   "citations": 75,
+   "citations": 78,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -208,7 +207,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 7.5
+   "score": 7.8
   }
  ],
  "seeds": [
@@ -252,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 12
   },
   {
    "name": "Federal Register SpaceX",
@@ -263,14 +262,14 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 13,
+   "items": 12,
    "spacex_items": 0
   },
   {
    "name": "NASASpaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 7
+   "spacex_items": 6
   },
   {
    "name": "Spaceflight Now",
@@ -366,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 5
   },
   {
    "name": "Light Reading",
@@ -413,7 +412,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 37,
+   "items": 38,
    "spacex_items": 0
   },
   {
@@ -448,9 +447,9 @@
   },
   {
    "name": "Crunchbase News",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 1
   },
   {
    "name": "GDELT SpaceX",
@@ -468,25 +467,25 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 36
+   "spacex_items": 34
   }
  ],
  "blocked_cited": {
-  "twitter.com": 38,
+  "twitter.com": 40,
   "x.com": 36,
   "reddit.com": 11,
-  "t.co": 11,
+  "t.co": 10,
   "google.com": 10,
-  "cnbc.com": 6,
+  "cnbc.com": 5,
   "bloomberg.com": 5,
   "reuters.com": 4,
   "yahoo.com": 4,
   "washingtonpost.com": 3
  },
  "stats": {
-  "requests": 152,
+  "requests": 155,
   "blocked_skipped": 0,
-  "robots_denied": 3,
+  "robots_denied": 2,
   "errors": 9,
   "blocked_contacted": 0
  }
