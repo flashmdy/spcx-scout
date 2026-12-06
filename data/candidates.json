@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T20:27:18+00:00",
+ "generated_at": "2026-12-06T07:28:04+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 474,
+  "candidates_seen_30d": 476,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -18,7 +18,7 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 104,
+   "citations": 108,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -33,11 +33,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2100.8
+   "score": 2181.6
   },
   {
    "domain": "9to5google.com",
-   "citations": 78,
+   "citations": 81,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -49,14 +49,14 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 100,
+   "items_7d": 99,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1575.6
+   "score": 1620.0
   },
   {
    "domain": "9to5toys.com",
-   "citations": 78,
+   "citations": 81,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -71,11 +71,11 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 795.6
+   "score": 826.2
   },
   {
    "domain": "dronedj.com",
-   "citations": 78,
+   "citations": 81,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -87,21 +87,21 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 10,
+   "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 171.6
+   "score": 162.0
   },
   {
    "domain": "futureplc.com",
-   "citations": 99,
+   "citations": 102,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "Where do fast radio bursts come from?",
-    "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit fro"
+    "SpaceX launches classified spy satellites from California for US National Reconnaissance O",
+    "Where do fast radio bursts come from?"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -109,18 +109,18 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 39.6
+   "score": 40.8
   },
   {
    "domain": "future-advertising.com",
-   "citations": 78,
+   "citations": 81,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "Where do fast radio bursts come from?",
-    "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit fro"
+    "SpaceX launches classified spy satellites from California for US National Reconnaissance O",
+    "Where do fast radio bursts come from?"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -128,11 +128,11 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 31.2
+   "score": 32.4
   },
   {
    "domain": "whatsapp.com",
-   "citations": 243,
+   "citations": 251,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -148,30 +148,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 24.3
-  },
-  {
-   "domain": "informatechtarget.com",
-   "citations": 78,
-   "cited_by": [
-    "Light Reading"
-   ],
-   "sample": "https://www.informatechtarget.com/",
-   "titles": [
-    "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups",
-    "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam"
-   ],
-   "robots": "허용",
-   "feed": "https://informatechtarget.com/feed/",
-   "has_dates": true,
-   "items_7d": 0,
-   "kw_ratio": 0.0,
-   "verdict": "부분(날짜·최신성 미달)",
-   "score": 15.6
+   "score": 25.1
   },
   {
    "domain": "addtoany.com",
-   "citations": 148,
+   "citations": 153,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -188,11 +169,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 14.8
+   "score": 15.3
   },
   {
    "domain": "apple.news",
-   "citations": 78,
+   "citations": 81,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -207,13 +188,32 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 7.8
+   "score": 8.1
+  },
+  {
+   "domain": "informa.com",
+   "citations": 81,
+   "cited_by": [
+    "Light Reading"
+   ],
+   "sample": "https://www.informa.com/",
+   "titles": [
+    "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups",
+    "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam"
+   ],
+   "robots": "허용",
+   "feed": "",
+   "has_dates": false,
+   "items_7d": 0,
+   "kw_ratio": 0.0,
+   "verdict": "부분(피드 없음)",
+   "score": 8.1
   }
  ],
  "seeds": [
   {
    "name": "Teslarati SpaceX",
-   "result": "오류: HTTPError",
+   "result": "오류: TimeoutError",
    "items": 0,
    "spacex_items": 0
   },
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 10
+   "spacex_items": 11
   },
   {
    "name": "Advanced Television",
@@ -267,9 +267,9 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 6
+   "result": "오류: HTTPError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Spaceflight Now",
@@ -381,9 +381,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "성공",
-   "items": 25,
-   "spacex_items": 4
+   "result": "robots 거부",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Breaking Defense",
@@ -412,14 +412,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 38,
-   "spacex_items": 0
+   "items": 35,
+   "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 20
+   "spacex_items": 16
   }
  ],
  "blocked_cited": {
-  "twitter.com": 38,
-  "x.com": 28,
+  "twitter.com": 32,
+  "x.com": 27,
   "reddit.com": 11,
-  "t.co": 10,
   "google.com": 10,
+  "t.co": 9,
+  "reuters.com": 5,
   "bloomberg.com": 4,
-  "reuters.com": 4,
-  "yahoo.com": 4,
   "washingtonpost.com": 3,
-  "cnbc.com": 3
+  "cnbc.com": 3,
+  "yahoo.com": 3
  },
  "stats": {
-  "requests": 150,
+  "requests": 147,
   "blocked_skipped": 0,
   "robots_denied": 2,
-  "errors": 9,
+  "errors": 13,
   "blocked_contacted": 0
  }
 }

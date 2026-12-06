@@ -1,8 +1,61 @@
 {
- "generated_at": "2026-12-05T20:27:18+00:00",
- "count_48h": 24,
- "new_this_run": 2,
+ "generated_at": "2026-12-06T07:28:04+00:00",
+ "count_48h": 17,
+ "new_this_run": 4,
  "items": [
+  {
+   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-06T02:37+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
+   "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8",
+   "domains": [
+    "barrons.com"
+   ],
+   "published": "2026-12-05T22:49+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla Offers Starlink Mini With Free Month of Roam in Canada and U.S.",
+   "url": "https://driveteslacanada.ca/news/tesla-starlink-mini-holiday-roam-offer/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-starlink-mini-holiday-roam-offer",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-05T21:31+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
+   "url": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+   "domains": [
+    "twz.com"
+   ],
+   "published": "2026-12-05T15:53-05:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
    "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
@@ -169,150 +222,6 @@
    "published": "2026-12-04T13:41+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
-   "url": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-04T05:40+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-04T01:38+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla says first test chip expected around June 2027, details Terafab timeline",
-   "url": "https://driveteslacanada.ca/news/tesla-terafab-timeline-shareholder-meeting/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-terafab-timeline-shareholder-meeting",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-04T00:27+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla says SpaceX merger talks are progressing, but no deal yet",
-   "url": "https://driveteslacanada.ca/news/tesla-spacex-merger-no-agreement-denholm/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-spacex-merger-no-agreement-denholm",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-03T23:42+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-   "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
-   "domains": [
-    "spacepolicyonline.com"
-   ],
-   "published": "2026-12-03T23:34+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The UK Sanctions Russian Equivalent to Starlink",
-   "url": "https://www.satellitetoday.com/government-military/2026/12/03/the-uk-sanctions-russian-equivalent-to-starlink/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-03T22:00+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-03T21:58+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Amazon Locks in 120 More Launches with Blue Origin",
-   "url": "https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-03T21:23+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Eutelsat Set to Begin OneWeb Renewal Launches With SpaceX This Weekend",
-   "url": "https://www.satellitetoday.com/launch/2026/12/03/eutelsat-set-to-begin-oneweb-renewal-launches-with-spacex-this-weekend/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-03T21:20+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "New Manufacturer Parallax Space Targets Constellation-Building",
-   "url": "https://www.satellitetoday.com/manufacturing/2026/12/03/new-manufacturer-parallax-space-targets-constellation-building/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-03T21:07+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-03T21:01+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
