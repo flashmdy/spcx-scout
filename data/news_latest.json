@@ -1,8 +1,62 @@
 {
- "generated_at": "2026-12-06T20:28:21+00:00",
+ "generated_at": "2026-12-07T08:03:41+00:00",
  "count_48h": 14,
  "new_this_run": 4,
  "items": [
+  {
+   "title": "Eutelsat OneWeb launch delayed to Dec 7",
+   "url": "https://www.advanced-television.com/2026/12/07/eutelsat-oneweb-launch-delayed-to-dec-7/",
+   "domains": [
+    "advanced-television.com"
+   ],
+   "published": "2026-12-07T06:27+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Jensen Huang Just Gave Tesla Shareholders Reason to Worry About a SpaceX Merger",
+   "url": "https://www.inc.com/jason-aten/jensen-huang-just-gave-tesla-shareholders-a-very-good-reason-to-worry-about-a-spacex-merger/91447741",
+   "domains": [
+    "inc.com"
+   ],
+   "published": "2026-12-07T04:51+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Parched Arizonans demand SpaceX answer data center concerns",
+   "url": "https://www.courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns/",
+   "domains": [
+    "courthousenews.com"
+   ],
+   "published": "2026-12-07T00:53+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
+   "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-06T22:12+00:00",
+   "topics": [
+    "정부·규제",
+    "국방",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations coming soon, says Musk",
    "url": "https://www.teslaoracle.com/2026/12/06/tesla-expands-the-austin-texas-robotaxi-cybercab-geofence-by-56-highway-operations-coming-soon-says-musk/",
@@ -130,58 +184,6 @@
     "space.com"
    ],
    "published": "2026-12-05T15:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Rep. Barragán Wants the EPA to Publish Annual Data on AI Data Center Pollution and Water Use",
-   "url": "https://broadbandbreakfast.com/rep-barragan-wants-the-epa-to-publish-annual-data-on-ai-data-center-pollution-and-water-use/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-04T22:40+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-04T21:48+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-04T21:08+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nationalize SpaceX",
-   "url": "https://www.profgmedia.com/p/nationalize-spacex",
-   "domains": [
-    "profgmedia.com"
-   ],
-   "published": "2026-12-04T20:34+00:00",
    "topics": [
     "기타"
    ],
