@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T01:57:20+00:00",
- "count_48h": 42,
- "new_this_run": 33,
+ "generated_at": "2026-12-08T18:19:23+00:00",
+ "count_48h": 52,
+ "new_this_run": 14,
  "items": [
   {
    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
@@ -106,6 +106,179 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+   "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-08T18:06+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Carriers Still Say They’re Not Worried About SpaceX",
+   "url": "https://broadbandbreakfast.com/carriers-still-say-theyre-not-worried-about-spacex/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-08T17:05+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-08T17:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early prep for Starship mega-capacity",
+   "url": "https://www.spaceintelreport.com/blacksky-heres-our-route-to-30-rev-growth-and-40-ebitda-margin-over-five-years-early-prep-for-starship-mega-capacity/?utm_source=rss&utm_medium=rss&utm_campaign=blacksky-heres-our-route-to-30-rev-growth-and-40-ebitda-margin-over-five-years-early-prep-for-starship-mega-capacity",
+   "domains": [
+    "spaceintelreport.com"
+   ],
+   "published": "2026-12-08T16:23+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk Says Tesla Cybercab Riders Will Get Starlink WiFi",
+   "url": "https://driveteslacanada.ca/news/tesla-cybercab-starlink-wifi-passengers/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-cybercab-starlink-wifi-passengers",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-08T14:40+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX prepares to ship Super Heavy to Florida for January launch, Musk says",
+   "url": "https://driveteslacanada.ca/news/spacex-super-heavy-first-starship-launch-florida/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-super-heavy-first-starship-launch-florida",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-08T14:28+00:00",
+   "topics": [
+    "발사·Starship",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+   "url": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-12-08T13:15+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
+   "url": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
+   "domains": [
+    "universetoday.com"
+   ],
+   "published": "2026-12-08T12:15+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement",
+   "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+   "domains": [
+    "nytimes.com"
+   ],
+   "published": "2026-12-08T11:10+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+   "url": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-08T11:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "url": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-08T06:34+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
+   "url": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-08T02:57+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-08T02:45+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
@@ -319,6 +492,19 @@
    "score": 1
   },
   {
+   "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+   "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+   "domains": [
+    "europeanspaceflight.com"
+   ],
+   "published": "2026-12-07T14:52+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
    "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
    "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
    "domains": [
@@ -341,193 +527,6 @@
    "published": "2026-12-07T14:20+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-07T14:09+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
-   "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
-   "domains": [
-    "tomshardware.com"
-   ],
-   "published": "2026-12-07T13:30+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Access to Space: The New Litmus Test for Sovereignty",
-   "url": "https://spaceq.ca/access-to-space-sovereignty-canada-europe/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-07T13:07+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-   "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-07T13:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla, SpaceX Call Off Merger Talks",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-   "domains": [
-    "wsj.com"
-   ],
-   "published": "2026-12-07T12:18+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla and SpaceX end talks over merger",
-   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "domains": [
-    "ft.com"
-   ],
-   "published": "2026-12-07T12:12+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
-   "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-07T11:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Eutelsat OneWeb launch delayed to Dec 7",
-   "url": "https://www.advanced-television.com/2026/12/07/eutelsat-oneweb-launch-delayed-to-dec-7/",
-   "domains": [
-    "advanced-television.com"
-   ],
-   "published": "2026-12-07T06:27+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Jensen Huang Just Gave Tesla Shareholders Reason to Worry About a SpaceX Merger",
-   "url": "https://www.inc.com/jason-aten/jensen-huang-just-gave-tesla-shareholders-a-very-good-reason-to-worry-about-a-spacex-merger/91447741",
-   "domains": [
-    "inc.com"
-   ],
-   "published": "2026-12-07T04:51+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Parched Arizonans demand SpaceX answer data center concerns",
-   "url": "https://www.courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns/",
-   "domains": [
-    "courthousenews.com"
-   ],
-   "published": "2026-12-07T00:53+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
-   "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-06T22:12+00:00",
-   "topics": [
-    "정부·규제",
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations coming soon, says Musk",
-   "url": "https://www.teslaoracle.com/2026/12/06/tesla-expands-the-austin-texas-robotaxi-cybercab-geofence-by-56-highway-operations-coming-soon-says-musk/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-06T18:30+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Experts warn SpaceX's million-satellite plan threatens safety and environment",
-   "url": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629",
-   "domains": [
-    "cbc.ca"
-   ],
-   "published": "2026-12-06T17:57+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-   "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-06T17:06+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
    ],
    "official": false,
    "score": 1

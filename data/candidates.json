@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T01:57:20+00:00",
+ "generated_at": "2026-12-08T18:19:23+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 496,
+  "candidates_seen_30d": 499,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -87,10 +87,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 9,
+   "items_7d": 11,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 174.0
+   "score": 208.8
   },
   {
    "domain": "futureplc.com",
@@ -100,8 +100,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed ",
-    "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just ho"
+    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te",
+    "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are am"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -119,8 +119,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed ",
-    "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just ho"
+    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te",
+    "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are am"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -139,8 +139,8 @@
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
-    "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations co"
+    "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early ",
+    "What’s the Tesla Rocket Roadster doing at the Starship launch pad"
    ],
    "robots": "허용",
    "feed": "",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 14
+   "spacex_items": 15
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 16
+   "spacex_items": 13
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,14 +262,14 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 11,
+   "items": 12,
    "spacex_items": 0
   },
   {
    "name": "NASASpaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 6
+   "spacex_items": 7
   },
   {
    "name": "Spaceflight Now",
@@ -287,13 +287,13 @@
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Universe Today",
    "result": "성공",
    "items": 20,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Via Satellite",
@@ -303,19 +303,19 @@
   },
   {
    "name": "European Spaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 2
   },
   {
    "name": "Space Intel Report",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -341,23 +341,23 @@
    "name": "NASA",
    "result": "성공",
    "items": 10,
-   "spacex_items": 8
+   "spacex_items": 4
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,17 +365,17 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "RCR Wireless",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -383,7 +383,7 @@
    "name": "Fierce Network",
    "result": "성공",
    "items": 25,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "Breaking Defense",
@@ -412,24 +412,24 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 38,
+   "items": 37,
    "spacex_items": 3
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Tesla Oracle",
    "result": "성공",
    "items": 10,
-   "spacex_items": 8
+   "spacex_items": 4
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -449,17 +449,17 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 19
+   "spacex_items": 38
   }
  ],
  "blocked_cited": {
-  "x.com": 45,
-  "twitter.com": 40,
-  "t.co": 12,
-  "reddit.com": 11,
-  "google.com": 10,
+  "x.com": 42,
+  "twitter.com": 42,
+  "reddit.com": 13,
+  "t.co": 9,
+  "reuters.com": 6,
+  "google.com": 6,
   "sec.gov": 5,
-  "cnbc.com": 5,
-  "reuters.com": 5,
-  "fcc.gov": 4,
-  "bloomberg.com": 3
+  "bloomberg.com": 4,
+  "arstechnica.com": 4,
+  "cnbc.com": 4
  },
  "stats": {
-  "requests": 169,
+  "requests": 159,
   "blocked_skipped": 0,
-  "robots_denied": 6,
-  "errors": 13,
+  "robots_denied": 3,
+  "errors": 7,
   "blocked_contacted": 0
  }
 }
