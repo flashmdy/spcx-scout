@@ -1,8 +1,443 @@
 {
- "generated_at": "2026-12-07T08:03:41+00:00",
- "count_48h": 14,
- "new_this_run": 4,
+ "generated_at": "2026-12-08T01:57:20+00:00",
+ "count_48h": 42,
+ "new_this_run": 33,
  "items": [
+  {
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:36+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:36+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:34+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:32+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:31+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:31+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T20:30+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "Satellites in the Thermosphere",
+   "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-07T17:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
+   "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose/",
+   "domains": [
+    "airandspaceforces.com"
+   ],
+   "published": "2026-12-08T01:01+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA Rejoices in First Images from Roman Space Telescope",
+   "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-12-07T23:27+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-07T22:45+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-07T22:09+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+   "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+   "domains": [
+    "twz.com"
+   ],
+   "published": "2026-12-07T16:29-05:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
+   "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-07T21:17+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
+   "url": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-07T20:55+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Eutelsat’s OneWeb Renewal Program Lifts Off in First Launch",
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-07T20:53+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SatVu Releases First Images From Third Satellite of Ras Laffan in Qatar",
+   "url": "https://www.satellitetoday.com/earth-observation/2026/12/07/satvu-releases-first-images-from-third-satellite-of-ras-laffan-in-qatar/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-07T20:48+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "In ~30 days one SpaceX data center will have more AI compute than the EU",
+   "url": "https://maccus.fr/en/colossus-2-eu-ai-compute/",
+   "domains": [
+    "maccus.fr"
+   ],
+   "published": "2026-12-07T20:11+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
+   "url": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
+   "domains": [
+    "twz.com"
+   ],
+   "published": "2026-12-07T14:24-05:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Confirms Florida Starship Launch Pad Is Complete and Ready",
+   "url": "https://driveteslacanada.ca/news/spacex-florida-starship-launch-pad-complete-ready/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-florida-starship-launch-pad-complete-ready",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-07T16:35+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-07T16:10+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
+   "url": "https://www.teslaoracle.com/2026/12/07/whats-the-tesla-rocket-roadster-doing-at-the-starship-launch-pad/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-07T15:44+00:00",
+   "topics": [
+    "발사·Starship",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-07T15:08+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla and SpaceX call off merger talks officially",
+   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-07T14:53+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "domains": [
+    "electrek.co"
+   ],
+   "published": "2026-12-07T14:27+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "‘Cable One Is at Bankruptcy’s Doorstep’",
+   "url": "https://broadbandbreakfast.com/cable-one-is-at-bankruptcys-doorstep/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-07T14:20+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-07T14:09+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
+   "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
+   "domains": [
+    "tomshardware.com"
+   ],
+   "published": "2026-12-07T13:30+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Access to Space: The New Litmus Test for Sovereignty",
+   "url": "https://spaceq.ca/access-to-space-sovereignty-canada-europe/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-07T13:07+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+   "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-07T13:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla, SpaceX Call Off Merger Talks",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-12-07T12:18+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla and SpaceX end talks over merger",
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "domains": [
+    "ft.com"
+   ],
+   "published": "2026-12-07T12:12+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
+   "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-07T11:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Eutelsat OneWeb launch delayed to Dec 7",
    "url": "https://www.advanced-television.com/2026/12/07/eutelsat-oneweb-launch-delayed-to-dec-7/",
@@ -93,99 +528,6 @@
    "topics": [
     "Starlink·통신",
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-   "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-06T15:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-06T02:37+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
-   "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8",
-   "domains": [
-    "barrons.com"
-   ],
-   "published": "2026-12-05T22:49+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla Offers Starlink Mini With Free Month of Roam in Canada and U.S.",
-   "url": "https://driveteslacanada.ca/news/tesla-starlink-mini-holiday-roam-offer/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-starlink-mini-holiday-roam-offer",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-05T21:31+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
-   "url": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-   "domains": [
-    "twz.com"
-   ],
-   "published": "2026-12-05T15:53-05:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
-   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-05T18:44+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Where do fast radio bursts come from?",
-   "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-05T15:00+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
