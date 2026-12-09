@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T18:19:23+00:00",
+ "generated_at": "2026-12-09T11:16:01+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 499,
+  "candidates_seen_30d": 503,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -18,7 +18,7 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 116,
+   "citations": 120,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -33,11 +33,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2343.2
+   "score": 2424.0
   },
   {
    "domain": "9to5google.com",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -52,11 +52,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1757.4
+   "score": 1818.0
   },
   {
    "domain": "9to5toys.com",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -71,11 +71,11 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 887.4
+   "score": 918.0
   },
   {
    "domain": "dronedj.com",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -87,21 +87,21 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 11,
+   "items_7d": 10,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 208.8
+   "score": 198.0
   },
   {
    "domain": "futureplc.com",
-   "citations": 108,
+   "citations": 111,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te",
-    "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are am"
+    "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -109,18 +109,18 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 43.2
+   "score": 44.4
   },
   {
    "domain": "future-advertising.com",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te",
-    "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are am"
+    "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -128,11 +128,11 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 34.8
+   "score": 36.0
   },
   {
    "domain": "whatsapp.com",
-   "citations": 267,
+   "citations": 271,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -148,11 +148,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 26.7
+   "score": 27.1
   },
   {
    "domain": "informatechtarget.com",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Light Reading"
    ],
@@ -167,11 +167,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 17.4
+   "score": 18.0
   },
   {
    "domain": "addtoany.com",
-   "citations": 164,
+   "citations": 168,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -188,11 +188,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 16.4
+   "score": 16.8
   },
   {
    "domain": "apple.news",
-   "citations": 87,
+   "citations": 90,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -207,15 +207,15 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 8.7
+   "score": 9.0
   }
  ],
  "seeds": [
   {
    "name": "Teslarati SpaceX",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 10
+   "result": "오류: HTTPError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "TechCrunch SpaceX",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 9
   },
   {
    "name": "Federal Register SpaceX",
@@ -281,13 +281,13 @@
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 4
   },
   {
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Universe Today",
@@ -299,7 +299,7 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 2
   },
   {
    "name": "European Spaceflight",
@@ -341,7 +341,7 @@
    "name": "NASA",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 0
   },
   {
    "name": "US Space Force",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -383,7 +383,7 @@
    "name": "Fierce Network",
    "result": "성공",
    "items": 25,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Breaking Defense",
@@ -412,7 +412,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 37,
+   "items": 41,
    "spacex_items": 3
   },
   {
@@ -425,7 +425,7 @@
    "name": "Tesla Oracle",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "VentureBeat",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 38
+   "spacex_items": 35
   }
  ],
  "blocked_cited": {
-  "x.com": 42,
-  "twitter.com": 42,
+  "twitter.com": 36,
+  "x.com": 26,
   "reddit.com": 13,
-  "t.co": 9,
-  "reuters.com": 6,
+  "t.co": 8,
   "google.com": 6,
-  "sec.gov": 5,
   "bloomberg.com": 4,
   "arstechnica.com": 4,
-  "cnbc.com": 4
+  "reuters.com": 4,
+  "cnbc.com": 4,
+  "sec.gov": 2
  },
  "stats": {
-  "requests": 159,
+  "requests": 150,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 7,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }

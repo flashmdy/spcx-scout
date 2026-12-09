@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T18:19:23+00:00",
+ "generated_at": "2026-12-09T11:16:01+00:00",
  "count_48h": 52,
- "new_this_run": 14,
+ "new_this_run": 6,
  "items": [
   {
    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
@@ -106,6 +106,84 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-08T23:54+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Electric Co-ops to Lutnick: Reverse SpaceX BEAD Deal",
+   "url": "https://broadbandbreakfast.com/electric-co-ops-to-lutnick-reverse-spacex-bead-deal/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-08T23:08+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-08T21:37+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Pollution Surged at SpaceX Data Center Used by Anthropic",
+   "url": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html",
+   "domains": [
+    "nytimes.com"
+   ],
+   "published": "2026-12-08T20:48+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-08T19:55+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk's mammoth Tesla-SpaceX merger collapsed [video]",
+   "url": "https://www.dw.com/en/how-elon-musks-mammoth-tesla-spacex-merger-collapsed/video-80165886",
+   "domains": [
+    "dw.com"
+   ],
+   "published": "2026-12-08T18:45+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
@@ -446,87 +524,6 @@
    "topics": [
     "Starlink·통신",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What’s the Tesla Rocket Roadster doing at the Starship launch pad",
-   "url": "https://www.teslaoracle.com/2026/12/07/whats-the-tesla-rocket-roadster-doing-at-the-starship-launch-pad/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-07T15:44+00:00",
-   "topics": [
-    "발사·Starship",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-07T15:08+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla and SpaceX call off merger talks officially",
-   "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-07T14:53+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-   "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-   "domains": [
-    "europeanspaceflight.com"
-   ],
-   "published": "2026-12-07T14:52+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-07T14:27+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "‘Cable One Is at Bankruptcy’s Doorstep’",
-   "url": "https://broadbandbreakfast.com/cable-one-is-at-bankruptcys-doorstep/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-07T14:20+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
