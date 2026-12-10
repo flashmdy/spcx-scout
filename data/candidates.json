@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T02:58:12+00:00",
+ "generated_at": "2026-12-10T22:36:59+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 509,
+  "candidates_seen_30d": 518,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -24,8 +24,8 @@
    ],
    "sample": "https://9to5mac.com/",
    "titles": [
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-    "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal"
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
    ],
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
@@ -43,8 +43,8 @@
    ],
    "sample": "https://9to5google.com/",
    "titles": [
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-    "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal"
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
    ],
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
@@ -62,8 +62,8 @@
    ],
    "sample": "https://9to5toys.com/",
    "titles": [
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-    "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal"
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
    ],
    "robots": "허용",
    "feed": "https://9to5toys.com/feed/",
@@ -81,8 +81,8 @@
    ],
    "sample": "https://dronedj.com",
    "titles": [
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-    "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal"
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
    ],
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
@@ -100,8 +100,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast ",
-    "American satellites capture interior of China's mysterious Shenlong space plane (photos)"
+    "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+    "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewe"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -119,8 +119,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast ",
-    "American satellites capture interior of China's mysterious Shenlong space plane (photos)"
+    "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+    "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewe"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -198,8 +198,8 @@
    ],
    "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
    "titles": [
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-    "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal"
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
    ],
    "robots": "허용",
    "feed": "",
@@ -226,8 +226,8 @@
   {
    "name": "Electrek SpaceX",
    "result": "성공",
-   "items": 85,
-   "spacex_items": 79
+   "items": 86,
+   "spacex_items": 80
   },
   {
    "name": "CBS News Technology",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 6
+   "spacex_items": 5
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,7 +262,7 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 13,
+   "items": 14,
    "spacex_items": 0
   },
   {
@@ -299,13 +299,13 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "European Spaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Space Intel Report",
@@ -315,7 +315,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -323,7 +323,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Spaceflight Insider",
@@ -345,19 +345,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,17 +365,17 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "RCR Wireless",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -407,7 +407,7 @@
    "name": "Defense News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "The War Zone",
@@ -419,17 +419,17 @@
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -449,17 +449,17 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 3
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 34
+   "spacex_items": 26
   }
  ],
  "blocked_cited": {
   "twitter.com": 41,
-  "x.com": 35,
-  "reddit.com": 13,
-  "t.co": 10,
-  "yahoo.com": 6,
-  "google.com": 6,
-  "bloomberg.com": 5,
-  "arstechnica.com": 4,
+  "x.com": 32,
+  "reddit.com": 11,
+  "t.co": 8,
+  "yahoo.com": 5,
+  "google.com": 5,
+  "bloomberg.com": 4,
   "cnbc.com": 4,
-  "sec.gov": 3
+  "arstechnica.com": 3,
+  "sec.gov": 2
  },
  "stats": {
-  "requests": 167,
+  "requests": 153,
   "blocked_skipped": 0,
-  "robots_denied": 6,
-  "errors": 11,
+  "robots_denied": 3,
+  "errors": 7,
   "blocked_contacted": 0
  }
 }
