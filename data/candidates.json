@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T11:16:01+00:00",
+ "generated_at": "2026-12-10T02:58:12+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 503,
+  "candidates_seen_30d": 509,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -18,7 +18,7 @@
  "top": [
   {
    "domain": "9to5mac.com",
-   "citations": 120,
+   "citations": 124,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -33,11 +33,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2424.0
+   "score": 2504.8
   },
   {
    "domain": "9to5google.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -52,11 +52,11 @@
    "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1818.0
+   "score": 1878.6
   },
   {
    "domain": "9to5toys.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -71,11 +71,11 @@
    "items_7d": 50,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 918.0
+   "score": 948.6
   },
   {
    "domain": "dronedj.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -87,21 +87,21 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 10,
+   "items_7d": 12,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 198.0
+   "score": 241.8
   },
   {
    "domain": "futureplc.com",
-   "citations": 111,
+   "citations": 114,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te"
+    "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast ",
+    "American satellites capture interior of China's mysterious Shenlong space plane (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -109,18 +109,18 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 44.4
+   "score": 45.6
   },
   {
    "domain": "future-advertising.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Space.com"
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-    "SpaceX gets fired up for its next Starship launch with full duration upper stage engine te"
+    "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast ",
+    "American satellites capture interior of China's mysterious Shenlong space plane (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -128,11 +128,11 @@
    "items_7d": 1,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 36.0
+   "score": 37.2
   },
   {
    "domain": "whatsapp.com",
-   "citations": 271,
+   "citations": 275,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -148,18 +148,18 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 27.1
+   "score": 27.5
   },
   {
    "domain": "informatechtarget.com",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Light Reading"
    ],
    "sample": "https://www.informatechtarget.com/",
    "titles": [
-    "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups",
-    "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam"
+    "Opposition grows to NTIA's new BEAD deal with SpaceX",
+    "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups"
    ],
    "robots": "허용",
    "feed": "https://informatechtarget.com/feed/",
@@ -167,11 +167,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(날짜·최신성 미달)",
-   "score": 18.0
+   "score": 18.6
   },
   {
    "domain": "addtoany.com",
-   "citations": 168,
+   "citations": 171,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -188,11 +188,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 16.8
+   "score": 17.1
   },
   {
    "domain": "apple.news",
-   "citations": 90,
+   "citations": 93,
    "cited_by": [
     "Electrek SpaceX"
    ],
@@ -207,21 +207,21 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 9.0
+   "score": 9.3
   }
  ],
  "seeds": [
   {
    "name": "Teslarati SpaceX",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 10
   },
   {
    "name": "TechCrunch SpaceX",
    "result": "성공",
    "items": 18,
-   "spacex_items": 16
+   "spacex_items": 15
   },
   {
    "name": "Electrek SpaceX",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 15
+   "spacex_items": 14
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 6
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,7 +262,7 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 12,
+   "items": 13,
    "spacex_items": 0
   },
   {
@@ -275,19 +275,19 @@
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 8
+   "spacex_items": 9
   },
   {
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Universe Today",
@@ -299,7 +299,7 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 0
   },
   {
    "name": "European Spaceflight",
@@ -315,7 +315,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -323,7 +323,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Spaceflight Insider",
@@ -341,23 +341,23 @@
    "name": "NASA",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,17 +365,17 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "RCR Wireless",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -412,14 +412,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 41,
+   "items": 46,
    "spacex_items": 3
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Tesla Oracle",
@@ -429,7 +429,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -449,17 +449,17 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "GDELT SpaceX",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 35
+   "spacex_items": 34
   }
  ],
  "blocked_cited": {
-  "twitter.com": 36,
-  "x.com": 26,
+  "twitter.com": 41,
+  "x.com": 35,
   "reddit.com": 13,
-  "t.co": 8,
+  "t.co": 10,
+  "yahoo.com": 6,
   "google.com": 6,
-  "bloomberg.com": 4,
+  "bloomberg.com": 5,
   "arstechnica.com": 4,
-  "reuters.com": 4,
   "cnbc.com": 4,
-  "sec.gov": 2
+  "sec.gov": 3
  },
  "stats": {
-  "requests": 150,
+  "requests": 167,
   "blocked_skipped": 0,
-  "robots_denied": 3,
-  "errors": 9,
+  "robots_denied": 6,
+  "errors": 11,
   "blocked_contacted": 0
  }
 }
