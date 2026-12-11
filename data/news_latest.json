@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T22:36:59+00:00",
- "count_48h": 30,
- "new_this_run": 13,
+ "generated_at": "2026-12-11T15:00:42+00:00",
+ "count_48h": 26,
+ "new_this_run": 3,
  "items": [
   {
    "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
@@ -28,6 +28,45 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-11T14:21+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Lawmakers Question NORAD Nominee over Deadly Aerial Attack in Iran War",
+   "url": "https://www.airandspaceforces.com/lawmakers-grill-norad-nominee-over-deadly-aerial-attacks/",
+   "domains": [
+    "airandspaceforces.com"
+   ],
+   "published": "2026-12-11T00:57+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Space Command nominee confronts senators’ concerns over SpaceX reliance",
+   "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller/",
+   "domains": [
+    "defensescoop.com"
+   ],
+   "published": "2026-12-10T23:21+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
@@ -300,97 +339,6 @@
    "published": "2026-12-09T15:12+00:00",
    "topics": [
     "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-09T14:03+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Exclusive: Portal’s Starburst-1 Conducts First Maneuver",
-   "url": "https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-09T14:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Opposition grows to NTIA's new BEAD deal with SpaceX",
-   "url": "https://www.lightreading.com/broadband/opposition-grows-to-ntia-s-new-bead-deal-with-spacex",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-09T13:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Activist Investor Urges Nexstar to Consider Sale to SpaceX",
-   "url": "https://broadbandbreakfast.com/activist-investor-urges-nexstar-to-consider-sale-to-spacex/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-09T12:59+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-   "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-09T12:00+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-08T23:54+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Electric Co-ops to Lutnick: Reverse SpaceX BEAD Deal",
-   "url": "https://broadbandbreakfast.com/electric-co-ops-to-lutnick-reverse-spacex-bead-deal/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-08T23:08+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
