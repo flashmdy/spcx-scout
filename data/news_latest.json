@@ -1,33 +1,151 @@
 {
- "generated_at": "2026-12-11T15:00:42+00:00",
- "count_48h": 26,
- "new_this_run": 3,
+ "generated_at": "2026-12-12T09:31:03+00:00",
+ "count_48h": 25,
+ "new_this_run": 11,
  "items": [
   {
-   "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+   "title": "Starlink Crash Viewer",
+   "url": "https://spaceweather.com/starlink/?bg=dark",
    "domains": [
-    "federalregister.gov"
+    "spaceweather.com"
    ],
-   "published": "2026-12-10T00:00+00:00",
+   "published": "2026-12-12T03:15+00:00",
    "topics": [
-    "정부·규제"
+    "Starlink·통신"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
   },
   {
-   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "domains": [
-    "nasa.gov"
+    "techcrunch.com"
    ],
-   "published": "2026-12-09T19:47+00:00",
+   "published": "2026-12-12T01:39+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nebraska Planning to Rebid SpaceX BEAD Locations",
+   "url": "https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-11T22:02+00:00",
    "topics": [
     "기타"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-11T20:57+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Ligado Says Government's Position in Takings Case Still Threatens Spectrum Licenses",
+   "url": "https://broadbandbreakfast.com/ligado-says-governments-position-in-takings-case-still-threatens-spectrum-licenses/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-11T19:15+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-11T18:58+00:00",
+   "topics": [
+    "금융·IPO",
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "CN takes delivery of its first battery-electric locomotive",
+   "url": "https://driveteslacanada.ca/news/cn-first-battery-electric-locomotive/?utm_source=rss&utm_medium=rss&utm_campaign=cn-first-battery-electric-locomotive",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-11T17:01+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without SpaceX, is overstated",
+   "url": "https://www.spaceintelreport.com/planet-labs-well-launch-60-satellites-in-2027-launcher-supply-bottleneck-even-without-spacex-is-overstated/?utm_source=rss&utm_medium=rss&utm_campaign=planet-labs-well-launch-60-satellites-in-2027-launcher-supply-bottleneck-even-without-spacex-is-overstated",
+   "domains": [
+    "spaceintelreport.com"
+   ],
+   "published": "2026-12-11T16:56+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "domains": [
+    "techdirt.com"
+   ],
+   "published": "2026-12-11T15:58+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Danielle Thumann Severs Tells Luján Her Testimony Was Always Truthful",
+   "url": "https://broadbandbreakfast.com/danielle-thumann-severs-tells-lujan-her-testimony-was-always-truthful/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-11T15:43+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
+   "url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-11T15:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX launches mysterious US spy satellite to orbit from California",
@@ -208,137 +326,6 @@
    "published": "2026-12-10T12:00+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX just fired its harshest shot yet at AT&T",
-   "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-10T07:22+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-10T02:03+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
-   "url": "https://earthskip.com/?place=starbase&trace=hn",
-   "domains": [
-    "earthskip.com"
-   ],
-   "published": "2026-12-10T00:55+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Meink: USSF Targeting Space-Based Interceptors Test in 2027",
-   "url": "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-10T00:03+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Accuses AT&T of Protecting Struggling Satellite Investments in FCC Filing",
-   "url": "https://driveteslacanada.ca/news/spacex-att-struggling-satellite-investments-fcc-filing/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-att-struggling-satellite-investments-fcc-filing",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-09T22:48+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Carr Says FCC Aims to Expand National Security Restrictions on Technology",
-   "url": "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-09T20:24+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-09T19:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Musk and Starlink Lobbied South Africa to Change Its Black Empowerment Laws",
-   "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-   "domains": [
-    "404media.co"
-   ],
-   "published": "2026-12-09T18:43+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16 gets first airspace hazard notice with Dec. 16-22 windows",
-   "url": "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/?utm_source=rss&utm_medium=rss&utm_campaign=starship-flight-16-hazard-windows",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-09T15:33+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SAS brings Starlink to its long-haul fleet with its first A350",
-   "url": "https://driveteslacanada.ca/news/sas-starlink-first-airbus-a350-long-haul/?utm_source=rss&utm_medium=rss&utm_campaign=sas-starlink-first-airbus-a350-long-haul",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-09T15:12+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1

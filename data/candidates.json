@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T15:00:42+00:00",
+ "generated_at": "2026-12-12T09:31:03+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 490,
+  "candidates_seen_30d": 476,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -87,22 +87,41 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 11,
+   "items_7d": 10,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 223.2
+   "score": 204.6
+  },
+  {
+   "domain": "spaceexplored.com",
+   "citations": 93,
+   "cited_by": [
+    "Electrek SpaceX"
+   ],
+   "sample": "https://spaceexplored.com",
+   "titles": [
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+   ],
+   "robots": "허용",
+   "feed": "https://spaceexplored.com/feed/",
+   "has_dates": true,
+   "items_7d": 0,
+   "kw_ratio": 0.24,
+   "verdict": "부분(날짜·최신성 미달)",
+   "score": 40.92
   },
   {
    "domain": "whatsapp.com",
-   "citations": 270,
+   "citations": 266,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early ",
-    "What’s the Tesla Rocket Roadster doing at the Starship launch pad"
+    "Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without",
+    "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early "
    ],
    "robots": "허용",
    "feed": "",
@@ -110,7 +129,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 27.0
+   "score": 26.6
   },
   {
    "domain": "future-advertising.com",
@@ -120,8 +139,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX launches mysterious US spy satellite to orbit from California",
-    "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says"
+    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t",
+    "SpaceX launches mysterious US spy satellite to orbit from California"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -139,8 +158,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX launches mysterious US spy satellite to orbit from California",
-    "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says"
+    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t",
+    "SpaceX launches mysterious US spy satellite to orbit from California"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -151,27 +170,8 @@
    "score": 18.6
   },
   {
-   "domain": "informatechtarget.com",
-   "citations": 93,
-   "cited_by": [
-    "Light Reading"
-   ],
-   "sample": "https://www.informatechtarget.com/",
-   "titles": [
-    "Opposition grows to NTIA's new BEAD deal with SpaceX",
-    "SpaceX's Grain spectrum buy under fire from AT&amp;T and Ukrainian groups"
-   ],
-   "robots": "허용",
-   "feed": "https://informatechtarget.com/feed/",
-   "has_dates": true,
-   "items_7d": 0,
-   "kw_ratio": 0.0,
-   "verdict": "부분(날짜·최신성 미달)",
-   "score": 18.6
-  },
-  {
    "domain": "addtoany.com",
-   "citations": 169,
+   "citations": 165,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -188,7 +188,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 16.9
+   "score": 16.5
   },
   {
    "domain": "apple.news",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 10
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 3
+   "spacex_items": 5
   },
   {
    "name": "Federal Register SpaceX",
@@ -267,9 +267,9 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 5
+   "result": "robots 확인 실패",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Spaceflight Now",
@@ -281,7 +281,7 @@
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Payload",
@@ -311,7 +311,7 @@
    "name": "Space Intel Report",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Orbital Today",
@@ -365,13 +365,13 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 5
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "RCR Wireless",
@@ -401,25 +401,25 @@
    "name": "Air & Space Forces",
    "result": "성공",
    "items": 9,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Defense News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 46,
+   "items": 45,
    "spacex_items": 3
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -449,7 +449,7 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "GDELT SpaceX",
@@ -467,25 +467,25 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 33
+   "spacex_items": 25
   }
  ],
  "blocked_cited": {
-  "twitter.com": 44,
-  "x.com": 30,
-  "reddit.com": 12,
-  "t.co": 8,
-  "google.com": 5,
-  "yahoo.com": 4,
-  "bloomberg.com": 4,
-  "cnbc.com": 4,
+  "twitter.com": 39,
+  "x.com": 27,
+  "reddit.com": 11,
+  "yahoo.com": 5,
+  "t.co": 5,
+  "google.com": 4,
+  "bloomberg.com": 3,
   "arstechnica.com": 3,
+  "cnbc.com": 3,
   "sec.gov": 2
  },
  "stats": {
-  "requests": 152,
+  "requests": 148,
   "blocked_skipped": 0,
-  "robots_denied": 3,
+  "robots_denied": 4,
   "errors": 8,
   "blocked_contacted": 0
  }
