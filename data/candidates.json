@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T04:22:42+00:00",
+ "generated_at": "2026-12-13T21:29:15+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 468,
+  "candidates_seen_30d": 473,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -49,10 +49,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 90,
+   "items_7d": 91,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1692.6
+   "score": 1711.2
   },
   {
    "domain": "9to5toys.com",
@@ -87,10 +87,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 10,
+   "items_7d": 8,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 204.6
+   "score": 167.4
   },
   {
    "domain": "spaceexplored.com",
@@ -139,8 +139,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t",
-    "SpaceX launches mysterious US spy satellite to orbit from California (video)"
+    "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed",
+    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -158,8 +158,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t",
-    "SpaceX launches mysterious US spy satellite to orbit from California (video)"
+    "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed",
+    "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of t"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -213,9 +213,9 @@
  "seeds": [
   {
    "name": "Teslarati SpaceX",
-   "result": "오류: TimeoutError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 10
   },
   {
    "name": "TechCrunch SpaceX",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 8
   },
   {
    "name": "Federal Register SpaceX",
@@ -269,7 +269,7 @@
    "name": "NASASpaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 6
   },
   {
    "name": "Spaceflight Now",
@@ -315,7 +315,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -345,19 +345,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 5
+   "spacex_items": 4
   },
   {
    "name": "Light Reading",
@@ -375,7 +375,7 @@
   },
   {
    "name": "RCR Wireless",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -419,7 +419,7 @@
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 2
   },
   {
    "name": "Tesla Oracle",
@@ -429,7 +429,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -453,13 +453,13 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 20
+   "spacex_items": 38
   }
  ],
  "blocked_cited": {
-  "twitter.com": 39,
-  "x.com": 20,
-  "reddit.com": 10,
-  "t.co": 8,
+  "twitter.com": 43,
+  "x.com": 32,
+  "reddit.com": 11,
+  "t.co": 9,
+  "bloomberg.com": 4,
   "google.com": 4,
-  "bloomberg.com": 3,
-  "cnbc.com": 3,
-  "yahoo.com": 2,
-  "reuters.com": 2,
-  "sec.gov": 1
+  "cnbc.com": 4,
+  "yahoo.com": 3,
+  "theverge.com": 2,
+  "sec.gov": 2
  },
  "stats": {
-  "requests": 160,
+  "requests": 153,
   "blocked_skipped": 0,
-  "robots_denied": 6,
-  "errors": 14,
+  "robots_denied": 3,
+  "errors": 8,
   "blocked_contacted": 0
  }
 }
