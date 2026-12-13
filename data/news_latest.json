@@ -1,8 +1,34 @@
 {
- "generated_at": "2026-12-12T09:31:03+00:00",
- "count_48h": 25,
- "new_this_run": 11,
+ "generated_at": "2026-12-13T04:22:42+00:00",
+ "count_48h": 14,
+ "new_this_run": 2,
  "items": [
+  {
+   "title": "Starship has arrived: Super Heavy booster in Florida before first launch",
+   "url": "https://www.floridatoday.com/picture-gallery/tech/science/space/2026/12/12/starship-is-here-spacex-starship-super-heavy-booster-arrives-in-florida/93206813007/",
+   "domains": [
+    "floridatoday.com"
+   ],
+   "published": "2026-12-13T00:52+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting",
+   "url": "https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-12T09:58+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Starlink Crash Viewer",
    "url": "https://spaceweather.com/starlink/?bg=dark",
@@ -156,176 +182,6 @@
    "published": "2026-12-11T14:21+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Lawmakers Question NORAD Nominee over Deadly Aerial Attack in Iran War",
-   "url": "https://www.airandspaceforces.com/lawmakers-grill-norad-nominee-over-deadly-aerial-attacks/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-11T00:57+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Space Command nominee confronts senators’ concerns over SpaceX reliance",
-   "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller/",
-   "domains": [
-    "defensescoop.com"
-   ],
-   "published": "2026-12-10T23:21+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-10T21:46+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-10T21:46+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
-   "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-10T21:08+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Doesn’t Need More Spectrum for Mobile Service, Exec. Says",
-   "url": "https://broadbandbreakfast.com/spacex-doesnt-need-more-spectrum-for-mobile-service-exec-says/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-10T20:43+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Secures Colossus 3 Approval, Targets April 2027 Construction Start",
-   "url": "https://driveteslacanada.ca/news/spacex-colossus-3-supercomputer-campus-arizona-approval/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-colossus-3-supercomputer-campus-arizona-approval",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-10T16:06+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
-   "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
-   "domains": [
-    "defensenews.com"
-   ],
-   "published": "2026-12-10T15:52+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "console.spacexsi.com is DOWN",
-   "url": "https://console.spacexsi.com/team/default/api-keys",
-   "domains": [
-    "spacexsi.com"
-   ],
-   "published": "2026-12-10T15:48+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-   "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-10T14:43+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nexstar Held Talks with Anson Funds on M&A, Ways to Unlock Spectrum Value",
-   "url": "https://broadbandbreakfast.com/nexstar-held-talks-with-anson-funds-on-ma-ways-to-unlock-spectrum-value/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-10T13:25+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Public Companies Spent Record Sums Buying Startups This Year",
-   "url": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-10T12:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
-   "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-10T12:00+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
