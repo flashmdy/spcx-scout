@@ -1,8 +1,128 @@
 {
- "generated_at": "2026-12-13T21:29:15+00:00",
- "count_48h": 11,
- "new_this_run": 6,
+ "generated_at": "2026-12-14T13:59:22+00:00",
+ "count_48h": 16,
+ "new_this_run": 9,
  "items": [
+  {
+   "title": "The Divide: Blair Levin on SpaceX's BEAD strategy",
+   "url": "https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy",
+   "domains": [
+    "lightreading.com"
+   ],
+   "published": "2026-12-14T13:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "CoBank Not Backing Down after Court Setback in Debt Battle with Cable One",
+   "url": "https://broadbandbreakfast.com/cobank-not-backing-down-after-court-setback-in-debt-battle-with-cable-one/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-14T12:48+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink Mobile: Our pending 800-MHz purchase gives us enough spectrum to compete with AT&T, T-Mobile, Verizon",
+   "url": "https://www.spaceintelreport.com/starlink-mobile-our-pending-800-mhz-purchase-gives-us-enough-spectrum-to-compete-with-att-t-mobile-verizon/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-mobile-our-pending-800-mhz-purchase-gives-us-enough-spectrum-to-compete-with-att-t-mobile-verizon",
+   "domains": [
+    "spaceintelreport.com"
+   ],
+   "published": "2026-12-14T12:00+00:00",
+   "topics": [
+    "정부·규제",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-14T12:00+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+   "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-14T11:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Jensen Huang and Elon Musk have triggered alarm in telecom",
+   "url": "https://www.lightreading.com/5g/jensen-huang-and-elon-musk-have-triggered-alarm-in-telecom",
+   "domains": [
+    "lightreading.com"
+   ],
+   "published": "2026-12-14T08:30+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches classified Space Force mission from California (video, photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-14T04:25+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-14T03:15+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-14T01:15+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
    "url": "https://driveteslacanada.ca/news/spacex-booster-23-static-fire-florida-booster-24-arrives/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-booster-23-static-fire-florida-booster-24-arrives",
@@ -90,58 +210,6 @@
    "published": "2026-12-12T15:50+00:00",
    "topics": [
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting",
-   "url": "https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-12T09:58+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink Crash Viewer",
-   "url": "https://spaceweather.com/starlink/?bg=dark",
-   "domains": [
-    "spaceweather.com"
-   ],
-   "published": "2026-12-12T03:15+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-12T01:39+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nebraska Planning to Rebid SpaceX BEAD Locations",
-   "url": "https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-11T22:02+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
