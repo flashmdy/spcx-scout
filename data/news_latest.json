@@ -1,8 +1,192 @@
 {
- "generated_at": "2026-12-14T13:59:22+00:00",
- "count_48h": 16,
- "new_this_run": 9,
+ "generated_at": "2026-12-15T13:53:59+00:00",
+ "count_48h": 26,
+ "new_this_run": 14,
  "items": [
+  {
+   "title": "America’s First Cable TV Company is Rebranding as Service Electric Broadband",
+   "url": "https://broadbandbreakfast.com/americas-first-cable-tv-company-is-rebranding-as-service-electric-broadband/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-15T12:40+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-15T12:00+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed",
+   "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-12-15T00:44+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+   "url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+   "domains": [
+    "twz.com"
+   ],
+   "published": "2026-12-14T18:38-05:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX seeks to quadruple launches; park officials struggle to protect wildlife",
+   "url": "https://foxsanantonio.com/news/local/spacex-seeking-to-quadruple-launches-as-park-officials-struggle-to-protect-wildlife-starbase-rockets-texas-boca-chica-state-park-elon-musk-faa",
+   "domains": [
+    "foxsanantonio.com"
+   ],
+   "published": "2026-12-14T23:10+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-14T22:58+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starship Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "domains": [
+    "spacex.com"
+   ],
+   "published": "2026-12-14T21:30+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-14T20:36+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Targets December 20 for Starship Flight 16, Both Catches Planned",
+   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-december-20-launch",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-14T20:25+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What Exactly Is the Rapidly Expanding Space Data Network? Space Force Leaders Explain",
+   "url": "https://www.airandspaceforces.com/space-data-network-space-force-leaders-explain/",
+   "domains": [
+    "airandspaceforces.com"
+   ],
+   "published": "2026-12-14T20:15+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends billions if market isn’t global",
+   "url": "https://www.spaceintelreport.com/globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global/?utm_source=rss&utm_medium=rss&utm_campaign=globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global",
+   "domains": [
+    "spaceintelreport.com"
+   ],
+   "published": "2026-12-14T20:06+00:00",
+   "topics": [
+    "정부·규제",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Raised Some Baseline Prices in Recent Months: Report",
+   "url": "https://broadbandbreakfast.com/spacex-raised-some-baseline-prices-in-recent-months-report/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-14T19:38+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+   "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+   "domains": [
+    "electrek.co"
+   ],
+   "published": "2026-12-14T14:28+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+   "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-14T14:00+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "The Divide: Blair Levin on SpaceX's BEAD strategy",
    "url": "https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy",
@@ -158,58 +342,6 @@
    "published": "2026-12-13T15:00+00:00",
    "topics": [
     "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-13T13:23+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-13T12:59+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship has arrived: Super Heavy booster in Florida before first launch",
-   "url": "https://www.floridatoday.com/picture-gallery/tech/science/space/2026/12/12/starship-is-here-spacex-starship-super-heavy-booster-arrives-in-florida/93206813007/",
-   "domains": [
-    "floridatoday.com"
-   ],
-   "published": "2026-12-13T00:52+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
-   "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-12T15:50+00:00",
-   "topics": [
-    "테슬라·머스크"
    ],
    "official": false,
    "score": 1

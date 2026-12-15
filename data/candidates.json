@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:59:22+00:00",
+ "generated_at": "2026-12-15T13:53:59+00:00",
  "signals": {
   "candidates_passed": 0,
   "candidates_seen_30d": 470,
@@ -24,8 +24,8 @@
    ],
    "sample": "https://9to5mac.com/",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
@@ -43,16 +43,16 @@
    ],
    "sample": "https://9to5google.com/",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 93,
+   "items_7d": 100,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1748.4
+   "score": 1878.6
   },
   {
    "domain": "9to5toys.com",
@@ -62,8 +62,8 @@
    ],
    "sample": "https://9to5toys.com/",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "https://9to5toys.com/feed/",
@@ -81,8 +81,8 @@
    ],
    "sample": "https://dronedj.com",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
@@ -100,8 +100,8 @@
    ],
    "sample": "https://spaceexplored.com",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "https://spaceexplored.com/feed/",
@@ -113,15 +113,15 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 257,
+   "citations": 251,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "Starlink Mobile: Our pending 800-MHz purchase gives us enough spectrum to compete with AT&",
-    "Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without"
+    "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends b",
+    "Starlink Mobile: Our pending 800-MHz purchase gives us enough spectrum to compete with AT&"
    ],
    "robots": "허용",
    "feed": "",
@@ -129,7 +129,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 25.7
+   "score": 25.1
   },
   {
    "domain": "future-advertising.com",
@@ -139,8 +139,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "NASA maps previously unknown structures at the most distant edges of our solar system",
-    "SpaceX launches classified Space Force mission from California (video, photos)"
+    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space ",
+    "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -158,8 +158,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "NASA maps previously unknown structures at the most distant edges of our solar system",
-    "SpaceX launches classified Space Force mission from California (video, photos)"
+    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space ",
+    "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -171,7 +171,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 160,
+   "citations": 156,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -180,7 +180,7 @@
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
     "NASA Rejoices in First Images from Roman Space Telescope",
-    "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire"
+    "NASA Rejoices in First Images from Roman Space Telescope"
    ],
    "robots": "허용",
    "feed": "",
@@ -188,7 +188,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 16.0
+   "score": 15.6
   },
   {
    "domain": "apple.news",
@@ -198,8 +198,8 @@
    ],
    "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
    "titles": [
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-    "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse"
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
    ],
    "robots": "허용",
    "feed": "",
@@ -226,8 +226,8 @@
   {
    "name": "Electrek SpaceX",
    "result": "성공",
-   "items": 86,
-   "spacex_items": 80
+   "items": 87,
+   "spacex_items": 81
   },
   {
    "name": "CBS News Technology",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 11
   },
   {
    "name": "Federal Register SpaceX",
@@ -267,9 +267,9 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 6
   },
   {
    "name": "Spaceflight Now",
@@ -281,7 +281,7 @@
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Payload",
@@ -311,7 +311,7 @@
    "name": "Space Intel Report",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "Orbital Today",
@@ -381,9 +381,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 25,
+   "spacex_items": 1
   },
   {
    "name": "Breaking Defense",
@@ -413,13 +413,13 @@
    "name": "The War Zone",
    "result": "성공",
    "items": 33,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -449,7 +449,7 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 6
   },
   {
    "name": "GDELT SpaceX",
@@ -465,28 +465,28 @@
   },
   {
    "name": "Hacker News Starlink",
-   "result": "오류: TimeoutError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 50,
+   "spacex_items": 32
   }
  ],
  "blocked_cited": {
-  "twitter.com": 35,
-  "x.com": 26,
-  "reddit.com": 9,
-  "t.co": 5,
+  "twitter.com": 40,
+  "x.com": 30,
+  "reddit.com": 10,
+  "t.co": 9,
+  "bloomberg.com": 4,
+  "yahoo.com": 4,
   "google.com": 4,
-  "bloomberg.com": 3,
-  "yahoo.com": 3,
-  "theverge.com": 2,
-  "sec.gov": 2,
-  "apnews.com": 1
+  "cnbc.com": 4,
+  "arstechnica.com": 3,
+  "theverge.com": 2
  },
  "stats": {
-  "requests": 147,
+  "requests": 150,
   "blocked_skipped": 0,
-  "robots_denied": 4,
-  "errors": 10,
+  "robots_denied": 3,
+  "errors": 7,
   "blocked_contacted": 0
  }
 }
