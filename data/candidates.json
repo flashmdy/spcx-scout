@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T13:53:59+00:00",
+ "generated_at": "2026-12-16T08:31:21+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 470,
+  "candidates_seen_30d": 473,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -87,10 +87,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 8,
+   "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 167.4
+   "score": 186.0
   },
   {
    "domain": "spaceexplored.com",
@@ -113,7 +113,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 251,
+   "citations": 244,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -129,7 +129,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 25.1
+   "score": 24.4
   },
   {
    "domain": "future-advertising.com",
@@ -139,8 +139,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space ",
-    "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth"
+    "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space "
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -158,8 +158,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space ",
-    "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth"
+    "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+    "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space "
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -171,7 +171,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 156,
+   "citations": 153,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -179,7 +179,7 @@
    ],
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
-    "NASA Rejoices in First Images from Roman Space Telescope",
+    "ESA Makes “Historic Decision” For Future Spaceflight",
     "NASA Rejoices in First Images from Roman Space Telescope"
    ],
    "robots": "허용",
@@ -188,7 +188,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 15.6
+   "score": 15.3
   },
   {
    "domain": "apple.news",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 10
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 11
+   "spacex_items": 10
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,7 +262,7 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 11,
+   "items": 8,
    "spacex_items": 0
   },
   {
@@ -281,7 +281,7 @@
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Payload",
@@ -293,19 +293,19 @@
    "name": "Universe Today",
    "result": "성공",
    "items": 20,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "European Spaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Space Intel Report",
@@ -341,7 +341,7 @@
    "name": "NASA",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "US Space Force",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 4
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -412,8 +412,8 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 33,
-   "spacex_items": 4
+   "items": 35,
+   "spacex_items": 3
   },
   {
    "name": "Drive Tesla Canada",
@@ -449,7 +449,7 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 6
+   "spacex_items": 5
   },
   {
    "name": "GDELT SpaceX",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 32
+   "spacex_items": 12
   }
  ],
  "blocked_cited": {
-  "twitter.com": 40,
+  "twitter.com": 38,
   "x.com": 30,
-  "reddit.com": 10,
-  "t.co": 9,
+  "reddit.com": 8,
+  "t.co": 7,
+  "sec.gov": 5,
   "bloomberg.com": 4,
-  "yahoo.com": 4,
   "google.com": 4,
-  "cnbc.com": 4,
   "arstechnica.com": 3,
-  "theverge.com": 2
+  "theverge.com": 2,
+  "yahoo.com": 1
  },
  "stats": {
   "requests": 150,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 7,
+  "errors": 6,
   "blocked_contacted": 0
  }
 }

@@ -1,8 +1,153 @@
 {
- "generated_at": "2026-12-15T13:53:59+00:00",
- "count_48h": 26,
- "new_this_run": 14,
+ "generated_at": "2026-12-16T08:31:21+00:00",
+ "count_48h": 30,
+ "new_this_run": 11,
  "items": [
+  {
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-15T18:21+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+   "domains": [
+    "tomshardware.com"
+   ],
+   "published": "2026-12-16T01:25+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-12-16T00:57+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center",
+   "url": "https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1",
+   "domains": [
+    "kagi.com"
+   ],
+   "published": "2026-12-16T00:45+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-16T00:39+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+   "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-15T22:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC Clears $8 Billion Rocket Lab-Iridium Deal",
+   "url": "https://broadbandbreakfast.com/fcc-clears-8-billion-rocket-lab-iridium-deal/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-15T20:36+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starship Flight 16 targets catching both stages on December 20 after FAA licence update",
+   "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/?utm_source=rss&utm_medium=rss&utm_campaign=faa-starship-licence-flight-16-double-catch",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-15T19:48+00:00",
+   "topics": [
+    "정부·규제",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Satellites Can Detect AI Data Center Pollution From Space",
+   "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+   "domains": [
+    "universetoday.com"
+   ],
+   "published": "2026-12-15T18:05+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "2026 Wrapped: Space Policy",
+   "url": "https://payloadspace.com/2026-wrapped-space-policy/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-15T17:10+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Where did 176 Starlink satellites go?",
+   "url": "https://skylens.yantraai.app/orbit-changes-2026.html",
+   "domains": [
+    "yantraai.app"
+   ],
+   "published": "2026-12-15T14:42+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "America’s First Cable TV Company is Rebranding as Service Electric Broadband",
    "url": "https://broadbandbreakfast.com/americas-first-cable-tv-company-is-rebranding-as-service-electric-broadband/",
@@ -249,99 +394,6 @@
    "published": "2026-12-14T11:00+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Jensen Huang and Elon Musk have triggered alarm in telecom",
-   "url": "https://www.lightreading.com/5g/jensen-huang-and-elon-musk-have-triggered-alarm-in-telecom",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-14T08:30+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches classified Space Force mission from California (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-14T04:25+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-14T03:15+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-14T01:15+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-   "url": "https://driveteslacanada.ca/news/spacex-booster-23-static-fire-florida-booster-24-arrives/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-booster-23-static-fire-florida-booster-24-arrives",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-13T16:46+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Drive Tesla Download: Top Stories for December 7-13",
-   "url": "https://driveteslacanada.ca/news/drive-tesla-download-december-7-13/?utm_source=rss&utm_medium=rss&utm_campaign=drive-tesla-download-december-7-13",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-13T16:13+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-   "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-13T15:00+00:00",
-   "topics": [
-    "AI·xAI"
    ],
    "official": false,
    "score": 1
