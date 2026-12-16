@@ -1,16 +1,16 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-16 17:31 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-17 06:01 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
 | 차단 사이트 접속 | ✅ 0건 |
 | 씨앗 출처 성공 | 35/43 |
 | 기계 시험 통과 후보 | 0 |
-| 최근 30일 본 후보 | 473 |
+| 최근 30일 본 후보 | 478 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, RCR Wireless, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 11 / 30 / 463 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 4 / 21 / 453 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -19,7 +19,7 @@
 | # | 사이트 | 판정 | 인용 | 7일 글 | SpaceX 비율 | 피드 |
 |---|---|---|---|---|---|---|
 | 1 | 9to5mac.com | △ 부분(SpaceX 글 없음) | 124 | 100 | 0% | [피드](https://9to5mac.com/feed/) |
-| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 100 | 0% | [피드](https://9to5google.com/feed/) |
+| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 99 | 0% | [피드](https://9to5google.com/feed/) |
 | 3 | 9to5toys.com | △ 부분(SpaceX 글 없음) | 93 | 50 | 0% | [피드](https://9to5toys.com/feed/) |
 | 4 | dronedj.com | △ 부분(SpaceX 글 없음) | 93 | 9 | 0% | [피드](https://dronedj.com/feed/) |
 | 5 | spaceexplored.com | △ 부분(날짜·최신성 미달) | 93 | 0 | 24% | [피드](https://spaceexplored.com/feed/) |
@@ -49,23 +49,23 @@
 | 출처 | 전체 | SpaceX |
 |---|---|---|
 | Electrek SpaceX | 87 | 81 |
+| Hacker News Starlink | 50 | 38 |
 | Federal Register SpaceX | 20 | 20 |
 | TechCrunch SpaceX | 18 | 15 |
-| Hacker News Starlink | 50 | 12 |
-| Teslarati SpaceX | 10 | 10 |
-| Space.com | 50 | 10 |
 | Hacker News SpaceX | 50 | 10 |
+| Teslarati SpaceX | 10 | 9 |
+| Space.com | 50 | 9 |
 | Spaceflight Now | 10 | 9 |
 | NASASpaceflight | 10 | 6 |
 | Crunchbase News | 10 | 5 |
 | Space Intel Report | 10 | 4 |
-| Light Reading | 50 | 3 |
-| The War Zone | 35 | 3 |
+| Light Reading | 50 | 4 |
+| The War Zone | 37 | 3 |
 | SpacePolicyOnline | 10 | 2 |
-| Broadband Breakfast | 15 | 2 |
 | Payload | 13 | 1 |
 | Universe Today | 20 | 1 |
 | NASA | 10 | 1 |
+| Broadband Breakfast | 15 | 1 |
 | Fierce Network | 25 | 1 |
 | DefenseScoop | 10 | 1 |
 | Air & Space Forces | 9 | 1 |
@@ -73,7 +73,7 @@
 | Tesla Oracle | 10 | 1 |
 | CBS News Technology | 30 | 0 |
 | Advanced Television | 10 | 0 |
-| SpaceNews | 8 | 0 |
+| SpaceNews | 9 | 0 |
 | Via Satellite | 10 | 0 |
 | European Spaceflight | 10 | 0 |
 | SpaceQ | 10 | 0 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-twitter.com 38, x.com 30, reddit.com 8, t.co 7, sec.gov 5, bloomberg.com 4, google.com 4, arstechnica.com 3, theverge.com 2, yahoo.com 1
+twitter.com 38, x.com 31, reddit.com 9, t.co 7, arstechnica.com 6, sec.gov 5, bloomberg.com 4, google.com 4, cnbc.com 4, yahoo.com 2
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-16 21:01 | 35/43 | 149 | 6 | 0 | 0 |
 | 2026-12-16 08:31 | 35/43 | 150 | 6 | 0 | 0 |
 | 2026-12-15 13:53 | 35/43 | 150 | 7 | 0 | 0 |
 | 2026-12-14 13:59 | 32/43 | 147 | 10 | 0 | 0 |
@@ -101,6 +102,5 @@ twitter.com 38, x.com 30, reddit.com 8, t.co 7, sec.gov 5, bloomberg.com 4, goog
 | 2026-12-11 15:00 | 35/43 | 152 | 8 | 0 | 0 |
 | 2026-12-10 22:36 | 35/43 | 153 | 7 | 0 | 0 |
 | 2026-12-10 02:58 | 35/43 | 167 | 11 | 0 | 0 |
-| 2026-12-09 11:16 | 34/43 | 150 | 9 | 0 | 0 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

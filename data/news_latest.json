@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T08:31:21+00:00",
- "count_48h": 30,
- "new_this_run": 11,
+ "generated_at": "2026-12-16T21:01:39+00:00",
+ "count_48h": 21,
+ "new_this_run": 4,
  "items": [
   {
    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -15,6 +15,58 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Starlink wins in small countries – but struggles elsewhere",
+   "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+   "domains": [
+    "zdnet.com"
+   ],
+   "published": "2026-12-16T20:48+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+   "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-16T18:25+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Bankrupt Brightspeed’s Fiber Revenue Failed to Cover Debt Obligations",
+   "url": "https://broadbandbreakfast.com/bankrupt-brightspeeds-fiber-revenue-failed-to-cover-debt-obligations/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-16T14:03+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX targets historic rocket recovery on next Starship flight",
+   "url": "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
+   "domains": [
+    "lightreading.com"
+   ],
+   "published": "2026-12-16T14:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
@@ -188,19 +240,6 @@
    "score": 1
   },
   {
-   "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
-   "url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
-   "domains": [
-    "twz.com"
-   ],
-   "published": "2026-12-14T18:38-05:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
    "title": "SpaceX seeks to quadruple launches; park officials struggle to protect wildlife",
    "url": "https://foxsanantonio.com/news/local/spacex-seeking-to-quadruple-launches-as-park-officials-struggle-to-protect-wildlife-starbase-rockets-texas-boca-chica-state-park-elon-musk-faa",
    "domains": [
@@ -236,164 +275,6 @@
    "published": "2026-12-14T21:30+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-14T20:36+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Targets December 20 for Starship Flight 16, Both Catches Planned",
-   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-december-20-launch",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-14T20:25+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What Exactly Is the Rapidly Expanding Space Data Network? Space Force Leaders Explain",
-   "url": "https://www.airandspaceforces.com/space-data-network-space-force-leaders-explain/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-14T20:15+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends billions if market isn’t global",
-   "url": "https://www.spaceintelreport.com/globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global/?utm_source=rss&utm_medium=rss&utm_campaign=globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global",
-   "domains": [
-    "spaceintelreport.com"
-   ],
-   "published": "2026-12-14T20:06+00:00",
-   "topics": [
-    "정부·규제",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Raised Some Baseline Prices in Recent Months: Report",
-   "url": "https://broadbandbreakfast.com/spacex-raised-some-baseline-prices-in-recent-months-report/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-14T19:38+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-   "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-14T14:28+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-   "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-14T14:00+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The Divide: Blair Levin on SpaceX's BEAD strategy",
-   "url": "https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-14T13:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "CoBank Not Backing Down after Court Setback in Debt Battle with Cable One",
-   "url": "https://broadbandbreakfast.com/cobank-not-backing-down-after-court-setback-in-debt-battle-with-cable-one/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-14T12:48+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink Mobile: Our pending 800-MHz purchase gives us enough spectrum to compete with AT&T, T-Mobile, Verizon",
-   "url": "https://www.spaceintelreport.com/starlink-mobile-our-pending-800-mhz-purchase-gives-us-enough-spectrum-to-compete-with-att-t-mobile-verizon/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-mobile-our-pending-800-mhz-purchase-gives-us-enough-spectrum-to-compete-with-att-t-mobile-verizon",
-   "domains": [
-    "spaceintelreport.com"
-   ],
-   "published": "2026-12-14T12:00+00:00",
-   "topics": [
-    "정부·규제",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-14T12:00+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
-   "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-14T11:00+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
