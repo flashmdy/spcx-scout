@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T05:48:33+00:00",
- "count_48h": 23,
- "new_this_run": 6,
+ "generated_at": "2026-12-17T12:58:40+00:00",
+ "count_48h": 26,
+ "new_this_run": 5,
  "items": [
   {
    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -15,6 +15,60 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
+   "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-17T12:43+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Why This VC Plans His Exit Before He Even Invests",
+   "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-17T12:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
+   "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-17T07:06+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-17T06:38+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’",
@@ -39,6 +93,19 @@
    "published": "2026-12-17T01:38+00:00",
    "topics": [
     "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Eutelsat: “OneWeb will rival Starshield”",
+   "url": "https://www.advanced-television.com/2026/12/17/eutelsat-oneweb-will-rival-starshield/",
+   "domains": [
+    "advanced-television.com"
+   ],
+   "published": "2026-12-17T01:33+00:00",
+   "topics": [
+    "국방"
    ],
    "official": false,
    "score": 1
@@ -275,32 +342,6 @@
    "published": "2026-12-15T14:42+00:00",
    "topics": [
     "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "America’s First Cable TV Company is Rebranding as Service Electric Broadband",
-   "url": "https://broadbandbreakfast.com/americas-first-cable-tv-company-is-rebranding-as-service-electric-broadband/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-15T12:40+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-15T12:00+00:00",
-   "topics": [
-    "금융·IPO"
    ],
    "official": false,
    "score": 1

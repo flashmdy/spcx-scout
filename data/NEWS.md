@@ -1,21 +1,24 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-17 14:48 (한국 시간) · 글 23건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-17 21:58 (한국 시간) · 글 26건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 금융·IPO (2)
 
+- [Millions of kids could own SpaceX stock by Christmas, Musk hints](https://www.teslarati.com/spacex-shares-trump-accounts-kids/) — teslarati.com · 12-17 16:06
 - [Bankrupt Brightspeed’s Fiber Revenue Failed to Cover Debt Obligations](https://broadbandbreakfast.com/bankrupt-brightspeeds-fiber-revenue-failed-to-cover-debt-obligations/) — broadbandbreakfast.com · 12-16 23:03
-- [Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results](https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/) — crunchbase.com · 12-15 21:00
 
-## 정부·규제 (3)
+## 정부·규제 (4)
 
+- [FCC Watchdog Urges Congressional Oversight of ODC Approvals](https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/) — payloadspace.com · 12-17 21:43
 - [Rocket Lab Set to Close Iridium Acquisition With FCC Approval](https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/) — satellitetoday.com · 12-17 06:06
 - [FCC Clears $8 Billion Rocket Lab-Iridium Deal](https://broadbandbreakfast.com/fcc-clears-8-billion-rocket-lab-iridium-deal/) — broadbandbreakfast.com · 12-16 05:36
 - [Starship Flight 16 targets catching both stages on December 20 after FAA licence update](https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/?utm_source=rss&utm_medium=rss&utm_campaign=faa-starship-licence-flight-16-double-catch) — driveteslacanada.ca · 12-16 04:48
 
-## 국방 (2)
+## 국방 (4)
 
+- [SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission) — space.com · 12-17 15:38
 - [Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’](https://www.airandspaceforces.com/space-force-launch-near-term-crunch/) — airandspaceforces.com · 12-17 13:13
+- [Eutelsat: “OneWeb will rival Starshield”](https://www.advanced-television.com/2026/12/17/eutelsat-oneweb-will-rival-starshield/) — advanced-television.com · 12-17 10:33
 - [Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force](https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/) — spaceflightnow.com · 12-16 09:39
 
 ## AI·xAI (4)
@@ -25,12 +28,11 @@
 - [MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center](https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1) — kagi.com · 12-16 09:45
 - [Satellites Can Detect AI Data Center Pollution From Space](https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space) — universetoday.com · 12-16 03:05
 
-## Starlink·통신 (4)
+## Starlink·통신 (3)
 
 - [Mark Carney Fined Over Friendship With CEO of Canada’s Starlink Alternative](https://driveteslacanada.ca/news/mark-carney-ethics-fine-telesat-ceo-friendship/?utm_source=rss&utm_medium=rss&utm_campaign=mark-carney-ethics-fine-telesat-ceo-friendship) — driveteslacanada.ca · 12-17 10:38
 - [Starlink wins in small countries – but struggles elsewhere](https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/) — zdnet.com · 12-17 05:48
 - [Where did 176 Starlink satellites go?](https://skylens.yantraai.app/orbit-changes-2026.html) — yantraai.app · 12-15 23:42
-- [America’s First Cable TV Company is Rebranding as Service Electric Broadband](https://broadbandbreakfast.com/americas-first-cable-tv-company-is-rebranding-as-service-electric-broadband/) — broadbandbreakfast.com · 12-15 21:40
 
 ## 발사·Starship (6)
 
@@ -41,8 +43,9 @@
 - [ESA Makes “Historic Decision” For Future Spaceflight](https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/) — spacepolicyonline.com · 12-16 09:57
 - [A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life](https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life) — space.com · 12-16 07:00
 
-## 기타 (2)
+## 기타 (3)
 
+- [Why This VC Plans His Exit Before He Even Invests](https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/) — crunchbase.com · 12-17 21:00
 - [States Concerned About Performance Testing, Accountability in SpaceX BEAD Deal, Officials Say](https://broadbandbreakfast.com/states-concerned-about-performance-testing-accountability-in-spacex-bead-deal-officials-say/) — broadbandbreakfast.com · 12-17 08:24
 - [2026 Wrapped: Space Policy](https://payloadspace.com/2026-wrapped-space-policy/) — payloadspace.com · 12-16 02:10
 
