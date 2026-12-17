@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T21:01:39+00:00",
- "count_48h": 21,
- "new_this_run": 4,
+ "generated_at": "2026-12-17T05:48:33+00:00",
+ "count_48h": 23,
+ "new_this_run": 6,
  "items": [
   {
    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -17,6 +17,72 @@
    "score": 3
   },
   {
+   "title": "Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’",
+   "url": "https://www.airandspaceforces.com/space-force-launch-near-term-crunch/",
+   "domains": [
+    "airandspaceforces.com"
+   ],
+   "published": "2026-12-17T04:13+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Mark Carney Fined Over Friendship With CEO of Canada’s Starlink Alternative",
+   "url": "https://driveteslacanada.ca/news/mark-carney-ethics-fine-telesat-ceo-friendship/?utm_source=rss&utm_medium=rss&utm_campaign=mark-carney-ethics-fine-telesat-ceo-friendship",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-17T01:38+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+   "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-16T23:45+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "States Concerned About Performance Testing, Accountability in SpaceX BEAD Deal, Officials Say",
+   "url": "https://broadbandbreakfast.com/states-concerned-about-performance-testing-accountability-in-spacex-bead-deal-officials-say/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-16T23:24+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval",
+   "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-16T21:06+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
    "title": "Starlink wins in small countries – but struggles elsewhere",
    "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
    "domains": [
@@ -25,6 +91,19 @@
    "published": "2026-12-16T20:48+00:00",
    "topics": [
     "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Four States Sue AI Companies to Require Safety Measures Before Release of ‘High-Risk’ Models",
+   "url": "https://broadbandbreakfast.com/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-16T18:43+00:00",
+   "topics": [
+    "AI·xAI"
    ],
    "official": false,
    "score": 1
@@ -222,59 +301,6 @@
    "published": "2026-12-15T12:00+00:00",
    "topics": [
     "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed",
-   "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
-   "domains": [
-    "wsj.com"
-   ],
-   "published": "2026-12-15T00:44+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX seeks to quadruple launches; park officials struggle to protect wildlife",
-   "url": "https://foxsanantonio.com/news/local/spacex-seeking-to-quadruple-launches-as-park-officials-struggle-to-protect-wildlife-starbase-rockets-texas-boca-chica-state-park-elon-musk-faa",
-   "domains": [
-    "foxsanantonio.com"
-   ],
-   "published": "2026-12-14T23:10+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-14T22:58+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16",
-   "url": "https://www.spacex.com/launches/starship-flight-16",
-   "domains": [
-    "spacex.com"
-   ],
-   "published": "2026-12-14T21:30+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
