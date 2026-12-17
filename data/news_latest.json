@@ -1,20 +1,126 @@
 {
- "generated_at": "2026-12-17T12:58:40+00:00",
- "count_48h": 26,
- "new_this_run": 5,
+ "generated_at": "2026-12-17T22:02:08+00:00",
+ "count_48h": 28,
+ "new_this_run": 9,
  "items": [
   {
-   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "title": "Meink: Space Force Will Consider Inland Locations for 3rd Launch Site",
+   "url": "https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/",
    "domains": [
-    "nasa.gov"
+    "airandspaceforces.com"
    ],
-   "published": "2026-12-15T18:21+00:00",
+   "published": "2026-12-17T21:21+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "ESA secures fresh $190M for ISR constellation, signs MaiaSpace launch contract, says attracted >$4B in private funds in 2026",
+   "url": "https://www.spaceintelreport.com/esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026",
+   "domains": [
+    "spaceintelreport.com"
+   ],
+   "published": "2026-12-17T20:41+00:00",
    "topics": [
     "발사·Starship"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+   "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-17T18:35+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
+   "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
+   "domains": [
+    "cbsnews.com"
+   ],
+   "published": "2026-12-17T13:22-05:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+   "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-17T17:00+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
+   "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-17T16:44+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "MDA Space signs Indian customer for CHORUS radar data",
+   "url": "https://spaceq.ca/mda-space-chorus-radar-data-india/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-17T16:40+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink ranks in the top five internet providers across 114 countries and territories",
+   "url": "https://driveteslacanada.ca/news/starlink-cloudflare-top-five-internet-providers-114-countries/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-cloudflare-top-five-internet-providers-114-countries",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-17T16:17+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-17T13:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
@@ -263,85 +369,6 @@
    "topics": [
     "국방",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-   "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-15T22:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC Clears $8 Billion Rocket Lab-Iridium Deal",
-   "url": "https://broadbandbreakfast.com/fcc-clears-8-billion-rocket-lab-iridium-deal/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-15T20:36+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16 targets catching both stages on December 20 after FAA licence update",
-   "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/?utm_source=rss&utm_medium=rss&utm_campaign=faa-starship-licence-flight-16-double-catch",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-15T19:48+00:00",
-   "topics": [
-    "정부·규제",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Satellites Can Detect AI Data Center Pollution From Space",
-   "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-   "domains": [
-    "universetoday.com"
-   ],
-   "published": "2026-12-15T18:05+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "2026 Wrapped: Space Policy",
-   "url": "https://payloadspace.com/2026-wrapped-space-policy/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-15T17:10+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Where did 176 Starlink satellites go?",
-   "url": "https://skylens.yantraai.app/orbit-changes-2026.html",
-   "domains": [
-    "yantraai.app"
-   ],
-   "published": "2026-12-15T14:42+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1

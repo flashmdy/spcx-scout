@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T12:58:40+00:00",
+ "generated_at": "2026-12-17T22:02:08+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 472,
+  "candidates_seen_30d": 473,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -49,10 +49,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 100,
+   "items_7d": 99,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1878.6
+   "score": 1860.0
   },
   {
    "domain": "9to5toys.com",
@@ -120,8 +120,8 @@
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends b",
-    "Starlink Mobile: Our pending 800-MHz purchase gives us enough spectrum to compete with AT&"
+    "ESA secures fresh $190M for ISR constellation, signs MaiaSpace launch contract, says attra",
+    "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends b"
    ],
    "robots": "허용",
    "feed": "",
@@ -139,8 +139,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-    "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 20"
+    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -158,8 +158,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-    "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 20"
+    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -179,8 +179,8 @@
    ],
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
-    "Eutelsat: “OneWeb will rival Starshield”",
-    "ESA Makes “Historic Decision” For Future Spaceflight"
+    "ESA Makes “Historic Decision” For Future Spaceflight",
+    "NASA Rejoices in First Images from Roman Space Telescope"
    ],
    "robots": "허용",
    "feed": "",
@@ -233,7 +233,7 @@
    "name": "CBS News Technology",
    "result": "성공",
    "items": 30,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Space.com",
@@ -245,13 +245,13 @@
    "name": "Advanced Television",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 11
+   "spacex_items": 6
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,14 +262,14 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 9,
+   "items": 12,
    "spacex_items": 0
   },
   {
    "name": "NASASpaceflight",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 6
+   "result": "오류: HTTPError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Spaceflight Now",
@@ -323,7 +323,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Spaceflight Insider",
@@ -381,9 +381,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "성공",
-   "items": 25,
-   "spacex_items": 1
+   "result": "robots 거부",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Breaking Defense",
@@ -413,13 +413,13 @@
    "name": "The War Zone",
    "result": "성공",
    "items": 38,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -443,7 +443,7 @@
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Crunchbase News",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 33
+   "spacex_items": 28
   }
  ],
  "blocked_cited": {
-  "twitter.com": 42,
-  "x.com": 33,
+  "twitter.com": 36,
+  "x.com": 30,
   "reddit.com": 10,
-  "t.co": 7,
-  "cnbc.com": 6,
-  "arstechnica.com": 6,
-  "sec.gov": 5,
-  "bloomberg.com": 4,
+  "cnbc.com": 5,
+  "t.co": 4,
+  "arstechnica.com": 4,
   "google.com": 4,
-  "yahoo.com": 2
+  "sec.gov": 3,
+  "bloomberg.com": 3,
+  "reuters.com": 3
  },
  "stats": {
-  "requests": 153,
+  "requests": 148,
   "blocked_skipped": 0,
-  "robots_denied": 3,
-  "errors": 6,
+  "robots_denied": 4,
+  "errors": 7,
   "blocked_contacted": 0
  }
 }
