@@ -1,8 +1,139 @@
 {
- "generated_at": "2026-12-18T12:40:42+00:00",
- "count_48h": 29,
- "new_this_run": 1,
+ "generated_at": "2026-12-18T21:57:10+00:00",
+ "count_48h": 33,
+ "new_this_run": 10,
  "items": [
+  {
+   "title": "Tesla receives US$40 million for its Giga Texas chip research facility",
+   "url": "https://driveteslacanada.ca/news/tesla-40-million-texas-semiconductor-grant-giga-texas/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-40-million-texas-semiconductor-grant-giga-texas",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-18T21:33+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-18T20:51+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program",
+   "url": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-18T19:46+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "MDA Space Signs Mulit-Year Chorus Contract With Customer in India",
+   "url": "https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-18T19:44+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Senate Democrats challenge SpaceX’s BEAD broadband deal as FCC chair defends Starlink",
+   "url": "https://driveteslacanada.ca/news/senate-democrats-spacex-bead-agreement/?utm_source=rss&utm_medium=rss&utm_campaign=senate-democrats-spacex-bead-agreement",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-18T17:35+00:00",
+   "topics": [
+    "정부·규제",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Senate Dems Have Questions About SpaceX BEAD Deal",
+   "url": "https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-18T17:29+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-18T15:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M",
+   "url": "https://arxiv.org/abs/2611.34050",
+   "domains": [
+    "arxiv.org"
+   ],
+   "published": "2026-12-18T14:07+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "House Democrats Want to Block FCC from Issuing Licenses to SpaceX over Ukraine",
+   "url": "https://broadbandbreakfast.com/house-democrats-want-to-block-fcc-from-issuing-licenses-to-spacex-over-ukraine/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-18T14:05+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
+   "url": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-18T13:03+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
@@ -303,84 +434,6 @@
    "published": "2026-12-16T23:24+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval",
-   "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-16T21:06+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink wins in small countries – but struggles elsewhere",
-   "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
-   "domains": [
-    "zdnet.com"
-   ],
-   "published": "2026-12-16T20:48+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Four States Sue AI Companies to Require Safety Measures Before Release of ‘High-Risk’ Models",
-   "url": "https://broadbandbreakfast.com/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-16T18:43+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-   "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-16T18:25+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Bankrupt Brightspeed’s Fiber Revenue Failed to Cover Debt Obligations",
-   "url": "https://broadbandbreakfast.com/bankrupt-brightspeeds-fiber-revenue-failed-to-cover-debt-obligations/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-16T14:03+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX targets historic rocket recovery on next Starship flight",
-   "url": "https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-16T14:00+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
