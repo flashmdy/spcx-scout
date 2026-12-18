@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-17T22:02:08+00:00",
+ "generated_at": "2026-12-18T05:17:38+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 473,
+  "candidates_seen_30d": 468,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
    "GDELT Starlink",
    "Orbital Today",
-   "RCR Wireless",
    "Telecompetitor",
    "US Space Force",
    "VentureBeat"
@@ -49,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 99,
+   "items_7d": 96,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1860.0
+   "score": 1804.2
   },
   {
    "domain": "9to5toys.com",
@@ -113,7 +112,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 237,
+   "citations": 230,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -129,7 +128,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 23.7
+   "score": 23.0
   },
   {
    "domain": "future-advertising.com",
@@ -139,8 +138,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)"
+    "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -158,8 +157,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-    "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)"
+    "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+    "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -171,7 +170,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 149,
+   "citations": 145,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -188,7 +187,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 14.9
+   "score": 14.5
   },
   {
    "domain": "apple.news",
@@ -239,7 +238,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 10
   },
   {
    "name": "Advanced Television",
@@ -251,7 +250,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 6
+   "spacex_items": 7
   },
   {
    "name": "Federal Register SpaceX",
@@ -267,15 +266,15 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 5
   },
   {
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 9
+   "spacex_items": 8
   },
   {
    "name": "SpacePolicyOnline",
@@ -315,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -345,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,7 +364,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 4
   },
   {
    "name": "Light Reading",
@@ -375,15 +374,15 @@
   },
   {
    "name": "RCR Wireless",
-   "result": "일시 중지(5회 연속 실패)",
-   "items": 0,
+   "result": "성공",
+   "items": 10,
    "spacex_items": 0
   },
   {
    "name": "Fierce Network",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 25,
+   "spacex_items": 1
   },
   {
    "name": "Breaking Defense",
@@ -412,8 +411,8 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 38,
-   "spacex_items": 2
+   "items": 37,
+   "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
@@ -429,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -453,13 +452,13 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 28
+   "spacex_items": 11
   }
  ],
  "blocked_cited": {
-  "twitter.com": 36,
+  "twitter.com": 39,
   "x.com": 30,
-  "reddit.com": 10,
-  "cnbc.com": 5,
-  "t.co": 4,
+  "reddit.com": 9,
+  "t.co": 5,
   "arstechnica.com": 4,
   "google.com": 4,
-  "sec.gov": 3,
   "bloomberg.com": 3,
-  "reuters.com": 3
+  "reuters.com": 3,
+  "cnbc.com": 2,
+  "theverge.com": 1
  },
  "stats": {
-  "requests": 148,
+  "requests": 165,
   "blocked_skipped": 0,
-  "robots_denied": 4,
-  "errors": 7,
+  "robots_denied": 6,
+  "errors": 11,
   "blocked_contacted": 0
  }
 }

@@ -1,8 +1,47 @@
 {
- "generated_at": "2026-12-17T22:02:08+00:00",
+ "generated_at": "2026-12-18T05:17:38+00:00",
  "count_48h": 28,
- "new_this_run": 9,
+ "new_this_run": 4,
  "items": [
+  {
+   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-18T02:17+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-18T00:04+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Nearly 535,000 Locations Eligible for BEAD Cleanup Round So Far",
+   "url": "https://broadbandbreakfast.com/nearly-535-000-locations-eligible-for-bead-cleanup-round-so-far/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-17T22:11+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Meink: Space Force Will Consider Inland Locations for 3rd Launch Site",
    "url": "https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/",
@@ -26,6 +65,19 @@
    "published": "2026-12-17T20:41+00:00",
    "topics": [
     "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals",
+   "url": "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-17T19:39+00:00",
+   "topics": [
+    "정부·규제"
    ],
    "official": false,
    "score": 1
@@ -315,59 +367,6 @@
    ],
    "published": "2026-12-16T14:00+00:00",
    "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-   "domains": [
-    "tomshardware.com"
-   ],
-   "published": "2026-12-16T01:25+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "ESA Makes “Historic Decision” For Future Spaceflight",
-   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
-   "domains": [
-    "spacepolicyonline.com"
-   ],
-   "published": "2026-12-16T00:57+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center",
-   "url": "https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1",
-   "domains": [
-    "kagi.com"
-   ],
-   "published": "2026-12-16T00:45+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-16T00:39+00:00",
-   "topics": [
-    "국방",
     "발사·Starship"
    ],
    "official": false,
