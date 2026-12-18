@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:17:38+00:00",
+ "generated_at": "2026-12-18T12:40:42+00:00",
  "signals": {
   "candidates_passed": 0,
   "candidates_seen_30d": 468,
@@ -119,7 +119,7 @@
    ],
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
-    "ESA secures fresh $190M for ISR constellation, signs MaiaSpace launch contract, says attra",
+    "ESA secures $190M for ISR network; signs MaiaSpace launch contract; says agency attracted ",
     "Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends b"
    ],
    "robots": "허용",
@@ -170,7 +170,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 145,
+   "citations": 146,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -178,8 +178,8 @@
    ],
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
-    "ESA Makes “Historic Decision” For Future Spaceflight",
-    "NASA Rejoices in First Images from Roman Space Telescope"
+    "Could Musk’s 1 million satellite plan come unstuck?",
+    "ESA Makes “Historic Decision” For Future Spaceflight"
    ],
    "robots": "허용",
    "feed": "",
@@ -187,7 +187,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 14.5
+   "score": 14.6
   },
   {
    "domain": "apple.news",
@@ -244,7 +244,7 @@
    "name": "Advanced Television",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Hacker News SpaceX",
@@ -314,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -344,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -364,13 +364,13 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 4
+   "spacex_items": 1
   },
   {
    "name": "Light Reading",
    "result": "성공",
    "items": 50,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "RCR Wireless",
@@ -428,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -448,17 +448,17 @@
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 4
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -466,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 11
+   "spacex_items": 26
   }
  ],
  "blocked_cited": {
-  "twitter.com": 39,
+  "twitter.com": 38,
   "x.com": 30,
-  "reddit.com": 9,
+  "reddit.com": 10,
   "t.co": 5,
+  "cnbc.com": 4,
   "arstechnica.com": 4,
   "google.com": 4,
   "bloomberg.com": 3,
   "reuters.com": 3,
-  "cnbc.com": 2,
   "theverge.com": 1
  },
  "stats": {
-  "requests": 165,
+  "requests": 154,
   "blocked_skipped": 0,
-  "robots_denied": 6,
-  "errors": 11,
+  "robots_denied": 3,
+  "errors": 7,
   "blocked_contacted": 0
  }
 }

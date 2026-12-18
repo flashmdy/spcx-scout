@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T05:17:38+00:00",
- "count_48h": 28,
- "new_this_run": 4,
+ "generated_at": "2026-12-18T12:40:42+00:00",
+ "count_48h": 29,
+ "new_this_run": 1,
  "items": [
   {
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -12,6 +12,19 @@
    "published": "2026-12-18T02:17+00:00",
    "topics": [
     "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Could Musk’s 1 million satellite plan come unstuck?",
+   "url": "https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/",
+   "domains": [
+    "advanced-television.com"
+   ],
+   "published": "2026-12-18T02:01+00:00",
+   "topics": [
+    "테슬라·머스크"
    ],
    "official": false,
    "score": 1

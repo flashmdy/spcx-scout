@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-18 14:17 (한국 시간) · 글 28건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-18 21:40 (한국 시간) · 글 29건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 금융·IPO (2)
 
@@ -42,6 +42,10 @@
 - [ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware](https://www.nasaspaceflight.com/2026/12/esa-imm26/) — nasaspaceflight.com · 12-17 08:45
 - [A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028](https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028) — space.com · 12-17 03:25
 - [SpaceX targets historic rocket recovery on next Starship flight](https://www.lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight) — lightreading.com · 12-16 23:00
+
+## 테슬라·머스크 (1)
+
+- [Could Musk’s 1 million satellite plan come unstuck?](https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/) — advanced-television.com · 12-18 11:01
 
 ## 기타 (5)
 
