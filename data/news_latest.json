@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T17:00:38+00:00",
+ "generated_at": "2026-12-19T21:15:01+00:00",
  "count_48h": 28,
- "new_this_run": 4,
+ "new_this_run": 3,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -28,6 +28,45 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "\"Don't Panic\" – a new episode of Starship documentary",
+   "url": "https://www.spacex.com/content/starship/dont-panic",
+   "domains": [
+    "spacex.com"
+   ],
+   "published": "2026-12-19T21:09+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Struggles to Get Ottawa’s Response on Starlink Mobile Expansion in Canada",
+   "url": "https://driveteslacanada.ca/news/spacex-canada-starlink-mobile-expansion-delays/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-canada-starlink-mobile-expansion-delays",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-19T18:29+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T17:45+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
@@ -325,45 +364,6 @@
    "published": "2026-12-17T21:21+00:00",
    "topics": [
     "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "ESA secures fresh $190M for ISR constellation, signs MaiaSpace launch contract, says attracted >$4B in private funds in 2026",
-   "url": "https://www.spaceintelreport.com/esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026",
-   "domains": [
-    "spaceintelreport.com"
-   ],
-   "published": "2026-12-17T20:41+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals",
-   "url": "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-17T19:39+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
-   "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-17T18:35+00:00",
-   "topics": [
     "발사·Starship"
    ],
    "official": false,

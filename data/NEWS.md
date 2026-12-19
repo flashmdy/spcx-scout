@@ -1,29 +1,31 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-20 02:00 (한국 시간) · 글 28건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-20 06:15 (한국 시간) · 글 28건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
-## 정부·규제 (6)
+## 정부·규제 (5)
 
 - 🏛 [Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space](https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from) — federalregister.gov · 12-21 09:00
 - [Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program](https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/) — satellitetoday.com · 12-19 04:46
 - [Senate Democrats challenge SpaceX’s BEAD broadband deal as FCC chair defends Starlink](https://driveteslacanada.ca/news/senate-democrats-spacex-bead-agreement/?utm_source=rss&utm_medium=rss&utm_campaign=senate-democrats-spacex-bead-agreement) — driveteslacanada.ca · 12-19 02:35
 - [Senate Dems Have Questions About SpaceX BEAD Deal](https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/) — broadbandbreakfast.com · 12-19 02:29
 - [House Democrats Want to Block FCC from Issuing Licenses to SpaceX over Ukraine](https://broadbandbreakfast.com/house-democrats-want-to-block-fcc-from-issuing-licenses-to-spacex-over-ukraine/) — broadbandbreakfast.com · 12-18 23:05
-- [FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals](https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/) — broadbandbreakfast.com · 12-18 04:39
 
 ## 국방 (2)
 
 - [New Bill Will Hold [SpaceX] Accountable for Throttling Ukraine's Defenses](https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines) — house.gov · 12-19 07:35
 - [Meink: Space Force Will Consider Inland Locations for 3rd Launch Site](https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/) — airandspaceforces.com · 12-18 06:21
 
-## Starlink·통신 (3)
+## Starlink·통신 (4)
 
+- [SpaceX Struggles to Get Ottawa’s Response on Starlink Mobile Expansion in Canada](https://driveteslacanada.ca/news/spacex-canada-starlink-mobile-expansion-delays/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-canada-starlink-mobile-expansion-delays) — driveteslacanada.ca · 12-20 03:29
 - [SpaceX Defends Starlink Plan to Serve 400,000 Locations Without Subsidies](https://driveteslacanada.ca/news/spacex-starlink-bead-no-subsidies/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-bead-no-subsidies) — driveteslacanada.ca · 12-19 09:47
 - [Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M](https://arxiv.org/abs/2611.34050) — arxiv.org · 12-18 23:07
 - [Democrats Question SpaceX Favoritism in Rural Broadband Program](https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/) — payloadspace.com · 12-18 22:03
 
 ## 발사·Starship (11)
 
+- ["Don't Panic" – a new episode of Starship documentary](https://www.spacex.com/content/starship/dont-panic) — spacex.com · 12-20 06:09
+- [SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos) — space.com · 12-20 02:45
 - [SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt) — space.com · 12-20 00:41
 - [SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch) — space.com · 12-20 00:07
 - [SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live) — space.com · 12-19 22:00
@@ -33,8 +35,6 @@
 - [Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026](https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026) — space.com · 12-19 00:00
 - [SpaceX places first Starship booster on Florida launch pad ahead of testing](https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/) — spaceflightnow.com · 12-18 11:17
 - [NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi](https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi) — space.com · 12-18 09:04
-- [ESA secures fresh $190M for ISR constellation, signs MaiaSpace launch contract, says attracted >$4B in private funds in 2026](https://www.spaceintelreport.com/esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=esa-secures-fresh-190m-for-isr-constellation-signs-maiaspace-launch-contract-says-attracted-4b-in-private-funds-in-2026) — spaceintelreport.com · 12-18 05:41
-- [SpaceX moves its first Florida Starship booster onto pad 39A for a historic test](https://www.teslarati.com/spacex-starship-booster-24-florida-39a/) — teslarati.com · 12-18 03:35
 
 ## 테슬라·머스크 (2)
 
