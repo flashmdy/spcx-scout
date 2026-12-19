@@ -1,13 +1,10 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-19 14:07 (한국 시간) · 글 31건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-19 20:59 (한국 시간) · 글 32건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
-## 금융·IPO (1)
+## 정부·규제 (7)
 
-- [Millions of kids could own SpaceX stock by Christmas, Musk hints](https://www.teslarati.com/spacex-shares-trump-accounts-kids/) — teslarati.com · 12-17 16:06
-
-## 정부·규제 (6)
-
+- 🏛 [Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space](https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from) — federalregister.gov · 12-21 09:00
 - [Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program](https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/) — satellitetoday.com · 12-19 04:46
 - [Senate Democrats challenge SpaceX’s BEAD broadband deal as FCC chair defends Starlink](https://driveteslacanada.ca/news/senate-democrats-spacex-bead-agreement/?utm_source=rss&utm_medium=rss&utm_campaign=senate-democrats-spacex-bead-agreement) — driveteslacanada.ca · 12-19 02:35
 - [Senate Dems Have Questions About SpaceX BEAD Deal](https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/) — broadbandbreakfast.com · 12-19 02:29
@@ -15,11 +12,10 @@
 - [FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals](https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/) — broadbandbreakfast.com · 12-18 04:39
 - [FCC Watchdog Urges Congressional Oversight of ODC Approvals](https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/) — payloadspace.com · 12-17 21:43
 
-## 국방 (3)
+## 국방 (2)
 
 - [New Bill Will Hold [SpaceX] Accountable for Throttling Ukraine's Defenses](https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines) — house.gov · 12-19 07:35
 - [Meink: Space Force Will Consider Inland Locations for 3rd Launch Site](https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/) — airandspaceforces.com · 12-18 06:21
-- [SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission) — space.com · 12-17 15:38
 
 ## AI·xAI (1)
 
@@ -32,8 +28,9 @@
 - [Democrats Question SpaceX Favoritism in Rural Broadband Program](https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/) — payloadspace.com · 12-18 22:03
 - [Starlink ranks in the top five internet providers across 114 countries and territories](https://driveteslacanada.ca/news/starlink-cloudflare-top-five-internet-providers-114-countries/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-cloudflare-top-five-internet-providers-114-countries) — driveteslacanada.ca · 12-18 01:17
 
-## 발사·Starship (9)
+## 발사·Starship (10)
 
+- [Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/) — nasaspaceflight.com · 12-19 15:01
 - [Live coverage: SpaceX to launch Amazon Leo satellites from Florida](https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/) — spaceflightnow.com · 12-19 07:46
 - [What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline) — space.com · 12-19 05:51
 - [Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026](https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026) — space.com · 12-19 00:00
@@ -49,8 +46,9 @@
 - [Tesla receives US$40 million for its Giga Texas chip research facility](https://driveteslacanada.ca/news/tesla-40-million-texas-semiconductor-grant-giga-texas/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-40-million-texas-semiconductor-grant-giga-texas) — driveteslacanada.ca · 12-19 06:33
 - [Could Musk’s 1 million satellite plan come unstuck?](https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/) — advanced-television.com · 12-18 11:01
 
-## 기타 (5)
+## 기타 (6)
 
+- 🏛 [1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)](https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz) — federalregister.gov · 12-21 09:00
 - [MDA Space Signs Mulit-Year Chorus Contract With Customer in India](https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/) — satellitetoday.com · 12-19 04:44
 - [Nearly 535,000 Locations Eligible for BEAD Cleanup Round So Far](https://broadbandbreakfast.com/nearly-535-000-locations-eligible-for-bead-cleanup-round-so-far/) — broadbandbreakfast.com · 12-18 07:11
 - [MDA Space signs Indian customer for CHORUS radar data](https://spaceq.ca/mda-space-chorus-radar-data-india/) — spaceq.ca · 12-18 01:40

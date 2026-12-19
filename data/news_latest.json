@@ -1,8 +1,47 @@
 {
- "generated_at": "2026-12-19T05:07:07+00:00",
- "count_48h": 31,
+ "generated_at": "2026-12-19T11:59:52+00:00",
+ "count_48h": 32,
  "new_this_run": 3,
  "items": [
+  {
+   "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+   "domains": [
+    "federalregister.gov"
+   ],
+   "published": "2026-12-21T00:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+   "domains": [
+    "federalregister.gov"
+   ],
+   "published": "2026-12-21T00:00+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-19T06:01+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "SpaceX Defends Starlink Plan to Serve 400,000 Locations Without Subsidies",
    "url": "https://driveteslacanada.ca/news/spacex-starlink-bead-no-subsidies/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-bead-no-subsidies",
@@ -379,34 +418,6 @@
    "published": "2026-12-17T12:00+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
-   "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-17T07:06+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-17T06:38+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
