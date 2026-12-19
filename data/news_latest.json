@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T11:59:52+00:00",
- "count_48h": 32,
- "new_this_run": 3,
+ "generated_at": "2026-12-19T17:00:38+00:00",
+ "count_48h": 28,
+ "new_this_run": 4,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -28,6 +28,58 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T15:41+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T15:07+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Will we ever be able to accurately predict the northern lights?",
+   "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T15:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T13:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
@@ -313,111 +365,6 @@
    "published": "2026-12-17T18:35+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
-   "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
-   "domains": [
-    "cbsnews.com"
-   ],
-   "published": "2026-12-17T13:22-05:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
-   "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-17T17:00+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
-   "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-17T16:44+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "MDA Space signs Indian customer for CHORUS radar data",
-   "url": "https://spaceq.ca/mda-space-chorus-radar-data-india/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-17T16:40+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink ranks in the top five internet providers across 114 countries and territories",
-   "url": "https://driveteslacanada.ca/news/starlink-cloudflare-top-five-internet-providers-114-countries/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-cloudflare-top-five-internet-providers-114-countries",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-17T16:17+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-17T13:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
-   "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-17T12:43+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Why This VC Plans His Exit Before He Even Invests",
-   "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-17T12:00+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
