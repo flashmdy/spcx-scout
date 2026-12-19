@@ -1,8 +1,47 @@
 {
- "generated_at": "2026-12-18T21:57:10+00:00",
- "count_48h": 33,
- "new_this_run": 10,
+ "generated_at": "2026-12-19T05:07:07+00:00",
+ "count_48h": 31,
+ "new_this_run": 3,
  "items": [
+  {
+   "title": "SpaceX Defends Starlink Plan to Serve 400,000 Locations Without Subsidies",
+   "url": "https://driveteslacanada.ca/news/spacex-starlink-bead-no-subsidies/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-bead-no-subsidies",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-19T00:47+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-18T22:46+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "New Bill Will Hold [SpaceX] Accountable for Throttling Ukraine's Defenses",
+   "url": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines",
+   "domains": [
+    "house.gov"
+   ],
+   "published": "2026-12-18T22:35+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Tesla receives US$40 million for its Giga Texas chip research facility",
    "url": "https://driveteslacanada.ca/news/tesla-40-million-texas-semiconductor-grant-giga-texas/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-40-million-texas-semiconductor-grant-giga-texas",
@@ -368,72 +407,6 @@
    "topics": [
     "국방",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’",
-   "url": "https://www.airandspaceforces.com/space-force-launch-near-term-crunch/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-17T04:13+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Mark Carney Fined Over Friendship With CEO of Canada’s Starlink Alternative",
-   "url": "https://driveteslacanada.ca/news/mark-carney-ethics-fine-telesat-ceo-friendship/?utm_source=rss&utm_medium=rss&utm_campaign=mark-carney-ethics-fine-telesat-ceo-friendship",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-17T01:38+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Eutelsat: “OneWeb will rival Starshield”",
-   "url": "https://www.advanced-television.com/2026/12/17/eutelsat-oneweb-will-rival-starshield/",
-   "domains": [
-    "advanced-television.com"
-   ],
-   "published": "2026-12-17T01:33+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-   "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-16T23:45+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "States Concerned About Performance Testing, Accountability in SpaceX BEAD Deal, Officials Say",
-   "url": "https://broadbandbreakfast.com/states-concerned-about-performance-testing-accountability-in-spacex-bead-deal-officials-say/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-16T23:24+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
