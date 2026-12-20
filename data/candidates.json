@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:19:05+00:00",
+ "generated_at": "2026-12-20T21:34:08+00:00",
  "signals": {
   "candidates_passed": 2,
   "candidates_seen_30d": 454,
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 79,
+   "items_7d": 80,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1488.0
+   "score": 1506.6
   },
   {
    "domain": "9to5toys.com",
@@ -250,7 +250,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 8
   },
   {
    "name": "Federal Register SpaceX",
@@ -466,20 +466,20 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 40
+   "spacex_items": 15
   }
  ],
  "blocked_cited": {
-  "twitter.com": 40,
+  "twitter.com": 39,
   "x.com": 36,
-  "reddit.com": 9,
   "t.co": 8,
-  "cnbc.com": 5,
-  "arstechnica.com": 4,
+  "reddit.com": 8,
   "bloomberg.com": 3,
+  "arstechnica.com": 3,
   "google.com": 3,
-  "yahoo.com": 2,
-  "reuters.com": 2
+  "cnbc.com": 2,
+  "reuters.com": 2,
+  "theverge.com": 1
  },
  "stats": {
   "requests": 157,

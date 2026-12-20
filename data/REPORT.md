@@ -1,6 +1,6 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-21 02:19 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-21 06:34 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
@@ -10,7 +10,7 @@
 | 최근 30일 본 후보 | 454 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 5 / 27 / 438 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 0 / 21 / 436 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -19,7 +19,7 @@
 | # | 사이트 | 판정 | 인용 | 7일 글 | SpaceX 비율 | 피드 |
 |---|---|---|---|---|---|---|
 | 1 | 9to5mac.com | ✅ 기계 시험 통과(본문·신뢰도는 봇이 확인) | 124 | 100 | 1% | [피드](https://9to5mac.com/feed/) |
-| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 79 | 0% | [피드](https://9to5google.com/feed/) |
+| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 80 | 0% | [피드](https://9to5google.com/feed/) |
 | 3 | 9to5toys.com | △ 부분(SpaceX 글 없음) | 93 | 50 | 0% | [피드](https://9to5toys.com/feed/) |
 | 4 | spaceexplored.com | ✅ 기계 시험 통과(본문·신뢰도는 봇이 확인) | 93 | 3 | 22% | [피드](https://spaceexplored.com/feed/) |
 | 5 | dronedj.com | △ 부분(SpaceX 글 없음) | 93 | 5 | 0% | [피드](https://dronedj.com/feed/) |
@@ -48,13 +48,13 @@
 | 출처 | 전체 | SpaceX |
 |---|---|---|
 | Electrek SpaceX | 87 | 81 |
-| Hacker News Starlink | 50 | 40 |
 | Federal Register SpaceX | 20 | 20 |
 | TechCrunch SpaceX | 18 | 15 |
+| Hacker News Starlink | 50 | 15 |
 | Space.com | 50 | 13 |
 | Teslarati SpaceX | 10 | 9 |
+| Hacker News SpaceX | 50 | 8 |
 | Spaceflight Now | 10 | 8 |
-| Hacker News SpaceX | 50 | 7 |
 | NASASpaceflight | 10 | 5 |
 | Space Intel Report | 10 | 4 |
 | Crunchbase News | 10 | 4 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-twitter.com 40, x.com 36, reddit.com 9, t.co 8, cnbc.com 5, arstechnica.com 4, bloomberg.com 3, google.com 3, yahoo.com 2, reuters.com 2
+twitter.com 39, x.com 36, t.co 8, reddit.com 8, bloomberg.com 3, arstechnica.com 3, google.com 3, cnbc.com 2, reuters.com 2, theverge.com 1
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-20 21:34 | 36/43 | 157 | 8 | 0 | 2 |
 | 2026-12-20 17:19 | 36/43 | 157 | 8 | 0 | 2 |
 | 2026-12-20 12:10 | 36/43 | 159 | 9 | 0 | 2 |
 | 2026-12-20 04:56 | 35/43 | 167 | 13 | 0 | 2 |
@@ -101,6 +102,5 @@ twitter.com 40, x.com 36, reddit.com 9, t.co 8, cnbc.com 5, arstechnica.com 4, b
 | 2026-12-19 05:07 | 37/43 | 169 | 11 | 0 | 1 |
 | 2026-12-18 21:57 | 34/43 | 149 | 8 | 0 | 0 |
 | 2026-12-18 12:40 | 36/43 | 154 | 7 | 0 | 0 |
-| 2026-12-18 05:17 | 36/43 | 165 | 11 | 0 | 0 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

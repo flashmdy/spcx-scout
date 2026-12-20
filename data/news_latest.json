@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T17:19:05+00:00",
- "count_48h": 27,
- "new_this_run": 5,
+ "generated_at": "2026-12-20T21:34:08+00:00",
+ "count_48h": 21,
+ "new_this_run": 0,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -272,85 +272,6 @@
    "published": "2026-12-18T22:35+00:00",
    "topics": [
     "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla receives US$40 million for its Giga Texas chip research facility",
-   "url": "https://driveteslacanada.ca/news/tesla-40-million-texas-semiconductor-grant-giga-texas/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-40-million-texas-semiconductor-grant-giga-texas",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-18T21:33+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-18T20:51+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program",
-   "url": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-18T19:46+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "MDA Space Signs Mulit-Year Chorus Contract With Customer in India",
-   "url": "https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-18T19:44+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Senate Democrats challenge SpaceX’s BEAD broadband deal as FCC chair defends Starlink",
-   "url": "https://driveteslacanada.ca/news/senate-democrats-spacex-bead-agreement/?utm_source=rss&utm_medium=rss&utm_campaign=senate-democrats-spacex-bead-agreement",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-18T17:35+00:00",
-   "topics": [
-    "정부·규제",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Senate Dems Have Questions About SpaceX BEAD Deal",
-   "url": "https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-18T17:29+00:00",
-   "topics": [
-    "정부·규제"
    ],
    "official": false,
    "score": 1
