@@ -1,16 +1,16 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-20 13:56 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-20 21:10 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
 | 차단 사이트 접속 | ✅ 0건 |
-| 씨앗 출처 성공 | 35/43 |
+| 씨앗 출처 성공 | 36/43 |
 | 기계 시험 통과 후보 | 2 |
 | 최근 30일 본 후보 | 454 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 2 / 25 / 441 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 1 / 26 / 436 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -35,13 +35,12 @@
 
 | 출처 | 사유 |
 |---|---|
-| Orbital Today | robots 확인 실패 |
-| NASA | 오류: HTTPError |
-| US Space Force | robots 거부 |
-| DoD Contracts | robots 거부 |
-| Telecompetitor | 오류: HTTPError |
-| VentureBeat | 오류: HTTPError |
-| GDELT SpaceX | 오류: HTTPError |
+| Orbital Today | 일시 중지(5회 연속 실패) |
+| US Space Force | 일시 중지(5회 연속 실패) |
+| DoD Contracts | 일시 중지(5회 연속 실패) |
+| Telecompetitor | 일시 중지(5회 연속 실패) |
+| VentureBeat | 일시 중지(5회 연속 실패) |
+| GDELT SpaceX | 일시 중지(5회 연속 실패) |
 | GDELT Starlink | 오류: HTTPError |
 
 ## 씨앗 출처별 SpaceX 글 수
@@ -49,10 +48,10 @@
 | 출처 | 전체 | SpaceX |
 |---|---|---|
 | Electrek SpaceX | 87 | 81 |
+| Hacker News Starlink | 50 | 27 |
 | Federal Register SpaceX | 20 | 20 |
-| Hacker News Starlink | 50 | 19 |
 | TechCrunch SpaceX | 18 | 15 |
-| Space.com | 50 | 12 |
+| Space.com | 50 | 13 |
 | Teslarati SpaceX | 10 | 9 |
 | Spaceflight Now | 10 | 8 |
 | Hacker News SpaceX | 50 | 7 |
@@ -76,6 +75,7 @@
 | European Spaceflight | 10 | 0 |
 | Spaceflight Insider | 0 | 0 |
 | Everyday Astronaut | 0 | 0 |
+| NASA | 10 | 0 |
 | RCR Wireless | 10 | 0 |
 | Breaking Defense | 15 | 0 |
 | DefenseScoop | 10 | 0 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-twitter.com 39, x.com 33, reddit.com 8, t.co 6, cnbc.com 3, bloomberg.com 3, arstechnica.com 3, google.com 3, reuters.com 2, theverge.com 1
+twitter.com 39, x.com 33, reddit.com 9, t.co 6, cnbc.com 4, bloomberg.com 3, arstechnica.com 3, google.com 3, reuters.com 2, theverge.com 1
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-20 12:10 | 36/43 | 159 | 9 | 0 | 2 |
 | 2026-12-20 04:56 | 35/43 | 167 | 13 | 0 | 2 |
 | 2026-12-19 21:15 | 36/43 | 156 | 9 | 0 | 2 |
 | 2026-12-19 17:00 | 33/43 | 151 | 9 | 0 | 2 |
@@ -101,6 +102,5 @@ twitter.com 39, x.com 33, reddit.com 8, t.co 6, cnbc.com 3, bloomberg.com 3, ars
 | 2026-12-18 12:40 | 36/43 | 154 | 7 | 0 | 0 |
 | 2026-12-18 05:17 | 36/43 | 165 | 11 | 0 | 0 |
 | 2026-12-17 22:02 | 33/43 | 148 | 7 | 0 | 0 |
-| 2026-12-17 12:58 | 35/43 | 153 | 6 | 0 | 0 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

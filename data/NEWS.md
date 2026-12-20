@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-20 13:56 (한국 시간) · 글 25건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-20 21:10 (한국 시간) · 글 26건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 정부·규제 (5)
 
@@ -22,8 +22,9 @@
 - [Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M](https://arxiv.org/abs/2611.34050) — arxiv.org · 12-18 23:07
 - [Democrats Question SpaceX Favoritism in Rural Broadband Program](https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/) — payloadspace.com · 12-18 22:03
 
-## 발사·Starship (10)
+## 발사·Starship (11)
 
+- [SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch) — space.com · 12-20 14:00
 - [Starship Flight 16 set for launch with double catch attempt at Starbase](https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/) — nasaspaceflight.com · 12-20 13:17
 - ["Don't Panic" – a new episode of Starship documentary](https://www.spacex.com/content/starship/dont-panic) — spacex.com · 12-20 06:09
 - [SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos) — space.com · 12-20 02:45

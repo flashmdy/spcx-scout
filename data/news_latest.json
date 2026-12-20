@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T04:56:14+00:00",
- "count_48h": 25,
- "new_this_run": 2,
+ "generated_at": "2026-12-20T12:10:30+00:00",
+ "count_48h": 26,
+ "new_this_run": 1,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -28,6 +28,19 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-20T05:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",

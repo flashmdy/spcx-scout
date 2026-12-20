@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:56:14+00:00",
+ "generated_at": "2026-12-20T12:10:30+00:00",
  "signals": {
   "candidates_passed": 2,
   "candidates_seen_30d": 454,
@@ -138,8 +138,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-    "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landin"
+    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -157,8 +157,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-    "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landin"
+    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -238,7 +238,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 12
+   "spacex_items": 13
   },
   {
    "name": "Advanced Television",
@@ -314,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -338,25 +338,25 @@
   },
   {
    "name": "NASA",
-   "result": "오류: HTTPError",
-   "items": 0,
+   "result": "성공",
+   "items": 10,
    "spacex_items": 0
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -428,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -452,7 +452,7 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -466,15 +466,15 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 19
+   "spacex_items": 27
   }
  ],
  "blocked_cited": {
   "twitter.com": 39,
   "x.com": 33,
-  "reddit.com": 8,
+  "reddit.com": 9,
   "t.co": 6,
-  "cnbc.com": 3,
+  "cnbc.com": 4,
   "bloomberg.com": 3,
   "arstechnica.com": 3,
   "google.com": 3,
@@ -482,10 +482,10 @@
   "theverge.com": 1
  },
  "stats": {
-  "requests": 167,
+  "requests": 159,
   "blocked_skipped": 0,
-  "robots_denied": 6,
-  "errors": 13,
+  "robots_denied": 3,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }
