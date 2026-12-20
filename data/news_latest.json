@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T21:15:01+00:00",
- "count_48h": 28,
- "new_this_run": 3,
+ "generated_at": "2026-12-20T04:56:14+00:00",
+ "count_48h": 25,
+ "new_this_run": 2,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -28,6 +28,32 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-20T04:17+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX pushes Starlink rival Amazon Leo past 450 satellites",
+   "url": "https://driveteslacanada.ca/news/spacex-amazon-leo-launch-450-satellites/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-amazon-leo-launch-450-satellites",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-19T22:48+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "\"Don't Panic\" – a new episode of Starship documentary",
@@ -299,72 +325,6 @@
    "published": "2026-12-18T13:03+00:00",
    "topics": [
     "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-18T02:17+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Could Musk’s 1 million satellite plan come unstuck?",
-   "url": "https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/",
-   "domains": [
-    "advanced-television.com"
-   ],
-   "published": "2026-12-18T02:01+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-18T00:04+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nearly 535,000 Locations Eligible for BEAD Cleanup Round So Far",
-   "url": "https://broadbandbreakfast.com/nearly-535-000-locations-eligible-for-bead-cleanup-round-so-far/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-17T22:11+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Meink: Space Force Will Consider Inland Locations for 3rd Launch Site",
-   "url": "https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/",
-   "domains": [
-    "airandspaceforces.com"
-   ],
-   "published": "2026-12-17T21:21+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
