@@ -1,6 +1,6 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-20 21:10 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-21 02:19 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
@@ -10,7 +10,7 @@
 | 최근 30일 본 후보 | 454 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 1 / 26 / 436 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 5 / 27 / 438 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -41,14 +41,14 @@
 | Telecompetitor | 일시 중지(5회 연속 실패) |
 | VentureBeat | 일시 중지(5회 연속 실패) |
 | GDELT SpaceX | 일시 중지(5회 연속 실패) |
-| GDELT Starlink | 오류: HTTPError |
+| GDELT Starlink | 일시 중지(5회 연속 실패) |
 
 ## 씨앗 출처별 SpaceX 글 수
 
 | 출처 | 전체 | SpaceX |
 |---|---|---|
 | Electrek SpaceX | 87 | 81 |
-| Hacker News Starlink | 50 | 27 |
+| Hacker News Starlink | 50 | 40 |
 | Federal Register SpaceX | 20 | 20 |
 | TechCrunch SpaceX | 18 | 15 |
 | Space.com | 50 | 13 |
@@ -70,7 +70,7 @@
 | Universe Today | 20 | 1 |
 | SpaceQ | 10 | 1 |
 | Fierce Network | 25 | 1 |
-| The War Zone | 33 | 1 |
+| The War Zone | 32 | 1 |
 | SpaceNews | 11 | 0 |
 | European Spaceflight | 10 | 0 |
 | Spaceflight Insider | 0 | 0 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-twitter.com 39, x.com 33, reddit.com 9, t.co 6, cnbc.com 4, bloomberg.com 3, arstechnica.com 3, google.com 3, reuters.com 2, theverge.com 1
+twitter.com 40, x.com 36, reddit.com 9, t.co 8, cnbc.com 5, arstechnica.com 4, bloomberg.com 3, google.com 3, yahoo.com 2, reuters.com 2
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-20 17:19 | 36/43 | 157 | 8 | 0 | 2 |
 | 2026-12-20 12:10 | 36/43 | 159 | 9 | 0 | 2 |
 | 2026-12-20 04:56 | 35/43 | 167 | 13 | 0 | 2 |
 | 2026-12-19 21:15 | 36/43 | 156 | 9 | 0 | 2 |
@@ -101,6 +102,5 @@ twitter.com 39, x.com 33, reddit.com 9, t.co 6, cnbc.com 4, bloomberg.com 3, ars
 | 2026-12-18 21:57 | 34/43 | 149 | 8 | 0 | 0 |
 | 2026-12-18 12:40 | 36/43 | 154 | 7 | 0 | 0 |
 | 2026-12-18 05:17 | 36/43 | 165 | 11 | 0 | 0 |
-| 2026-12-17 22:02 | 33/43 | 148 | 7 | 0 | 0 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T12:10:30+00:00",
- "count_48h": 26,
- "new_this_run": 1,
+ "generated_at": "2026-12-20T17:19:05+00:00",
+ "count_48h": 27,
+ "new_this_run": 5,
  "items": [
   {
    "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
@@ -28,6 +28,58 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Starlink opens Mini 2 preorders in the UK, Europe, Australia and New Zealand",
+   "url": "https://driveteslacanada.ca/news/starlink-mini-2-preorders-uk-europe-australia-new-zealand/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-mini-2-preorders-uk-europe-australia-new-zealand",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-20T16:56+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What’s Happening in Space Policy December 20-31, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-12-20T16:29+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink to Begin Offering Near-Gigabit Internet Speeds in 2027",
+   "url": "https://driveteslacanada.ca/news/starlink-near-gigabit-speeds-2027/?utm_source=rss&utm_medium=rss&utm_campaign=starlink-near-gigabit-speeds-2027",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-20T15:32+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-20T14:24+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
@@ -110,6 +162,19 @@
   {
    "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-19T15:41+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
    "domains": [
     "space.com"
    ],
@@ -286,58 +351,6 @@
    "published": "2026-12-18T17:29+00:00",
    "topics": [
     "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-18T15:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M",
-   "url": "https://arxiv.org/abs/2611.34050",
-   "domains": [
-    "arxiv.org"
-   ],
-   "published": "2026-12-18T14:07+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "House Democrats Want to Block FCC from Issuing Licenses to SpaceX over Ukraine",
-   "url": "https://broadbandbreakfast.com/house-democrats-want-to-block-fcc-from-issuing-licenses-to-spacex-over-ukraine/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-18T14:05+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
-   "url": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-18T13:03+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1

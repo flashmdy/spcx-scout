@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:10:30+00:00",
+ "generated_at": "2026-12-20T17:19:05+00:00",
  "signals": {
   "candidates_passed": 2,
   "candidates_seen_30d": 454,
@@ -179,7 +179,7 @@
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
     "Could Musk’s 1 million satellite plan come unstuck?",
-    "ESA Makes “Historic Decision” For Future Spaceflight"
+    "What’s Happening in Space Policy December 20-31, 2026"
    ],
    "robots": "허용",
    "feed": "",
@@ -411,7 +411,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 33,
+   "items": 32,
    "spacex_items": 1
   },
   {
@@ -458,7 +458,7 @@
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -466,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 27
+   "spacex_items": 40
   }
  ],
  "blocked_cited": {
-  "twitter.com": 39,
-  "x.com": 33,
+  "twitter.com": 40,
+  "x.com": 36,
   "reddit.com": 9,
-  "t.co": 6,
-  "cnbc.com": 4,
+  "t.co": 8,
+  "cnbc.com": 5,
+  "arstechnica.com": 4,
   "bloomberg.com": 3,
-  "arstechnica.com": 3,
   "google.com": 3,
-  "reuters.com": 2,
-  "theverge.com": 1
+  "yahoo.com": 2,
+  "reuters.com": 2
  },
  "stats": {
-  "requests": 159,
+  "requests": 157,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 9,
+  "errors": 8,
   "blocked_contacted": 0
  }
 }
