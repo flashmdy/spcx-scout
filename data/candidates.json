@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-20T21:34:08+00:00",
+ "generated_at": "2026-12-21T05:35:41+00:00",
  "signals": {
   "candidates_passed": 2,
-  "candidates_seen_30d": 454,
+  "candidates_seen_30d": 447,
   "feeds_failing_3x": [
    "DoD Contracts",
-   "GDELT SpaceX",
-   "GDELT Starlink",
    "Orbital Today",
    "Telecompetitor",
    "US Space Force",
@@ -48,10 +46,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 80,
+   "items_7d": 81,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1506.6
+   "score": 1525.2
   },
   {
    "domain": "9to5toys.com",
@@ -112,7 +110,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 216,
+   "citations": 208,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -128,7 +126,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 21.6
+   "score": 20.8
   },
   {
    "domain": "future-advertising.com",
@@ -138,8 +136,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -157,8 +155,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-    "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)"
+    "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+    "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -170,7 +168,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 137,
+   "citations": 135,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -187,7 +185,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 13.7
+   "score": 13.5
   },
   {
    "domain": "apple.news",
@@ -238,7 +236,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 14
   },
   {
    "name": "Advanced Television",
@@ -274,13 +272,13 @@
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 8
+   "spacex_items": 7
   },
   {
    "name": "SpacePolicyOnline",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Payload",
@@ -314,7 +312,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -344,19 +342,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -364,7 +362,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -428,7 +426,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -452,40 +450,40 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "일시 중지(5회 연속 실패)",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 7,
+   "spacex_items": 2
   },
   {
    "name": "GDELT Starlink",
-   "result": "일시 중지(5회 연속 실패)",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 3,
+   "spacex_items": 2
   },
   {
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 15
+   "spacex_items": 36
   }
  ],
  "blocked_cited": {
-  "twitter.com": 39,
-  "x.com": 36,
-  "t.co": 8,
-  "reddit.com": 8,
+  "twitter.com": 41,
+  "x.com": 37,
+  "reddit.com": 9,
+  "t.co": 7,
+  "cnbc.com": 4,
+  "arstechnica.com": 4,
   "bloomberg.com": 3,
-  "arstechnica.com": 3,
   "google.com": 3,
-  "cnbc.com": 2,
-  "reuters.com": 2,
-  "theverge.com": 1
+  "yahoo.com": 2,
+  "reuters.com": 2
  },
  "stats": {
-  "requests": 157,
+  "requests": 167,
   "blocked_skipped": 0,
-  "robots_denied": 3,
-  "errors": 8,
+  "robots_denied": 6,
+  "errors": 10,
   "blocked_contacted": 0
  }
 }
