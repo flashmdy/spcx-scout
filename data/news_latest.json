@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T00:31:28+00:00",
- "count_48h": 52,
- "new_this_run": 38,
+ "generated_at": "2026-12-22T13:57:05+00:00",
+ "count_48h": 59,
+ "new_this_run": 9,
  "items": [
   {
    "title": "SpaceX Starship blasts off on test flight redo aiming for double catch",
@@ -118,6 +118,125 @@
    ],
    "official": false,
    "score": 2
+  },
+  {
+   "title": "City of Austin Sues Texas Comptroller to Keep Netflix Tax Dollars Flowing",
+   "url": "https://broadbandbreakfast.com/city-of-austin-sues-texas-comptroller-to-keep-netflix-tax-dollars-flowing/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-22T13:51+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "2026 Wrapped: Launch Crunch",
+   "url": "https://payloadspace.com/2026-wrapped-launch-crunch/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-22T13:45+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Catches First V3 Super Heavy Booster, Deploys 24 Starlink Satellites",
+   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-v3-booster-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-v3-booster-catch",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-22T12:30+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Rocket firm Blue Origin closes $10bn+ funding round",
+   "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-22T11:06+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-22T11:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starship Flight 16: Starlink V3 satellites, booster catch, ship return to Starbase is a go, latest updates and videos",
+   "url": "https://www.teslaoracle.com/2026/12/22/starship-flight-16-starlink-v3-satellites-booster-catch-ship-return-to-starbase-is-a-go-latest-updates-and-videos/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-22T10:19+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "domains": [
+    "europeanspaceflight.com"
+   ],
+   "published": "2026-12-22T06:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX catches its first V3 booster on Starship Flight 16",
+   "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-22T05:40+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink at “near gigabit downloads” in 2027",
+   "url": "https://www.advanced-television.com/2026/12/22/starlink-at-near-gigabit-downloads-in-2027/",
+   "domains": [
+    "advanced-television.com"
+   ],
+   "published": "2026-12-22T04:47+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Trump Announces SpaceX Shares For Trump Accounts | NewsTalk WMEQ",
@@ -415,126 +534,6 @@
     "driveteslacanada.ca"
    ],
    "published": "2026-12-21T17:13+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX shares arrive in kids’ Trump Accounts, Musk says more on the way",
-   "url": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-21T16:47+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AT&T, T-Mobile and Verizon select Starlink rival AST SpaceMobile as satellite partner",
-   "url": "https://driveteslacanada.ca/news/att-t-mobile-verizon-jv-ast-spacemobile/?utm_source=rss&utm_medium=rss&utm_campaign=att-t-mobile-verizon-jv-ast-spacemobile",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-21T16:42+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Urges Cancellation of Entire Federal BEAD Program",
-   "url": "https://broadbandbreakfast.com/spacex-urges-cancellation-of-entire-federal-bead-program/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-21T16:36+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-21T16:31+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "US military, not SpaceX, calls shots on Starshield, senators told",
-   "url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-21T15:12+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "2026 Wrapped: Orbital Data Centers",
-   "url": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-21T13:30+00:00",
-   "topics": [
-    "AI·xAI",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship Launch Aims For Historic Double Catch",
-   "url": "https://kfbk.iheart.com/content/2026-12-21-spacex-starship-launch-aims-for-historic-double-catch/",
-   "domains": [
-    "iheart.com"
-   ],
-   "published": "2026-12-21T13:15+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Urges Congress to Cancel the BEAD Program Given Starlink’s Vast Nationwide Footprint",
-   "url": "https://broadbandbreakfast.com/spacex-urges-congress-to-cancel-the-bead-program-given-starlinks-vast-nationwide-footprint/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-21T13:02+00:00",
-   "topics": [
-    "정부·규제",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Will 2027 be the year that the in-space economy finally takes off?",
-   "url": "https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-21T13:00+00:00",
    "topics": [
     "기타"
    ],
