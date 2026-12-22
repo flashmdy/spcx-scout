@@ -1,12 +1,23 @@
 {
- "generated_at": "2026-12-22T13:57:05+00:00",
- "count_48h": 59,
- "new_this_run": 9,
+ "generated_at": "2026-12-22T23:02:59+00:00",
+ "count_48h": 86,
+ "new_this_run": 41,
  "items": [
   {
-   "title": "SpaceX Starship blasts off on test flight redo aiming for double catch",
-   "url": "https://www.basingstokegazette.co.uk/news/national/26837741.spacex-starship-blasts-off-test-flight-redo-aiming-double-catch/",
+   "title": "SpaceX Starship blasts off on test flight redo aiming for double catch | The Wiltshire Gazette and Herald",
+   "url": "https://www.gazetteandherald.co.uk/news/national/26837741.spacex-starship-blasts-off-test-flight-redo-aiming-double-catch/",
    "domains": [
+    "gazetteandherald.co.uk",
+    "times-series.co.uk",
+    "burytimes.co.uk",
+    "peeblesshirenews.com",
+    "northsomersettimes.co.uk",
+    "wandsworthguardian.co.uk",
+    "bournemouthecho.co.uk",
+    "theargus.co.uk",
+    "ipswichstar.co.uk",
+    "whtimes.co.uk",
+    "dudleynews.co.uk",
     "basingstokegazette.co.uk",
     "impartialreporter.com",
     "harrowtimes.co.uk",
@@ -16,12 +27,12 @@
     "hillingdontimes.co.uk",
     "irvinetimes.com"
    ],
-   "published": "2026-12-21T23:30+00:00",
+   "published": "2026-12-22T01:15+00:00",
    "topics": [
     "발사·Starship"
    ],
    "official": false,
-   "score": 8
+   "score": 19
   },
   {
    "title": "Trump hosts roundtable to tout Trump Accounts as SpaceX shares reach kid accounts",
@@ -38,6 +49,34 @@
    ],
    "official": false,
    "score": 4
+  },
+  {
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-22T20:29+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "SpaceX announces stock gifts for millions of children with Trump Accounts",
+   "url": "https://www.ksby.com/news/spacex-announces-stock-gifts-for-millions-of-children-with-trump-accounts",
+   "domains": [
+    "ksby.com",
+    "abc15.com",
+    "10news.com"
+   ],
+   "published": "2026-12-21T23:30+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 3
   },
   {
    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
@@ -92,6 +131,20 @@
    "score": 3
   },
   {
+   "title": "Trump Accounts : How to claim your child SpaceX shares , $1 , 000 deposit",
+   "url": "https://www.fox10phoenix.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit",
+   "domains": [
+    "fox10phoenix.com",
+    "fox35orlando.com"
+   ],
+   "published": "2026-12-22T18:15+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 2
+  },
+  {
    "title": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
    "url": "https://abc7.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
    "domains": [
@@ -118,6 +171,256 @@
    ],
    "official": false,
    "score": 2
+  },
+  {
+   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-22T22:59+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
+   "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+   "domains": [
+    "universetoday.com"
+   ],
+   "published": "2026-12-22T21:30+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The holy grail of rocketry: SpaceX recovers both Starship stages in historic Flight 16 mission",
+   "url": "https://www.teslaoracle.com/2026/12/22/the-holy-grail-of-rocketry-spacex-recovers-both-starship-stages-in-flight-16-first-time-in-aerospace-history/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-22T21:18+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starship Demonstrates Full Reusability on Flight 16",
+   "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-12-22T21:09+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Scores its First Double Catch of Starship in Elon Musk's Drive for Full Rocket Reusability",
+   "url": "https://broadbandbreakfast.com/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-22T21:05+00:00",
+   "topics": [
+    "발사·Starship",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "published": "2026-12-22T20:30+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX makes history by catching both stages of Starship Flight 16",
+   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-ship-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-ship-catch",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-22T20:22+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
+   "url": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-22T20:09+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+   "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-22T19:58+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX completes first 'double catch' of booster rocket and starship",
+   "url": "https://www.bbc.co.uk/news/live/c6y9948vyq7xt",
+   "domains": [
+    "bbc.co.uk"
+   ],
+   "published": "2026-12-22T19:56+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX completes first-ever double catch of Starship and Booster",
+   "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
+   "domains": [
+    "teslarati.com"
+   ],
+   "published": "2026-12-22T19:47+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Flight 16 Starship Catch: Live Updates Log and Live Stream Recordings",
+   "url": "https://www.teslaoracle.com/2026/12/22/flight-16-starship-catch-live-updates-and-live-streams/",
+   "domains": [
+    "teslaoracle.com"
+   ],
+   "published": "2026-12-22T19:12+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+   "domains": [
+    "twz.com"
+   ],
+   "published": "2026-12-22T13:21-05:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk and SpaceX Pledge Billions in Shares to US Children",
+   "url": "https://dailyk2.com/elon-musk-and-spacex-pledge-billions-in-shares-to-us-children-through-trump-accounts/",
+   "domains": [
+    "dailyk2.com"
+   ],
+   "published": "2026-12-22T18:15+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+   "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-22T17:28+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Via Satellite’s Essential Interviews of 2026",
+   "url": "https://www.satellitetoday.com/people/2026/12/22/via-satellites-essential-interviews-of-2026/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-22T16:59+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk Donates 10 Million SpaceX Shares to American Children",
+   "url": "https://driveteslacanada.ca/news/musk-donates-10m-spacex-shares-trump-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=musk-donates-10m-spacex-shares-trump-accounts",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-22T16:35+00:00",
+   "topics": [
+    "금융·IPO",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The SpaceX GigaModel V2",
+   "url": "https://research.33fg.com/analysis/the-spacex-gigamodel-v2",
+   "domains": [
+    "33fg.com"
+   ],
+   "published": "2026-12-22T16:19+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-22T14:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "City of Austin Sues Texas Comptroller to Keep Netflix Tax Dollars Flowing",
@@ -186,6 +489,19 @@
    "score": 1
   },
   {
+   "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-22T11:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
    "title": "Starship Flight 16: Starlink V3 satellites, booster catch, ship return to Starbase is a go, latest updates and videos",
    "url": "https://www.teslaoracle.com/2026/12/22/starship-flight-16-starlink-v3-satellites-booster-catch-ship-return-to-starbase-is-a-go-latest-updates-and-videos/",
    "domains": [
@@ -200,25 +516,12 @@
    "score": 1
   },
   {
-   "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "title": "SpaceX lands Starship booster during test flight , aims for 1st double catch",
+   "url": "https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html",
    "domains": [
-    "europeanspaceflight.com"
+    "business-standard.com"
    ],
-   "published": "2026-12-22T06:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX catches its first V3 booster on Starship Flight 16",
-   "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-22T05:40+00:00",
+   "published": "2026-12-22T06:30+00:00",
    "topics": [
     "발사·Starship"
    ],
@@ -226,116 +529,12 @@
    "score": 1
   },
   {
-   "title": "Starlink at “near gigabit downloads” in 2027",
-   "url": "https://www.advanced-television.com/2026/12/22/starlink-at-near-gigabit-downloads-in-2027/",
+   "title": "Musk , SpaceX begin giving shares to US children through Trump Accounts",
+   "url": "https://www.business-standard.com/world-news/musk-spacex-begin-giving-shares-to-us-children-through-trump-accounts-126122200198_1.html",
    "domains": [
-    "advanced-television.com"
+    "business-standard.com"
    ],
-   "published": "2026-12-22T04:47+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Trump Announces SpaceX Shares For Trump Accounts | NewsTalk WMEQ",
-   "url": "https://wmeq.iheart.com/content/2026-12-21-trump-announces-spacex-shares-for-trump-accounts/",
-   "domains": [
-    "iheart.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Part One Of SpaceX Starship Launch Recovery Successful | NewsTalk WMEQ",
-   "url": "https://wmeq.iheart.com/content/2026-12-21-part-one-of-spacex-starship-launch-recovery-successful/",
-   "domains": [
-    "iheart.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship blasts off on a test flight redo – NBC Chicago",
-   "url": "https://www.nbcchicago.com/news/national-international/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/4031697/",
-   "domains": [
-    "nbcchicago.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship blasts off on a test flight redo , booster returns to pad this time - Boston News , Weather , Sports",
-   "url": "https://whdh.com/news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
-   "domains": [
-    "whdh.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX announces stock gifts for millions of children with Trump Accounts",
-   "url": "https://www.ksby.com/news/spacex-announces-stock-gifts-for-millions-of-children-with-trump-accounts",
-   "domains": [
-    "ksby.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Launches Monday , Booster Caught On Launch Pad | News Radio 1200 WOAI",
-   "url": "https://woai.iheart.com/featured/san-antonios-first-news/content/2026-12-21-starship-launches-monday-booster-caught-on-launch-pad/",
-   "domains": [
-    "iheart.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship test again aims for a double catch back at the pad",
-   "url": "https://www.republicanherald.com/2026/12/21/spacex-launch-double-catch/",
-   "domains": [
-    "republicanherald.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Musk , SpaceX begin distributing shares to millions of children in US",
-   "url": "https://wiky.com/2026/12/21/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us/",
-   "domains": [
-    "wiky.com"
-   ],
-   "published": "2026-12-21T23:30+00:00",
+   "published": "2026-12-22T06:30+00:00",
    "topics": [
     "금융·IPO",
     "테슬라·머스크"
@@ -344,196 +543,12 @@
    "score": 1
   },
   {
-   "title": "SpaceX Starship blasts off on a test flight redo",
-   "url": "https://www.chicagotribune.com/2026/12/21/spacex-starship-test-flight/",
+   "title": "SpaceX Nails Super Heavy Catch , Sets Stage For Historic Double Recovery",
+   "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=76E4BF08-8402-4F12-99C4-D68CC6409EAC",
    "domains": [
-    "chicagotribune.com"
+    "aero-news.net"
    ],
-   "published": "2026-12-21T23:15+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids",
-   "url": "https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/",
-   "domains": [
-    "thewrap.com"
-   ],
-   "published": "2026-12-21T23:15+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship blasts off on a test flight redo , booster returns to pad this time",
-   "url": "https://krcgtv.com/news/offbeat/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time",
-   "domains": [
-    "krcgtv.com"
-   ],
-   "published": "2026-12-21T23:15+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship blasts off on a test flight redo , aiming for a double catch back at the pad",
-   "url": "https://www.dailygazette.com/ade/ap/business/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back/article_aad0b8e7-880c-5bc2-8455-46a356c654aa.html",
-   "domains": [
-    "dailygazette.com"
-   ],
-   "published": "2026-12-21T23:15+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "All 11 xAI co-founders have now reportedly left Elon Musk's AI company",
-   "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
-   "domains": [
-    "thenextweb.com"
-   ],
-   "published": "2026-12-21T23:03+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-   "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-   "domains": [
-    "spacepolicyonline.com"
-   ],
-   "published": "2026-12-21T22:43+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-21T22:11+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Catches Super Heavy Booster and Sends Starship to Orbit",
-   "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-21T22:11+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches Starship to orbit in latest test",
-   "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
-   "domains": [
-    "cbsnews.com"
-   ],
-   "published": "2026-12-21T16:58-05:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-21T21:48+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-   "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-   "domains": [
-    "universetoday.com"
-   ],
-   "published": "2026-12-21T20:35+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AT&amp;T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
-   "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
-   "domains": [
-    "lightreading.com"
-   ],
-   "published": "2026-12-21T20:29+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "domains": [
-    "frontiermodelforum.org"
-   ],
-   "published": "2026-12-21T19:10+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AST SpaceMobile Partnering with Carriers’ Direct-to-Device Joint Venture",
-   "url": "https://broadbandbreakfast.com/ast-spacemobile-partnering-with-carriers-direct-to-device-joint-venture/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-21T18:47+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Australia proposes 2027 satellite-to-phone trials in the 2 GHz band SpaceX wants for Canada",
-   "url": "https://driveteslacanada.ca/news/australia-2-ghz-satellite-phone-trials-2027/?utm_source=rss&utm_medium=rss&utm_campaign=australia-2-ghz-satellite-phone-trials-2027",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-21T17:13+00:00",
+   "published": "2026-12-22T06:30+00:00",
    "topics": [
     "기타"
    ],
