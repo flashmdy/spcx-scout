@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T23:02:59+00:00",
+ "generated_at": "2026-12-23T05:57:50+00:00",
  "count_48h": 86,
- "new_this_run": 41,
+ "new_this_run": 3,
  "items": [
   {
    "title": "SpaceX Starship blasts off on test flight redo aiming for double catch | The Wiltshire Gazette and Herald",
@@ -105,32 +105,6 @@
    "score": 3
   },
   {
-   "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
-   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
-   "domains": [
-    "federalregister.gov"
-   ],
-   "published": "2026-12-21T00:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": true,
-   "score": 3
-  },
-  {
-   "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
-   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
-   "domains": [
-    "federalregister.gov"
-   ],
-   "published": "2026-12-21T00:00+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": true,
-   "score": 3
-  },
-  {
    "title": "Trump Accounts : How to claim your child SpaceX shares , $1 , 000 deposit",
    "url": "https://www.fox10phoenix.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit",
    "domains": [
@@ -171,6 +145,45 @@
    ],
    "official": false,
    "score": 2
+  },
+  {
+   "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
+   "url": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
+   "domains": [
+    "gizmodo.com"
+   ],
+   "published": "2026-12-23T05:40+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Show HN: Starlink Bead Coverage",
+   "url": "https://starlink.bowmaps.com/",
+   "domains": [
+    "bowmaps.com"
+   ],
+   "published": "2026-12-23T05:31+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-22T23:26+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
@@ -538,19 +551,6 @@
    "topics": [
     "금융·IPO",
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Nails Super Heavy Catch , Sets Stage For Historic Double Recovery",
-   "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=76E4BF08-8402-4F12-99C4-D68CC6409EAC",
-   "domains": [
-    "aero-news.net"
-   ],
-   "published": "2026-12-22T06:30+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1

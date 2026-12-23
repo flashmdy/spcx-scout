@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T23:02:59+00:00",
+ "generated_at": "2026-12-23T05:57:50+00:00",
  "signals": {
   "candidates_passed": 1,
-  "candidates_seen_30d": 514,
+  "candidates_seen_30d": 509,
   "feeds_failing_3x": [
    "DoD Contracts",
    "Orbital Today",
@@ -46,10 +46,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 86,
+   "items_7d": 87,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1618.2
+   "score": 1636.8
   },
   {
    "domain": "9to5toys.com",
@@ -91,7 +91,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 203,
+   "citations": 194,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -107,7 +107,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 20.3
+   "score": 19.4
   },
   {
    "domain": "future-advertising.com",
@@ -149,7 +149,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 137,
+   "citations": 134,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -158,7 +158,7 @@
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
     "Starlink at “near gigabit downloads” in 2027",
-    "Starship Demonstrates Full Reusability on Flight 16"
+    "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has f"
    ],
    "robots": "허용",
    "feed": "",
@@ -166,19 +166,19 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 13.7
+   "score": 13.4
   },
   {
    "domain": "twitch.tv",
-   "citations": 94,
+   "citations": 95,
    "cited_by": [
     "NASA",
     "Spaceflight Now"
    ],
    "sample": "https://www.twitch.tv/spaceflightnow",
    "titles": [
-    "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
-    "SpaceX launches Amazon Leo satellites from Florida"
+    "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+    "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
    ],
    "robots": "허용",
    "feed": "",
@@ -186,7 +186,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 9.4
+   "score": 9.5
   },
   {
    "domain": "apple.news",
@@ -249,7 +249,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 14
+   "spacex_items": 13
   },
   {
    "name": "Federal Register SpaceX",
@@ -260,26 +260,26 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 12,
+   "items": 11,
    "spacex_items": 0
   },
   {
    "name": "NASASpaceflight",
-   "result": "성공",
-   "items": 10,
-   "spacex_items": 6
+   "result": "오류: HTTPError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 7
+   "spacex_items": 8
   },
   {
    "name": "SpacePolicyOnline",
    "result": "성공",
-   "items": 10,
-   "spacex_items": 5
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Payload",
@@ -313,7 +313,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -343,19 +343,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -363,7 +363,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 4
+   "spacex_items": 3
   },
   {
    "name": "Light Reading",
@@ -379,9 +379,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "성공",
-   "items": 25,
-   "spacex_items": 2
+   "result": "robots 거부",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Breaking Defense",
@@ -422,19 +422,19 @@
   {
    "name": "Tesla Oracle",
    "result": "성공",
-   "items": 10,
-   "spacex_items": 4
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "The Decoder",
-   "result": "성공",
-   "items": 10,
+   "result": "robots 확인 실패",
+   "items": 0,
    "spacex_items": 0
   },
   {
@@ -451,40 +451,40 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "성공",
-   "items": 97,
-   "spacex_items": 83
+   "result": "오류: TimeoutError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "성공",
-   "items": 56,
-   "spacex_items": 50
+   "result": "오류: HTTPError",
+   "items": 0,
+   "spacex_items": 0
   },
   {
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 42
+   "spacex_items": 41
   }
  ],
  "blocked_cited": {
-  "x.com": 53,
-  "twitter.com": 49,
-  "reddit.com": 11,
-  "t.co": 10,
-  "google.com": 6,
-  "cnbc.com": 5,
+  "x.com": 43,
+  "twitter.com": 40,
+  "reddit.com": 8,
+  "t.co": 6,
+  "cnbc.com": 4,
   "bloomberg.com": 3,
   "reuters.com": 3,
+  "google.com": 3,
   "arstechnica.com": 3,
   "sec.gov": 2
  },
  "stats": {
-  "requests": 169,
+  "requests": 163,
   "blocked_skipped": 0,
-  "robots_denied": 4,
-  "errors": 9,
+  "robots_denied": 9,
+  "errors": 12,
   "blocked_contacted": 0
  }
 }
