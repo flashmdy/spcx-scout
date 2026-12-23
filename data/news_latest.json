@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T13:44:45+00:00",
- "count_48h": 83,
- "new_this_run": 7,
+ "generated_at": "2026-12-23T22:54:02+00:00",
+ "count_48h": 79,
+ "new_this_run": 13,
  "items": [
   {
    "title": "SpaceX Starship blasts off on test flight redo aiming for double catch",
@@ -51,6 +51,19 @@
    "score": 4
   },
   {
+   "title": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-23T15:53+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
    "domains": [
@@ -76,32 +89,6 @@
     "금융·IPO"
    ],
    "official": false,
-   "score": 3
-  },
-  {
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "domains": [
-    "nasa.gov"
-   ],
-   "published": "2026-12-21T21:27+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": true,
-   "score": 3
-  },
-  {
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "domains": [
-    "nasa.gov"
-   ],
-   "published": "2026-12-21T19:56+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": true,
    "score": 3
   },
   {
@@ -131,6 +118,165 @@
    ],
    "official": false,
    "score": 2
+  },
+  {
+   "title": "Humanity now has its first Fully Recoverable Rocket",
+   "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-23T22:36+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
+   "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+   "domains": [
+    "satellitetoday.com"
+   ],
+   "published": "2026-12-23T21:23+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+   "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+   "domains": [
+    "breakingdefense.com"
+   ],
+   "published": "2026-12-23T20:42+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starshield and Starlink in Ukraine",
+   "url": "https://www.spacex.com/updates",
+   "domains": [
+    "spacex.com"
+   ],
+   "published": "2026-12-23T20:11+00:00",
+   "topics": [
+    "국방",
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+   "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
+   "domains": [
+    "wsj.com"
+   ],
+   "published": "2026-12-23T19:28+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+   "domains": [
+    "defensenews.com"
+   ],
+   "published": "2026-12-23T19:12+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX withdraws request to delay U.S. approval of Canada’s Telesat Lightspeed",
+   "url": "https://driveteslacanada.ca/news/spacex-withdraws-fcc-objection-telesat-lightspeed/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-withdraws-fcc-objection-telesat-lightspeed",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-23T18:32+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla Puts New Roadster on Display in California Until January 4",
+   "url": "https://driveteslacanada.ca/news/tesla-roadster-santana-row/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-roadster-santana-row",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-23T17:32+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX prioritizes Starshield satellite launches to complete military network in Ukraine",
+   "url": "https://driveteslacanada.ca/news/spacex-starshield-fully-operational-ukraine-weeks/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starshield-fully-operational-ukraine-weeks",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-23T17:10+00:00",
+   "topics": [
+    "국방",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million",
+   "url": "https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-23T16:46+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+   "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-23T16:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Where Elon Musk Wants to Put the Next SpaceX Data Center",
+   "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+   "domains": [
+    "404media.co"
+   ],
+   "published": "2026-12-23T14:50+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "2026 Wrapped: Funding Boom",
@@ -404,151 +550,6 @@
    "topics": [
     "금융·IPO",
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
-   "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-22T17:28+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Via Satellite’s Essential Interviews of 2026",
-   "url": "https://www.satellitetoday.com/people/2026/12/22/via-satellites-essential-interviews-of-2026/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-22T16:59+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk Donates 10 Million SpaceX Shares to American Children",
-   "url": "https://driveteslacanada.ca/news/musk-donates-10m-spacex-shares-trump-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=musk-donates-10m-spacex-shares-trump-accounts",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-22T16:35+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The SpaceX GigaModel V2",
-   "url": "https://research.33fg.com/analysis/the-spacex-gigamodel-v2",
-   "domains": [
-    "33fg.com"
-   ],
-   "published": "2026-12-22T16:19+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
-   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-22T14:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "City of Austin Sues Texas Comptroller to Keep Netflix Tax Dollars Flowing",
-   "url": "https://broadbandbreakfast.com/city-of-austin-sues-texas-comptroller-to-keep-netflix-tax-dollars-flowing/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-22T13:51+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "2026 Wrapped: Launch Crunch",
-   "url": "https://payloadspace.com/2026-wrapped-launch-crunch/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-22T13:45+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Catches First V3 Super Heavy Booster, Deploys 24 Starlink Satellites",
-   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-v3-booster-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-v3-booster-catch",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-22T12:30+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Rocket firm Blue Origin closes $10bn+ funding round",
-   "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-22T11:06+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-22T11:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-22T11:00+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
