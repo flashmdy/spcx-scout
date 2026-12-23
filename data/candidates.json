@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T05:57:50+00:00",
+ "generated_at": "2026-12-23T13:44:45+00:00",
  "signals": {
   "candidates_passed": 1,
-  "candidates_seen_30d": 509,
+  "candidates_seen_30d": 510,
   "feeds_failing_3x": [
    "DoD Contracts",
    "Orbital Today",
@@ -46,10 +46,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 87,
+   "items_7d": 86,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1636.8
+   "score": 1618.2
   },
   {
    "domain": "9to5toys.com",
@@ -84,14 +84,14 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 8,
+   "items_7d": 9,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 167.4
+   "score": 186.0
   },
   {
    "domain": "whatsapp.com",
-   "citations": 194,
+   "citations": 198,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -107,7 +107,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 19.4
+   "score": 19.8
   },
   {
    "domain": "future-advertising.com",
@@ -117,8 +117,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (vid",
-    "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever"
+    "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
+    "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (vid"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -136,8 +136,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (vid",
-    "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever"
+    "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
+    "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (vid"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -149,7 +149,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 134,
+   "citations": 137,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -157,8 +157,8 @@
    ],
    "sample": "https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.advanced-television.com%2F2026%2F11%2F09%2Fviasat-our-new-satellites-will-drive-broadband%2F&linkname=Viasat%3A%20%E2%80%9COur%20new%20satellites%20will%20drive%20broadband%E2%80%9D",
    "titles": [
-    "Starlink at “near gigabit downloads” in 2027",
-    "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has f"
+    "Starship Demonstrates Full Reusability on Flight 16",
+    "Starship Flight 16 Lifts Off, Booster Returns for a Catch"
    ],
    "robots": "허용",
    "feed": "",
@@ -166,7 +166,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 13.4
+   "score": 13.7
   },
   {
    "domain": "twitch.tv",
@@ -243,7 +243,7 @@
    "name": "Advanced Television",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Hacker News SpaceX",
@@ -265,9 +265,9 @@
   },
   {
    "name": "NASASpaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 6
   },
   {
    "name": "Spaceflight Now",
@@ -278,14 +278,14 @@
   {
    "name": "SpacePolicyOnline",
    "result": "성공",
-   "items": 0,
-   "spacex_items": 0
+   "items": 10,
+   "spacex_items": 4
   },
   {
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 5
+   "spacex_items": 6
   },
   {
    "name": "Universe Today",
@@ -313,7 +313,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -325,7 +325,7 @@
   },
   {
    "name": "Spaceflight Insider",
-   "result": "성공",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -343,19 +343,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -363,7 +363,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -379,9 +379,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 25,
+   "spacex_items": 2
   },
   {
    "name": "Breaking Defense",
@@ -422,19 +422,19 @@
   {
    "name": "Tesla Oracle",
    "result": "성공",
-   "items": 0,
-   "spacex_items": 0
+   "items": 10,
+   "spacex_items": 4
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "The Decoder",
-   "result": "robots 확인 실패",
-   "items": 0,
+   "result": "성공",
+   "items": 10,
    "spacex_items": 0
   },
   {
@@ -451,40 +451,40 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: TimeoutError",
-   "items": 0,
-   "spacex_items": 0
-  },
-  {
-   "name": "GDELT Starlink",
    "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
   {
+   "name": "GDELT Starlink",
+   "result": "성공",
+   "items": 56,
+   "spacex_items": 50
+  },
+  {
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 41
+   "spacex_items": 37
   }
  ],
  "blocked_cited": {
-  "x.com": 43,
-  "twitter.com": 40,
-  "reddit.com": 8,
-  "t.co": 6,
-  "cnbc.com": 4,
+  "x.com": 53,
+  "twitter.com": 48,
+  "reddit.com": 11,
+  "t.co": 10,
+  "google.com": 6,
+  "cnbc.com": 3,
   "bloomberg.com": 3,
   "reuters.com": 3,
-  "google.com": 3,
   "arstechnica.com": 3,
   "sec.gov": 2
  },
  "stats": {
-  "requests": 163,
+  "requests": 166,
   "blocked_skipped": 0,
-  "robots_denied": 9,
-  "errors": 12,
+  "robots_denied": 5,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }

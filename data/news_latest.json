@@ -1,18 +1,12 @@
 {
- "generated_at": "2026-12-23T05:57:50+00:00",
- "count_48h": 86,
- "new_this_run": 3,
+ "generated_at": "2026-12-23T13:44:45+00:00",
+ "count_48h": 83,
+ "new_this_run": 7,
  "items": [
   {
-   "title": "SpaceX Starship blasts off on test flight redo aiming for double catch | The Wiltshire Gazette and Herald",
-   "url": "https://www.gazetteandherald.co.uk/news/national/26837741.spacex-starship-blasts-off-test-flight-redo-aiming-double-catch/",
+   "title": "SpaceX Starship blasts off on test flight redo aiming for double catch",
+   "url": "https://www.bournemouthecho.co.uk/news/national/26837741.spacex-starship-blasts-off-test-flight-redo-aiming-double-catch/",
    "domains": [
-    "gazetteandherald.co.uk",
-    "times-series.co.uk",
-    "burytimes.co.uk",
-    "peeblesshirenews.com",
-    "northsomersettimes.co.uk",
-    "wandsworthguardian.co.uk",
     "bournemouthecho.co.uk",
     "theargus.co.uk",
     "ipswichstar.co.uk",
@@ -25,7 +19,13 @@
     "richmondandtwickenhamtimes.co.uk",
     "wisbechstandard.co.uk",
     "hillingdontimes.co.uk",
-    "irvinetimes.com"
+    "irvinetimes.com",
+    "gazetteandherald.co.uk",
+    "times-series.co.uk",
+    "burytimes.co.uk",
+    "peeblesshirenews.com",
+    "northsomersettimes.co.uk",
+    "wandsworthguardian.co.uk"
    ],
    "published": "2026-12-22T01:15+00:00",
    "topics": [
@@ -133,18 +133,57 @@
    "score": 2
   },
   {
-   "title": "Fuel leak halts launch countdown for SpaceX super - sized Starship",
-   "url": "https://www.abc15.com/science-and-tech/space/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+   "title": "2026 Wrapped: Funding Boom",
+   "url": "https://payloadspace.com/2026-wrapped-funding-boom/",
    "domains": [
-    "abc15.com",
-    "wptv.com"
+    "payloadspace.com"
    ],
-   "published": "2026-12-21T13:15+00:00",
+   "published": "2026-12-23T13:30+00:00",
+   "topics": [
+    "금융·IPO"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "FCC, Disney Ask Court to Pause ABC Licensing Dispute While Preliminary Injunction Remains on Appeal",
+   "url": "https://broadbandbreakfast.com/fcc-disney-ask-court-to-pause-abc-licensing-dispute-while-preliminary-injunction-remains-on-appeal/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-23T13:18+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-23T12:00+00:00",
+   "topics": [
+    "금융·IPO",
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-23T11:00+00:00",
    "topics": [
     "발사·Starship"
    ],
    "official": false,
-   "score": 2
+   "score": 1
   },
   {
    "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
@@ -510,47 +549,6 @@
    "published": "2026-12-22T11:00+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Flight 16: Starlink V3 satellites, booster catch, ship return to Starbase is a go, latest updates and videos",
-   "url": "https://www.teslaoracle.com/2026/12/22/starship-flight-16-starlink-v3-satellites-booster-catch-ship-return-to-starbase-is-a-go-latest-updates-and-videos/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-22T10:19+00:00",
-   "topics": [
-    "Starlink·통신",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX lands Starship booster during test flight , aims for 1st double catch",
-   "url": "https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html",
-   "domains": [
-    "business-standard.com"
-   ],
-   "published": "2026-12-22T06:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Musk , SpaceX begin giving shares to US children through Trump Accounts",
-   "url": "https://www.business-standard.com/world-news/musk-spacex-begin-giving-shares-to-us-children-through-trump-accounts-126122200198_1.html",
-   "domains": [
-    "business-standard.com"
-   ],
-   "published": "2026-12-22T06:30+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
    ],
    "official": false,
    "score": 1
