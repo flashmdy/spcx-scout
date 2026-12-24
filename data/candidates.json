@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-24T05:59:46+00:00",
+ "generated_at": "2026-12-24T13:48:49+00:00",
  "signals": {
   "candidates_passed": 1,
   "candidates_seen_30d": 499,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
+   "GDELT Starlink",
    "Orbital Today",
    "Telecompetitor",
    "US Space Force",
@@ -47,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 80,
+   "items_7d": 79,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1506.6
+   "score": 1488.0
   },
   {
    "domain": "9to5toys.com",
@@ -85,10 +86,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 9,
+   "items_7d": 7,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 186.0
+   "score": 148.8
   },
   {
    "domain": "whatsapp.com",
@@ -250,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 18
+   "spacex_items": 15
   },
   {
    "name": "Federal Register SpaceX",
@@ -274,7 +275,7 @@
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 7
+   "spacex_items": 6
   },
   {
    "name": "SpacePolicyOnline",
@@ -314,7 +315,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -344,19 +345,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -364,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Light Reading",
@@ -428,7 +429,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -442,7 +443,7 @@
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Crunchbase News",
@@ -466,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 46
+   "spacex_items": 16
   }
  ],
  "blocked_cited": {
-  "x.com": 56,
-  "twitter.com": 49,
-  "reddit.com": 11,
+  "x.com": 55,
+  "twitter.com": 43,
   "t.co": 10,
+  "reddit.com": 10,
   "google.com": 6,
-  "cnbc.com": 4,
-  "arstechnica.com": 4,
   "theguardian.com": 4,
   "bloomberg.com": 3,
-  "cnn.com": 3
+  "arstechnica.com": 3,
+  "cnn.com": 3,
+  "cnbc.com": 1
  },
  "stats": {
-  "requests": 177,
+  "requests": 168,
   "blocked_skipped": 0,
-  "robots_denied": 7,
-  "errors": 14,
+  "robots_denied": 4,
+  "errors": 12,
   "blocked_contacted": 0
  }
 }

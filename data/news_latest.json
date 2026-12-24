@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T05:59:46+00:00",
- "count_48h": 55,
- "new_this_run": 3,
+ "generated_at": "2026-12-24T13:48:49+00:00",
+ "count_48h": 45,
+ "new_this_run": 1,
  "items": [
   {
    "title": "Christmas in Low Earth Orbit",
@@ -42,6 +42,20 @@
    ],
    "official": false,
    "score": 2
+  },
+  {
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "domains": [
+    "bbc.co.uk"
+   ],
+   "published": "2026-12-24T09:19+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty following violations of contract terms",
@@ -486,19 +500,6 @@
    "published": "2026-12-22T19:12+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
-   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-   "domains": [
-    "twz.com"
-   ],
-   "published": "2026-12-22T13:21-05:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
