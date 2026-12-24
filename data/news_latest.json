@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T13:48:49+00:00",
- "count_48h": 45,
- "new_this_run": 1,
+ "generated_at": "2026-12-24T22:51:01+00:00",
+ "count_48h": 30,
+ "new_this_run": 5,
  "items": [
   {
    "title": "Christmas in Low Earth Orbit",
@@ -17,31 +17,70 @@
    "score": 3
   },
   {
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
    "domains": [
-    "nasa.gov"
+    "bbc.com"
    ],
-   "published": "2026-12-22T20:29+00:00",
+   "published": "2026-12-24T20:32+00:00",
    "topics": [
     "기타"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
   },
   {
-   "title": "Trump Accounts : How to claim your child SpaceX shares , $1 , 000 deposit",
-   "url": "https://www.fox10phoenix.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit",
+   "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
    "domains": [
-    "fox10phoenix.com",
-    "fox35orlando.com"
+    "nasaspaceflight.com"
    ],
-   "published": "2026-12-22T18:15+00:00",
+   "published": "2026-12-24T20:30+00:00",
    "topics": [
-    "금융·IPO"
+    "기타"
    ],
    "official": false,
-   "score": 2
+   "score": 1
+  },
+  {
+   "title": "SoftBank Signs Deal to Bring Starlink Mobile V2 to Japan",
+   "url": "https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/?utm_source=rss&utm_medium=rss&utm_campaign=softbank-spacex-starlink-mobile-v2-japan",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-24T18:02+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk wants Tesla to begin volume solar production within 12 months",
+   "url": "https://driveteslacanada.ca/energy/tesla-texas-solar-factory-volume-production-12-months/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-texas-solar-factory-volume-production-12-months",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-24T16:33+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "domains": [
+    "npr.org"
+   ],
+   "published": "2026-12-24T14:50+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -356,177 +395,6 @@
    "published": "2026-12-22T22:59+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-   "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
-   "domains": [
-    "universetoday.com"
-   ],
-   "published": "2026-12-22T21:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The holy grail of rocketry: SpaceX recovers both Starship stages in historic Flight 16 mission",
-   "url": "https://www.teslaoracle.com/2026/12/22/the-holy-grail-of-rocketry-spacex-recovers-both-starship-stages-in-flight-16-first-time-in-aerospace-history/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-22T21:18+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starship Demonstrates Full Reusability on Flight 16",
-   "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
-   "domains": [
-    "spacepolicyonline.com"
-   ],
-   "published": "2026-12-22T21:09+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Scores its First Double Catch of Starship in Elon Musk's Drive for Full Rocket Reusability",
-   "url": "https://broadbandbreakfast.com/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-22T21:05+00:00",
-   "topics": [
-    "발사·Starship",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX recovered Starship and its booster together for the first time",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "published": "2026-12-22T20:30+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX makes history by catching both stages of Starship Flight 16",
-   "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-ship-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-ship-catch",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-22T20:22+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
-   "url": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-22T20:09+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
-   "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-22T19:58+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX completes first 'double catch' of booster rocket and starship",
-   "url": "https://www.bbc.co.uk/news/live/c6y9948vyq7xt",
-   "domains": [
-    "bbc.co.uk"
-   ],
-   "published": "2026-12-22T19:56+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX completes first-ever double catch of Starship and Booster",
-   "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-   "domains": [
-    "teslarati.com"
-   ],
-   "published": "2026-12-22T19:47+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Flight 16 Starship Catch: Live Updates Log and Live Stream Recordings",
-   "url": "https://www.teslaoracle.com/2026/12/22/flight-16-starship-catch-live-updates-and-live-streams/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-22T19:12+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk and SpaceX Pledge Billions in Shares to US Children",
-   "url": "https://dailyk2.com/elon-musk-and-spacex-pledge-billions-in-shares-to-us-children-through-trump-accounts/",
-   "domains": [
-    "dailyk2.com"
-   ],
-   "published": "2026-12-22T18:15+00:00",
-   "topics": [
-    "금융·IPO",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
-   "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-22T17:28+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1
