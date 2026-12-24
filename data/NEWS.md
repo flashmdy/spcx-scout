@@ -1,11 +1,9 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-24 07:54 (한국 시간) · 글 79건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-24 14:59 (한국 시간) · 글 55건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
-## 금융·IPO (16)
+## 금융·IPO (8)
 
-- [Trump hosts roundtable to tout Trump Accounts as SpaceX shares reach kid accounts](https://wlos.com/news/nation-world/president-donald-trump-set-to-spotlight-trump-accounts-as-spacex-stock-reaches-kids-portfolios-elon-musk-young-americans-christmas-contributions-parent-guardian) — wlos.com · 12-22 08:30 · 교차 4곳
-- [SpaceX announces stock gifts for millions of children with Trump Accounts](https://www.ksby.com/news/spacex-announces-stock-gifts-for-millions-of-children-with-trump-accounts) — ksby.com · 12-22 08:30 · 교차 3곳
 - [Trump Accounts : How to claim your child SpaceX shares , $1 , 000 deposit](https://www.fox10phoenix.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit) — fox10phoenix.com · 12-23 03:15 · 교차 2곳
 - [2026 Wrapped: Funding Boom](https://payloadspace.com/2026-wrapped-funding-boom/) — payloadspace.com · 12-23 22:30
 - [These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026](https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/) — crunchbase.com · 12-23 21:00
@@ -14,15 +12,10 @@
 - [Elon Musk Donates 10 Million SpaceX Shares to American Children](https://driveteslacanada.ca/news/musk-donates-10m-spacex-shares-trump-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=musk-donates-10m-spacex-shares-trump-accounts) — driveteslacanada.ca · 12-23 01:35
 - [Rocket firm Blue Origin closes $10bn+ funding round](https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/) — datacenterdynamics.com · 12-22 20:06
 - [Musk , SpaceX begin giving shares to US children through Trump Accounts](https://www.business-standard.com/world-news/musk-spacex-begin-giving-shares-to-us-children-through-trump-accounts-126122200198_1.html) — business-standard.com · 12-22 15:30
-- [SpaceX shares reach more than 9 million Trump Accounts](https://econotimes.com/SpaceX-shares-reach-more-than-9-million-Trump-Accounts-1788621) — econotimes.com · 12-22 10:15
-- [Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock . Have you claimed it ?](https://fortune.com/2026/12/21/elon-musk-spacex-stock-gift-kids-trump-accounts-unclaimed-how-to-claim/) — fortune.com · 12-22 10:15
-- …외 4건
 
-## 정부·규제 (3)
+## 정부·규제 (1)
 
 - [FCC, Disney Ask Court to Pause ABC Licensing Dispute While Preliminary Injunction Remains on Appeal](https://broadbandbreakfast.com/fcc-disney-ask-court-to-pause-abc-licensing-dispute-while-preliminary-injunction-remains-on-appeal/) — broadbandbreakfast.com · 12-23 22:18
-- [FCC opens early payout path for $835M in Dish Wireless settlements](https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements) — lightreading.com · 12-22 14:00
-- [Congress Urged to Halt SpaceX $8 Billion Deal Over Ukraine Starlink Restrictions](https://www.kyivpost.com/post/93607) — kyivpost.com · 12-22 10:15
 
 ## 국방 (3)
 
@@ -30,14 +23,16 @@
 - [Starshield and Starlink in Ukraine](https://www.spacex.com/updates) — spacex.com · 12-24 05:11
 - [SpaceX prioritizes Starshield satellite launches to complete military network in Ukraine](https://driveteslacanada.ca/news/spacex-starshield-fully-operational-ukraine-weeks/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starshield-fully-operational-ukraine-weeks) — driveteslacanada.ca · 12-24 02:10
 
-## AI·xAI (3)
+## AI·xAI (2)
 
 - [Where Elon Musk Wants to Put the Next SpaceX Data Center](https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/) — 404media.co · 12-23 23:50
 - [SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center](https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275) — gizmodo.com · 12-23 14:40
-- [All 11 xAI co-founders have now reportedly left Elon Musk's AI company](https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild) — thenextweb.com · 12-22 08:03
 
-## Starlink·통신 (8)
+## Starlink·통신 (10)
 
+- [After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty following violations of contract terms](https://www.spaceintelreport.com/after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms/?utm_source=rss&utm_medium=rss&utm_campaign=after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms) — spaceintelreport.com · 12-24 12:40
+- [SpaceX offers new details on why it restricted Starlink in Ukraine](https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/) — cbsnews.com · 12-24 05:50
+- [Starlink, Modems and Governance: Esther Dyson and Christopher Yoo on ‘The 12 Days of Broadband History’](https://broadbandbreakfast.com/starlink-modems-and-governance-esther-dyson-and-christopher-yoo-on-the-12-days-of-broadband-history/) — broadbandbreakfast.com · 12-24 09:58
 - [SpaceX Confirms It Slowed Ukraine’s Starlink Access](https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/) — satellitetoday.com · 12-24 06:23
 - [SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use](https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/) — defensenews.com · 12-24 04:12
 - [SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million](https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production) — driveteslacanada.ca · 12-24 01:46
@@ -45,13 +40,10 @@
 - [SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service](https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/) — datacenterdynamics.com · 12-23 02:28
 - [SpaceX Catches First V3 Super Heavy Booster, Deploys 24 Starlink Satellites](https://driveteslacanada.ca/news/spacex-starship-flight-16-v3-booster-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-v3-booster-catch) — driveteslacanada.ca · 12-22 21:30
 - [Starship Flight 16: Starlink V3 satellites, booster catch, ship return to Starbase is a go, latest updates and videos](https://www.teslaoracle.com/2026/12/22/starship-flight-16-starlink-v3-satellites-booster-catch-ship-return-to-starbase-is-a-go-latest-updates-and-videos/) — teslaoracle.com · 12-22 19:19
-- [Starlink at “near gigabit downloads” in 2027](https://www.advanced-television.com/2026/12/22/starlink-at-near-gigabit-downloads-in-2027/) — advanced-television.com · 12-22 13:47
 
-## 발사·Starship (34)
+## 발사·Starship (19)
 
-- [SpaceX Starship blasts off on test flight redo aiming for double catch](https://www.bournemouthecho.co.uk/news/national/26837741.spacex-starship-blasts-off-test-flight-redo-aiming-double-catch/) — bournemouthecho.co.uk · 12-22 10:15 · 교차 19곳
 - 🏛 [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — nasa.gov · 12-24 00:53
-- [SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE](https://abc7.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/) — abc7.com · 12-22 08:30 · 교차 2곳
 - [What's next for Starship? SpaceX rocket is headed to the historic Space Coast](https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast) — space.com · 12-23 20:00
 - [Double catch: historic milestone for SpaceX’s revolutionary Starship launcher](https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/) — spaceflightnow.com · 12-23 08:26
 - [Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship](https://www.nasaspaceflight.com/2026/12/launch-preview-122226/) — nasaspaceflight.com · 12-23 07:59
@@ -61,7 +53,9 @@
 - [SpaceX Scores its First Double Catch of Starship in Elon Musk's Drive for Full Rocket Reusability](https://broadbandbreakfast.com/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/) — broadbandbreakfast.com · 12-23 06:05
 - [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/) — techcrunch.com · 12-23 05:30
 - [SpaceX makes history by catching both stages of Starship Flight 16](https://driveteslacanada.ca/news/spacex-starship-flight-16-ship-catch/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starship-flight-16-ship-catch) — driveteslacanada.ca · 12-23 05:22
-- …외 22건
+- [SpaceX Starship’s First Double Catch Marks Start of Full Reusability](https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/) — payloadspace.com · 12-23 04:58
+- [SpaceX completes first 'double catch' of booster rocket and starship](https://www.bbc.co.uk/news/live/c6y9948vyq7xt) — bbc.co.uk · 12-23 04:56
+- …외 7건
 
 ## 테슬라·머스크 (1)
 
