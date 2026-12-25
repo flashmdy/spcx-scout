@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-25 07:51 (한국 시간) · 글 30건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-25 14:56 (한국 시간) · 글 26건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 금융·IPO (2)
 
@@ -17,13 +17,12 @@
 - [Starshield and Starlink in Ukraine](https://www.spacex.com/updates) — spacex.com · 12-24 05:11
 - [SpaceX prioritizes Starshield satellite launches to complete military network in Ukraine](https://driveteslacanada.ca/news/spacex-starshield-fully-operational-ukraine-weeks/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starshield-fully-operational-ukraine-weeks) — driveteslacanada.ca · 12-24 02:10
 
-## AI·xAI (3)
+## AI·xAI (2)
 
 - [The night sky will change dramatically if SpaceX launches 1M AI data centers](https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers) — npr.org · 12-24 23:50
 - [Where Elon Musk Wants to Put the Next SpaceX Data Center](https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/) — 404media.co · 12-23 23:50
-- [SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center](https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275) — gizmodo.com · 12-23 14:40
 
-## Starlink·통신 (9)
+## Starlink·통신 (8)
 
 - [SoftBank Signs Deal to Bring Starlink Mobile V2 to Japan](https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/?utm_source=rss&utm_medium=rss&utm_campaign=softbank-spacex-starlink-mobile-v2-japan) — driveteslacanada.ca · 12-25 03:02
 - [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo) — bbc.co.uk · 12-24 18:19
@@ -33,14 +32,11 @@
 - [SpaceX Confirms It Slowed Ukraine’s Starlink Access](https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/) — satellitetoday.com · 12-24 06:23
 - [SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use](https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/) — defensenews.com · 12-24 04:12
 - [SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million](https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production) — driveteslacanada.ca · 12-24 01:46
-- [Show HN: Starlink Bead Coverage](https://starlink.bowmaps.com/) — bowmaps.com · 12-23 14:31
 
-## 발사·Starship (4)
+## 발사·Starship (2)
 
 - 🏛 [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — nasa.gov · 12-24 00:53
 - [What's next for Starship? SpaceX rocket is headed to the historic Space Coast](https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast) — space.com · 12-23 20:00
-- [Double catch: historic milestone for SpaceX’s revolutionary Starship launcher](https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/) — spaceflightnow.com · 12-23 08:26
-- [Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship](https://www.nasaspaceflight.com/2026/12/launch-preview-122226/) — nasaspaceflight.com · 12-23 07:59
 
 ## 테슬라·머스크 (2)
 

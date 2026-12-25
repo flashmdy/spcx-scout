@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T22:51:01+00:00",
- "count_48h": 30,
- "new_this_run": 5,
+ "generated_at": "2026-12-25T05:56:46+00:00",
+ "count_48h": 26,
+ "new_this_run": 0,
  "items": [
   {
    "title": "Christmas in Low Earth Orbit",
@@ -341,58 +341,6 @@
     "space.com"
    ],
    "published": "2026-12-23T11:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
-   "url": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
-   "domains": [
-    "gizmodo.com"
-   ],
-   "published": "2026-12-23T05:40+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Show HN: Starlink Bead Coverage",
-   "url": "https://starlink.bowmaps.com/",
-   "domains": [
-    "bowmaps.com"
-   ],
-   "published": "2026-12-23T05:31+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "domains": [
-    "spaceflightnow.com"
-   ],
-   "published": "2026-12-22T23:26+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-22T22:59+00:00",
    "topics": [
     "발사·Starship"
    ],
