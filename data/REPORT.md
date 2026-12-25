@@ -1,6 +1,6 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-25 14:56 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-25 22:42 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
@@ -10,7 +10,7 @@
 | 최근 30일 본 후보 | 486 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 0 / 26 / 491 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 1 / 23 / 488 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -19,7 +19,7 @@
 | # | 사이트 | 판정 | 인용 | 7일 글 | SpaceX 비율 | 피드 |
 |---|---|---|---|---|---|---|
 | 1 | 9to5mac.com | △ 부분(SpaceX 글 없음) | 124 | 100 | 0% | [피드](https://9to5mac.com/feed/) |
-| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 64 | 0% | [피드](https://9to5google.com/feed/) |
+| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 63 | 0% | [피드](https://9to5google.com/feed/) |
 | 3 | 9to5toys.com | △ 부분(SpaceX 글 없음) | 93 | 50 | 0% | [피드](https://9to5toys.com/feed/) |
 | 4 | dronedj.com | △ 부분(SpaceX 글 없음) | 93 | 7 | 0% | [피드](https://dronedj.com/feed/) |
 | 5 | whatsapp.com | △ 부분(피드 없음) | 189 | 0 | 0% | - |
@@ -35,28 +35,28 @@
 
 | 출처 | 사유 |
 |---|---|
-| Orbital Today | robots 확인 실패 |
-| US Space Force | robots 거부 |
-| DoD Contracts | robots 거부 |
-| Telecompetitor | 오류: HTTPError |
-| VentureBeat | 오류: HTTPError |
-| GDELT SpaceX | 오류: HTTPError |
-| GDELT Starlink | 오류: HTTPError |
+| Orbital Today | 일시 중지(5회 연속 실패) |
+| US Space Force | 일시 중지(5회 연속 실패) |
+| DoD Contracts | 일시 중지(5회 연속 실패) |
+| Telecompetitor | 일시 중지(5회 연속 실패) |
+| VentureBeat | 일시 중지(5회 연속 실패) |
+| GDELT SpaceX | 일시 중지(5회 연속 실패) |
+| GDELT Starlink | 일시 중지(5회 연속 실패) |
 
 ## 씨앗 출처별 SpaceX 글 수
 
 | 출처 | 전체 | SpaceX |
 |---|---|---|
 | Electrek SpaceX | 87 | 81 |
+| Hacker News Starlink | 50 | 37 |
 | Federal Register SpaceX | 20 | 20 |
 | TechCrunch SpaceX | 18 | 15 |
-| Hacker News SpaceX | 50 | 15 |
+| Hacker News SpaceX | 50 | 14 |
 | Space.com | 50 | 13 |
-| Hacker News Starlink | 50 | 11 |
 | Teslarati SpaceX | 10 | 9 |
 | NASASpaceflight | 10 | 7 |
+| Payload | 13 | 7 |
 | Spaceflight Now | 10 | 6 |
-| Payload | 13 | 6 |
 | Light Reading | 50 | 5 |
 | Crunchbase News | 10 | 5 |
 | SpacePolicyOnline | 10 | 4 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-x.com 50, twitter.com 43, t.co 10, reddit.com 10, google.com 5, bloomberg.com 3, cnn.com 3, arstechnica.com 2, theguardian.com 2, cnbc.com 1
+x.com 50, twitter.com 44, reddit.com 11, t.co 10, google.com 5, arstechnica.com 4, cnbc.com 3, bloomberg.com 3, theguardian.com 3, cnn.com 2
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-25 13:42 | 36/43 | 164 | 10 | 0 | 0 |
 | 2026-12-25 05:56 | 36/43 | 174 | 14 | 0 | 0 |
 | 2026-12-24 22:51 | 36/43 | 168 | 11 | 0 | 1 |
 | 2026-12-24 13:48 | 36/43 | 168 | 12 | 0 | 1 |
@@ -101,6 +102,5 @@ x.com 50, twitter.com 43, t.co 10, reddit.com 10, google.com 5, bloomberg.com 3,
 | 2026-12-23 05:57 | 33/43 | 163 | 12 | 0 | 1 |
 | 2026-12-22 23:02 | 38/43 | 169 | 9 | 0 | 1 |
 | 2026-12-22 13:57 | 36/43 | 170 | 12 | 0 | 2 |
-| 2026-12-22 00:31 | 37/43 | 172 | 13 | 0 | 2 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

@@ -1,15 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-25 14:56 (한국 시간) · 글 26건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
-
-## 금융·IPO (2)
-
-- [2026 Wrapped: Funding Boom](https://payloadspace.com/2026-wrapped-funding-boom/) — payloadspace.com · 12-23 22:30
-- [These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026](https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/) — crunchbase.com · 12-23 21:00
-
-## 정부·규제 (1)
-
-- [FCC, Disney Ask Court to Pause ABC Licensing Dispute While Preliminary Injunction Remains on Appeal](https://broadbandbreakfast.com/fcc-disney-ask-court-to-pause-abc-licensing-dispute-while-preliminary-injunction-remains-on-appeal/) — broadbandbreakfast.com · 12-23 22:18
+갱신: 2026-12-25 22:42 (한국 시간) · 글 23건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 국방 (3)
 
@@ -33,18 +24,18 @@
 - [SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use](https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/) — defensenews.com · 12-24 04:12
 - [SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million](https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production) — driveteslacanada.ca · 12-24 01:46
 
-## 발사·Starship (2)
+## 발사·Starship (1)
 
 - 🏛 [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — nasa.gov · 12-24 00:53
-- [What's next for Starship? SpaceX rocket is headed to the historic Space Coast](https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast) — space.com · 12-23 20:00
 
 ## 테슬라·머스크 (2)
 
 - [Elon Musk wants Tesla to begin volume solar production within 12 months](https://driveteslacanada.ca/energy/tesla-texas-solar-factory-volume-production-12-months/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-texas-solar-factory-volume-production-12-months) — driveteslacanada.ca · 12-25 01:33
 - [Tesla Puts New Roadster on Display in California Until January 4](https://driveteslacanada.ca/news/tesla-roadster-santana-row/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-roadster-santana-row) — driveteslacanada.ca · 12-24 02:32
 
-## 기타 (6)
+## 기타 (7)
 
+- [Top 5 of 2026: Lunar](https://payloadspace.com/top-5-of-2026-lunar/) — payloadspace.com · 12-25 22:30
 - [SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.com/news/articles/cxyvv777r1rdo) — bbc.com · 12-25 05:32
 - [NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration](https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/) — nasaspaceflight.com · 12-25 05:30
 - [Humanity now has its first Fully Recoverable Rocket](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/) — nasaspaceflight.com · 12-24 07:36

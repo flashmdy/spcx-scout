@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T05:56:46+00:00",
- "count_48h": 26,
- "new_this_run": 0,
+ "generated_at": "2026-12-25T13:42:43+00:00",
+ "count_48h": 23,
+ "new_this_run": 1,
  "items": [
   {
    "title": "Christmas in Low Earth Orbit",
@@ -15,6 +15,19 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Top 5 of 2026: Lunar",
+   "url": "https://payloadspace.com/top-5-of-2026-lunar/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2026-12-25T13:30+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -290,59 +303,6 @@
    "topics": [
     "AI·xAI",
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "2026 Wrapped: Funding Boom",
-   "url": "https://payloadspace.com/2026-wrapped-funding-boom/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-23T13:30+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "FCC, Disney Ask Court to Pause ABC Licensing Dispute While Preliminary Injunction Remains on Appeal",
-   "url": "https://broadbandbreakfast.com/fcc-disney-ask-court-to-pause-abc-licensing-dispute-while-preliminary-injunction-remains-on-appeal/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-23T13:18+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-23T12:00+00:00",
-   "topics": [
-    "금융·IPO",
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-23T11:00+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1

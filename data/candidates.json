@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:56:46+00:00",
+ "generated_at": "2026-12-25T13:42:43+00:00",
  "signals": {
   "candidates_passed": 0,
   "candidates_seen_30d": 486,
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 64,
+   "items_7d": 63,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1209.0
+   "score": 1190.4
   },
   {
    "domain": "9to5toys.com",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 15
+   "spacex_items": 14
   },
   {
    "name": "Federal Register SpaceX",
@@ -287,7 +287,7 @@
    "name": "Payload",
    "result": "성공",
    "items": 13,
-   "spacex_items": 6
+   "spacex_items": 7
   },
   {
    "name": "Universe Today",
@@ -315,7 +315,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -345,19 +345,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -429,7 +429,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -453,13 +453,13 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 11
+   "spacex_items": 37
   }
  ],
  "blocked_cited": {
   "x.com": 50,
-  "twitter.com": 43,
+  "twitter.com": 44,
+  "reddit.com": 11,
   "t.co": 10,
-  "reddit.com": 10,
   "google.com": 5,
+  "arstechnica.com": 4,
+  "cnbc.com": 3,
   "bloomberg.com": 3,
-  "cnn.com": 3,
-  "arstechnica.com": 2,
-  "theguardian.com": 2,
-  "cnbc.com": 1
+  "theguardian.com": 3,
+  "cnn.com": 2
  },
  "stats": {
-  "requests": 174,
+  "requests": 164,
   "blocked_skipped": 0,
-  "robots_denied": 7,
-  "errors": 14,
+  "robots_denied": 4,
+  "errors": 10,
   "blocked_contacted": 0
  }
 }
