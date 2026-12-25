@@ -1,6 +1,6 @@
 # SPCX 출처 탐색 결과
 
-마지막 실행: **2026-12-25 22:42 (한국 시간)** · 6시간마다 자동 갱신
+마지막 실행: **2026-12-26 07:51 (한국 시간)** · 6시간마다 자동 갱신
 
 | 항목 | 값 |
 |---|---|
@@ -10,7 +10,7 @@
 | 최근 30일 본 후보 | 486 |
 | 봇이 부를 일꾼 수 | 1 |
 | 3회 연속 실패 씨앗 | DoD Contracts, GDELT SpaceX, GDELT Starlink, Orbital Today, Telecompetitor, US Space Force, VentureBeat |
-| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 1 / 23 / 488 |
+| 뉴스 글(이번 새 글 / 48시간 / 보관 30일) | 1 / 10 / 475 |
 
 📰 정리된 뉴스: [NEWS.md](NEWS.md) · 날짜별: [news 폴더](news/)
 
@@ -19,7 +19,7 @@
 | # | 사이트 | 판정 | 인용 | 7일 글 | SpaceX 비율 | 피드 |
 |---|---|---|---|---|---|---|
 | 1 | 9to5mac.com | △ 부분(SpaceX 글 없음) | 124 | 100 | 0% | [피드](https://9to5mac.com/feed/) |
-| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 63 | 0% | [피드](https://9to5google.com/feed/) |
+| 2 | 9to5google.com | △ 부분(SpaceX 글 없음) | 93 | 56 | 0% | [피드](https://9to5google.com/feed/) |
 | 3 | 9to5toys.com | △ 부분(SpaceX 글 없음) | 93 | 50 | 0% | [피드](https://9to5toys.com/feed/) |
 | 4 | dronedj.com | △ 부분(SpaceX 글 없음) | 93 | 7 | 0% | [피드](https://dronedj.com/feed/) |
 | 5 | whatsapp.com | △ 부분(피드 없음) | 189 | 0 | 0% | - |
@@ -51,8 +51,8 @@
 | Hacker News Starlink | 50 | 37 |
 | Federal Register SpaceX | 20 | 20 |
 | TechCrunch SpaceX | 18 | 15 |
-| Hacker News SpaceX | 50 | 14 |
-| Space.com | 50 | 13 |
+| Hacker News SpaceX | 50 | 13 |
+| Space.com | 50 | 12 |
 | Teslarati SpaceX | 10 | 9 |
 | NASASpaceflight | 10 | 7 |
 | Payload | 13 | 7 |
@@ -67,12 +67,12 @@
 | Universe Today | 20 | 2 |
 | Space Intel Report | 10 | 2 |
 | Broadband Breakfast | 15 | 2 |
-| The War Zone | 33 | 2 |
 | Drive Tesla Canada | 10 | 2 |
 | European Spaceflight | 10 | 1 |
 | NASA | 10 | 1 |
 | Breaking Defense | 15 | 1 |
 | Defense News | 10 | 1 |
+| The War Zone | 31 | 1 |
 | Advanced Television | 10 | 0 |
 | SpaceNews | 11 | 0 |
 | SpaceQ | 10 | 0 |
@@ -86,12 +86,13 @@
 
 ## 차단 사이트 인용 횟수 (접속 안 함)
 
-x.com 50, twitter.com 44, reddit.com 11, t.co 10, google.com 5, arstechnica.com 4, cnbc.com 3, bloomberg.com 3, theguardian.com 3, cnn.com 2
+x.com 48, twitter.com 43, reddit.com 11, t.co 10, google.com 5, arstechnica.com 4, cnbc.com 3, bloomberg.com 3, theguardian.com 3, reuters.com 2
 
 ## 최근 실행 10회
 
 | 시각(UTC) | 씨앗 성공 | 요청 | 오류 | 차단 접속 | 통과 |
 |---|---|---|---|---|---|
+| 2026-12-25 22:51 | 36/43 | 163 | 10 | 0 | 0 |
 | 2026-12-25 13:42 | 36/43 | 164 | 10 | 0 | 0 |
 | 2026-12-25 05:56 | 36/43 | 174 | 14 | 0 | 0 |
 | 2026-12-24 22:51 | 36/43 | 168 | 11 | 0 | 1 |
@@ -101,6 +102,5 @@ x.com 50, twitter.com 44, reddit.com 11, t.co 10, google.com 5, arstechnica.com 
 | 2026-12-23 13:44 | 36/43 | 166 | 9 | 0 | 1 |
 | 2026-12-23 05:57 | 33/43 | 163 | 12 | 0 | 1 |
 | 2026-12-22 23:02 | 38/43 | 169 | 9 | 0 | 1 |
-| 2026-12-22 13:57 | 36/43 | 170 | 12 | 0 | 2 |
 
 ※ 기계 시험은 접속·형식만 본 것입니다. 정보 제공용이며 투자 자문이 아닙니다.

@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-25T13:42:43+00:00",
- "count_48h": 23,
+ "generated_at": "2026-12-25T22:51:17+00:00",
+ "count_48h": 10,
  "new_this_run": 1,
  "items": [
   {
-   "title": "Christmas in Low Earth Orbit",
-   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
    "domains": [
-    "nasa.gov"
+    "space.com"
    ],
-   "published": "2026-12-23T15:53+00:00",
+   "published": "2026-12-25T15:53+00:00",
    "topics": [
-    "발사·Starship"
+    "기타"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
   },
   {
    "title": "Top 5 of 2026: Lunar",
@@ -123,19 +123,6 @@
    "score": 1
   },
   {
-   "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-   "domains": [
-    "cbsnews.com"
-   ],
-   "published": "2026-12-23T20:50-05:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
    "title": "Starlink, Modems and Governance: Esther Dyson and Christopher Yoo on ‘The 12 Days of Broadband History’",
    "url": "https://broadbandbreakfast.com/starlink-modems-and-governance-esther-dyson-and-christopher-yoo-on-the-12-days-of-broadband-history/",
    "domains": [
@@ -144,165 +131,6 @@
    "published": "2026-12-24T00:58+00:00",
    "topics": [
     "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Humanity now has its first Fully Recoverable Rocket",
-   "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-23T22:36+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
-   "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
-   "domains": [
-    "satellitetoday.com"
-   ],
-   "published": "2026-12-23T21:23+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-   "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-   "domains": [
-    "breakingdefense.com"
-   ],
-   "published": "2026-12-23T20:42+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starshield and Starlink in Ukraine",
-   "url": "https://www.spacex.com/updates",
-   "domains": [
-    "spacex.com"
-   ],
-   "published": "2026-12-23T20:11+00:00",
-   "topics": [
-    "국방",
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-   "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-   "domains": [
-    "wsj.com"
-   ],
-   "published": "2026-12-23T19:28+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
-   "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
-   "domains": [
-    "defensenews.com"
-   ],
-   "published": "2026-12-23T19:12+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX withdraws request to delay U.S. approval of Canada’s Telesat Lightspeed",
-   "url": "https://driveteslacanada.ca/news/spacex-withdraws-fcc-objection-telesat-lightspeed/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-withdraws-fcc-objection-telesat-lightspeed",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-23T18:32+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla Puts New Roadster on Display in California Until January 4",
-   "url": "https://driveteslacanada.ca/news/tesla-roadster-santana-row/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-roadster-santana-row",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-23T17:32+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX prioritizes Starshield satellite launches to complete military network in Ukraine",
-   "url": "https://driveteslacanada.ca/news/spacex-starshield-fully-operational-ukraine-weeks/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starshield-fully-operational-ukraine-weeks",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-23T17:10+00:00",
-   "topics": [
-    "국방",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million",
-   "url": "https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-23T16:46+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-   "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-23T16:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Where Elon Musk Wants to Put the Next SpaceX Data Center",
-   "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
-   "domains": [
-    "404media.co"
-   ],
-   "published": "2026-12-23T14:50+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
    ],
    "official": false,
    "score": 1

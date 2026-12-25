@@ -1,46 +1,27 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-25 22:42 (한국 시간) · 글 23건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-26 07:51 (한국 시간) · 글 10건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
-## 국방 (3)
-
-- [SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations](https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/) — breakingdefense.com · 12-24 05:42
-- [Starshield and Starlink in Ukraine](https://www.spacex.com/updates) — spacex.com · 12-24 05:11
-- [SpaceX prioritizes Starshield satellite launches to complete military network in Ukraine](https://driveteslacanada.ca/news/spacex-starshield-fully-operational-ukraine-weeks/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starshield-fully-operational-ukraine-weeks) — driveteslacanada.ca · 12-24 02:10
-
-## AI·xAI (2)
+## AI·xAI (1)
 
 - [The night sky will change dramatically if SpaceX launches 1M AI data centers](https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers) — npr.org · 12-24 23:50
-- [Where Elon Musk Wants to Put the Next SpaceX Data Center](https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/) — 404media.co · 12-23 23:50
 
-## Starlink·통신 (8)
+## Starlink·통신 (4)
 
 - [SoftBank Signs Deal to Bring Starlink Mobile V2 to Japan](https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/?utm_source=rss&utm_medium=rss&utm_campaign=softbank-spacex-starlink-mobile-v2-japan) — driveteslacanada.ca · 12-25 03:02
 - [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo) — bbc.co.uk · 12-24 18:19
 - [After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty following violations of contract terms](https://www.spaceintelreport.com/after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms/?utm_source=rss&utm_medium=rss&utm_campaign=after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms) — spaceintelreport.com · 12-24 12:40
-- [SpaceX offers new details on why it restricted Starlink in Ukraine](https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/) — cbsnews.com · 12-24 05:50
 - [Starlink, Modems and Governance: Esther Dyson and Christopher Yoo on ‘The 12 Days of Broadband History’](https://broadbandbreakfast.com/starlink-modems-and-governance-esther-dyson-and-christopher-yoo-on-the-12-days-of-broadband-history/) — broadbandbreakfast.com · 12-24 09:58
-- [SpaceX Confirms It Slowed Ukraine’s Starlink Access](https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/) — satellitetoday.com · 12-24 06:23
-- [SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use](https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/) — defensenews.com · 12-24 04:12
-- [SpaceX Expects Monthly Starlink Terminal Production to Exceed 2 Million](https://driveteslacanada.ca/news/spacex-starlink-terminal-production/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-starlink-terminal-production) — driveteslacanada.ca · 12-24 01:46
 
-## 발사·Starship (1)
-
-- 🏛 [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — nasa.gov · 12-24 00:53
-
-## 테슬라·머스크 (2)
+## 테슬라·머스크 (1)
 
 - [Elon Musk wants Tesla to begin volume solar production within 12 months](https://driveteslacanada.ca/energy/tesla-texas-solar-factory-volume-production-12-months/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-texas-solar-factory-volume-production-12-months) — driveteslacanada.ca · 12-25 01:33
-- [Tesla Puts New Roadster on Display in California Until January 4](https://driveteslacanada.ca/news/tesla-roadster-santana-row/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-roadster-santana-row) — driveteslacanada.ca · 12-24 02:32
 
-## 기타 (7)
+## 기타 (4)
 
+- [Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)](https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video) — space.com · 12-26 00:53
 - [Top 5 of 2026: Lunar](https://payloadspace.com/top-5-of-2026-lunar/) — payloadspace.com · 12-25 22:30
 - [SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.com/news/articles/cxyvv777r1rdo) — bbc.com · 12-25 05:32
 - [NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration](https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/) — nasaspaceflight.com · 12-25 05:30
-- [Humanity now has its first Fully Recoverable Rocket](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/) — nasaspaceflight.com · 12-24 07:36
-- [SpaceX Acknowledges Throttling Ukraine Drone Forces](https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be) — wsj.com · 12-24 04:28
-- [SpaceX withdraws request to delay U.S. approval of Canada’s Telesat Lightspeed](https://driveteslacanada.ca/news/spacex-withdraws-fcc-objection-telesat-lightspeed/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-withdraws-fcc-objection-telesat-lightspeed) — driveteslacanada.ca · 12-24 03:32
-- [5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet](https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet) — space.com · 12-24 01:00
 
 ※ 제목·링크 모음입니다. 내용 확인과 신뢰도 판정은 봇·사람이 따로 합니다. 정보 제공용이며 투자 자문이 아닙니다.

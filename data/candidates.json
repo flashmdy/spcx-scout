@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:42:43+00:00",
+ "generated_at": "2026-12-25T22:51:17+00:00",
  "signals": {
   "candidates_passed": 0,
   "candidates_seen_30d": 486,
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 63,
+   "items_7d": 56,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1190.4
+   "score": 1060.2
   },
   {
    "domain": "9to5toys.com",
@@ -119,8 +119,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not",
-    "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in F"
+    "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot b",
+    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -138,8 +138,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not",
-    "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in F"
+    "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot b",
+    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 12
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 14
+   "spacex_items": 13
   },
   {
    "name": "Federal Register SpaceX",
@@ -412,8 +412,8 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 33,
-   "spacex_items": 2
+   "items": 31,
+   "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
@@ -471,8 +471,8 @@
   }
  ],
  "blocked_cited": {
-  "x.com": 50,
-  "twitter.com": 44,
+  "x.com": 48,
+  "twitter.com": 43,
   "reddit.com": 11,
   "t.co": 10,
   "google.com": 5,
@@ -480,10 +480,10 @@
   "cnbc.com": 3,
   "bloomberg.com": 3,
   "theguardian.com": 3,
-  "cnn.com": 2
+  "reuters.com": 2
  },
  "stats": {
-  "requests": 164,
+  "requests": 163,
   "blocked_skipped": 0,
   "robots_denied": 4,
   "errors": 10,
