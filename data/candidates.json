@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T05:49:43+00:00",
+ "generated_at": "2026-12-26T12:58:17+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 488,
+  "candidates_seen_30d": 490,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT Starlink",
@@ -47,10 +47,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 56,
+   "items_7d": 55,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1060.2
+   "score": 1041.6
   },
   {
    "domain": "9to5toys.com",
@@ -238,7 +238,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 12
+   "spacex_items": 11
   },
   {
    "name": "Advanced Television",
@@ -314,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "robots 확인 실패",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -344,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "robots 거부",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -428,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -458,7 +458,7 @@
   },
   {
    "name": "GDELT Starlink",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -466,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 12
+   "spacex_items": 37
   }
  ],
  "blocked_cited": {
-  "x.com": 48,
-  "twitter.com": 44,
+  "x.com": 47,
+  "twitter.com": 45,
+  "reddit.com": 11,
   "t.co": 10,
-  "reddit.com": 10,
   "google.com": 5,
+  "cnbc.com": 3,
   "bloomberg.com": 3,
-  "reuters.com": 2,
-  "arstechnica.com": 2,
-  "cnn.com": 2,
-  "theguardian.com": 2
+  "arstechnica.com": 3,
+  "theguardian.com": 3,
+  "reuters.com": 2
  },
  "stats": {
-  "requests": 174,
+  "requests": 166,
   "blocked_skipped": 0,
-  "robots_denied": 7,
-  "errors": 13,
+  "robots_denied": 4,
+  "errors": 10,
   "blocked_contacted": 0
  }
 }

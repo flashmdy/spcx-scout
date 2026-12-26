@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-26T05:49:43+00:00",
+ "generated_at": "2026-12-26T12:58:17+00:00",
  "count_48h": 11,
- "new_this_run": 11,
+ "new_this_run": 2,
  "items": [
+  {
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+   "domains": [
+    "ft.com"
+   ],
+   "published": "2026-12-26T10:07+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight",
    "url": "https://broadbandbreakfast.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
@@ -131,20 +144,6 @@
    "topics": [
     "AI·xAI",
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "domains": [
-    "bbc.co.uk"
-   ],
-   "published": "2026-12-24T09:19+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
    ],
    "official": false,
    "score": 1

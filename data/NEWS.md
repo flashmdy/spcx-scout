@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-26 14:49 (한국 시간) · 글 11건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-26 21:58 (한국 시간) · 글 11건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## AI·xAI (3)
 
@@ -10,8 +10,8 @@
 
 ## Starlink·통신 (2)
 
+- [Amazon falls further behind Starlink in satellite internet race](https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900) — ft.com · 12-26 19:07
 - [SoftBank Signs Deal to Bring Starlink Mobile V2 to Japan](https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/?utm_source=rss&utm_medium=rss&utm_campaign=softbank-spacex-starlink-mobile-v2-japan) — driveteslacanada.ca · 12-25 03:02
-- [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo) — bbc.co.uk · 12-24 18:19
 
 ## 테슬라·머스크 (1)
 
