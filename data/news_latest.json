@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-25T22:51:17+00:00",
- "count_48h": 10,
- "new_this_run": 1,
+ "generated_at": "2026-12-26T05:49:43+00:00",
+ "count_48h": 11,
+ "new_this_run": 11,
  "items": [
+  {
+   "title": "OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight",
+   "url": "https://broadbandbreakfast.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-26T00:03+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
    "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
@@ -69,6 +82,19 @@
    "score": 1
   },
   {
+   "title": "SpaceX Links Ukraine Satellite Speed Limits to Drone Warfare Use",
+   "url": "https://www.deccanchronicle.com/news/current-affairs/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use-2017158",
+   "domains": [
+    "deccanchronicle.com"
+   ],
+   "published": "2026-12-24T16:45+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
    "title": "Elon Musk wants Tesla to begin volume solar production within 12 months",
    "url": "https://driveteslacanada.ca/energy/tesla-texas-solar-factory-volume-production-12-months/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-texas-solar-factory-volume-production-12-months",
    "domains": [
@@ -77,6 +103,20 @@
    "published": "2026-12-24T16:33+00:00",
    "topics": [
     "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/24/the-night-sky-will-change-dramatically-if-spacex-launches-1-million-ai-data-centers-12/",
+   "domains": [
+    "ghanamma.com"
+   ],
+   "published": "2026-12-24T16:00+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
    ],
    "official": false,
    "score": 1
@@ -105,32 +145,6 @@
    "topics": [
     "Starlink·통신",
     "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty following violations of contract terms",
-   "url": "https://www.spaceintelreport.com/after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms/?utm_source=rss&utm_medium=rss&utm_campaign=after-months-of-confusion-spacex-details-why-it-degraded-ukrainian-starlink-capacty-following-violations-of-contract-terms",
-   "domains": [
-    "spaceintelreport.com"
-   ],
-   "published": "2026-12-24T03:40+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink, Modems and Governance: Esther Dyson and Christopher Yoo on ‘The 12 Days of Broadband History’",
-   "url": "https://broadbandbreakfast.com/starlink-modems-and-governance-esther-dyson-and-christopher-yoo-on-the-12-days-of-broadband-history/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-24T00:58+00:00",
-   "topics": [
-    "Starlink·통신"
    ],
    "official": false,
    "score": 1

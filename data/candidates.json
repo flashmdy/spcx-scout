@@ -1,11 +1,10 @@
 {
- "generated_at": "2026-12-25T22:51:17+00:00",
+ "generated_at": "2026-12-26T05:49:43+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 486,
+  "candidates_seen_30d": 488,
   "feeds_failing_3x": [
    "DoD Contracts",
-   "GDELT SpaceX",
    "GDELT Starlink",
    "Orbital Today",
    "Telecompetitor",
@@ -92,26 +91,6 @@
    "score": 148.8
   },
   {
-   "domain": "whatsapp.com",
-   "citations": 189,
-   "cited_by": [
-    "Space Intel Report",
-    "Tesla Oracle"
-   ],
-   "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
-   "titles": [
-    "After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty follo",
-    "ESA secures $190M for ISR network; signs MaiaSpace launch contract; says agency attracted "
-   ],
-   "robots": "허용",
-   "feed": "",
-   "has_dates": false,
-   "items_7d": 0,
-   "kw_ratio": 0.0,
-   "verdict": "부분(피드 없음)",
-   "score": 18.9
-  },
-  {
    "domain": "future-advertising.com",
    "citations": 93,
    "cited_by": [
@@ -150,8 +129,28 @@
    "score": 18.6
   },
   {
+   "domain": "whatsapp.com",
+   "citations": 184,
+   "cited_by": [
+    "Space Intel Report",
+    "Tesla Oracle"
+   ],
+   "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
+   "titles": [
+    "After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty follo",
+    "ESA secures $190M for ISR network; signs MaiaSpace launch contract; says agency attracted "
+   ],
+   "robots": "허용",
+   "feed": "",
+   "has_dates": false,
+   "items_7d": 0,
+   "kw_ratio": 0.0,
+   "verdict": "부분(피드 없음)",
+   "score": 18.4
+  },
+  {
    "domain": "addtoany.com",
-   "citations": 130,
+   "citations": 129,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -168,7 +167,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 13.0
+   "score": 12.9
   },
   {
    "domain": "twitch.tv",
@@ -251,7 +250,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 15
   },
   {
    "name": "Federal Register SpaceX",
@@ -315,7 +314,7 @@
   },
   {
    "name": "Orbital Today",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 확인 실패",
    "items": 0,
    "spacex_items": 0
   },
@@ -345,19 +344,19 @@
   },
   {
    "name": "US Space Force",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "DoD Contracts",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "robots 거부",
    "items": 0,
    "spacex_items": 0
   },
   {
    "name": "Telecompetitor",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -365,7 +364,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Light Reading",
@@ -412,7 +411,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 31,
+   "items": 29,
    "spacex_items": 1
   },
   {
@@ -429,7 +428,7 @@
   },
   {
    "name": "VentureBeat",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -453,13 +452,13 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "일시 중지(5회 연속 실패)",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 35,
+   "spacex_items": 21
   },
   {
    "name": "GDELT Starlink",
-   "result": "일시 중지(5회 연속 실패)",
+   "result": "오류: HTTPError",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +466,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 37
+   "spacex_items": 12
   }
  ],
  "blocked_cited": {
   "x.com": 48,
-  "twitter.com": 43,
-  "reddit.com": 11,
+  "twitter.com": 44,
   "t.co": 10,
+  "reddit.com": 10,
   "google.com": 5,
-  "arstechnica.com": 4,
-  "cnbc.com": 3,
   "bloomberg.com": 3,
-  "theguardian.com": 3,
-  "reuters.com": 2
+  "reuters.com": 2,
+  "arstechnica.com": 2,
+  "cnn.com": 2,
+  "theguardian.com": 2
  },
  "stats": {
-  "requests": 163,
+  "requests": 174,
   "blocked_skipped": 0,
-  "robots_denied": 4,
-  "errors": 10,
+  "robots_denied": 7,
+  "errors": 13,
   "blocked_contacted": 0
  }
 }
