@@ -1,8 +1,35 @@
 {
- "generated_at": "2026-12-26T12:58:17+00:00",
- "count_48h": 11,
+ "generated_at": "2026-12-26T21:46:59+00:00",
+ "count_48h": 6,
  "new_this_run": 2,
  "items": [
+  {
+   "title": "SpaceX’s First Florida Starship Launch Gets January 27 Planning Date",
+   "url": "https://driveteslacanada.ca/news/starship-florida-launch-january-27/?utm_source=rss&utm_medium=rss&utm_campaign=starship-florida-launch-january-27",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-26T18:26+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "domains": [
+    "spaceflightnow.com"
+   ],
+   "published": "2026-12-26T16:07+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "Amazon falls further behind Starlink in satellite internet race",
    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
@@ -51,99 +78,6 @@
    "published": "2026-12-25T13:30+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
-   "domains": [
-    "bbc.com"
-   ],
-   "published": "2026-12-24T20:32+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-24T20:30+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SoftBank Signs Deal to Bring Starlink Mobile V2 to Japan",
-   "url": "https://driveteslacanada.ca/news/softbank-spacex-starlink-mobile-v2-japan/?utm_source=rss&utm_medium=rss&utm_campaign=softbank-spacex-starlink-mobile-v2-japan",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-24T18:02+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Links Ukraine Satellite Speed Limits to Drone Warfare Use",
-   "url": "https://www.deccanchronicle.com/news/current-affairs/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use-2017158",
-   "domains": [
-    "deccanchronicle.com"
-   ],
-   "published": "2026-12-24T16:45+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk wants Tesla to begin volume solar production within 12 months",
-   "url": "https://driveteslacanada.ca/energy/tesla-texas-solar-factory-volume-production-12-months/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-texas-solar-factory-volume-production-12-months",
-   "domains": [
-    "driveteslacanada.ca"
-   ],
-   "published": "2026-12-24T16:33+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/24/the-night-sky-will-change-dramatically-if-spacex-launches-1-million-ai-data-centers-12/",
-   "domains": [
-    "ghanamma.com"
-   ],
-   "published": "2026-12-24T16:00+00:00",
-   "topics": [
-    "AI·xAI",
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-   "domains": [
-    "npr.org"
-   ],
-   "published": "2026-12-24T14:50+00:00",
-   "topics": [
-    "AI·xAI",
-    "발사·Starship"
    ],
    "official": false,
    "score": 1
