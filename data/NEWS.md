@@ -1,13 +1,14 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-27 06:46 (한국 시간) · 글 6건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-27 14:41 (한국 시간) · 글 7건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## AI·xAI (1)
 
 - [OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight](https://broadbandbreakfast.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/) — broadbandbreakfast.com · 12-26 09:03
 
-## Starlink·통신 (2)
+## Starlink·통신 (3)
 
+- [All Nippon Airways Selects Starlink for Free Wi-Fi Starting in 2028](https://driveteslacanada.ca/news/ana-starlink-boeing-787/?utm_source=rss&utm_medium=rss&utm_campaign=ana-starlink-boeing-787) — driveteslacanada.ca · 12-27 08:42
 - [Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/) — spaceflightnow.com · 12-27 01:07
 - [Amazon falls further behind Starlink in satellite internet race](https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900) — ft.com · 12-26 19:07
 
