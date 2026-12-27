@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-27 14:41 (한국 시간) · 글 7건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-27 22:12 (한국 시간) · 글 8건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## AI·xAI (1)
 
@@ -15,6 +15,10 @@
 ## 발사·Starship (1)
 
 - [SpaceX’s First Florida Starship Launch Gets January 27 Planning Date](https://driveteslacanada.ca/news/starship-florida-launch-january-27/?utm_source=rss&utm_medium=rss&utm_campaign=starship-florida-launch-january-27) — driveteslacanada.ca · 12-27 03:26
+
+## 테슬라·머스크 (1)
+
+- [SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says](https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/) — teslarati.com · 12-27 17:23
 
 ## 기타 (2)
 
