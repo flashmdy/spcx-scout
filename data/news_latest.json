@@ -1,8 +1,48 @@
 {
- "generated_at": "2026-12-27T13:12:05+00:00",
- "count_48h": 8,
- "new_this_run": 1,
+ "generated_at": "2026-12-27T22:14:26+00:00",
+ "count_48h": 9,
+ "new_this_run": 3,
  "items": [
+  {
+   "title": "SpaceX Resumes Falcon 9 Starlink Launches After 57-Day Gap",
+   "url": "https://driveteslacanada.ca/news/spacex-resumes-falcon-9-starlink-launches/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-resumes-falcon-9-starlink-launches",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-27T17:03+00:00",
+   "topics": [
+    "Starlink·통신",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Drive Tesla Download: Top Stories for December 21-27",
+   "url": "https://driveteslacanada.ca/news/drive-tesla-download-december-21-27/?utm_source=rss&utm_medium=rss&utm_campaign=drive-tesla-download-december-21-27",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-27T16:50+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+   "domains": [
+    "spacepolicyonline.com"
+   ],
+   "published": "2026-12-27T16:17+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
    "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
@@ -78,32 +118,6 @@
    "published": "2026-12-26T00:03+00:00",
    "topics": [
     "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-25T15:53+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Top 5 of 2026: Lunar",
-   "url": "https://payloadspace.com/top-5-of-2026-lunar/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-25T13:30+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1
