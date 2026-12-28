@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T06:23:17+00:00",
+ "generated_at": "2026-12-28T22:24:48+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 478,
+  "candidates_seen_30d": 490,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 50,
+   "items_7d": 56,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 948.6
+   "score": 1060.2
   },
   {
    "domain": "9to5toys.com",
@@ -99,8 +99,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot b",
-    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not"
+    "AI agents helped researchers beat human competitors in top cosmology contest",
+    "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it liv"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -118,8 +118,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot b",
-    "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not"
+    "AI agents helped researchers beat human competitors in top cosmology contest",
+    "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it liv"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -131,7 +131,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 174,
+   "citations": 175,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -147,7 +147,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 17.4
+   "score": 17.5
   },
   {
    "domain": "addtoany.com",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 8
+   "spacex_items": 7
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,7 +262,7 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 11,
+   "items": 9,
    "spacex_items": 0
   },
   {
@@ -323,7 +323,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Spaceflight Insider",
@@ -407,25 +407,25 @@
    "name": "Defense News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 29,
+   "items": 20,
    "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 2
   },
   {
    "name": "Tesla Oracle",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "VentureBeat",
@@ -453,7 +453,7 @@
   },
   {
    "name": "GDELT SpaceX",
-   "result": "오류: HTTPError",
+   "result": "일시 중지(5회 연속 실패)",
    "items": 0,
    "spacex_items": 0
   },
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 36
+   "spacex_items": 39
   }
  ],
  "blocked_cited": {
-  "x.com": 49,
+  "x.com": 48,
   "twitter.com": 42,
-  "t.co": 13,
-  "reddit.com": 10,
-  "cnbc.com": 6,
-  "google.com": 5,
+  "t.co": 14,
+  "reddit.com": 11,
+  "cnbc.com": 7,
+  "google.com": 6,
   "arstechnica.com": 4,
   "bloomberg.com": 3,
   "reuters.com": 3,
-  "apnews.com": 3
+  "thehill.com": 3
  },
  "stats": {
-  "requests": 165,
+  "requests": 162,
   "blocked_skipped": 0,
   "robots_denied": 4,
-  "errors": 11,
+  "errors": 10,
   "blocked_contacted": 0
  }
 }
