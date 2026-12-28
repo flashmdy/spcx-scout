@@ -1,10 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-28 07:14 (한국 시간) · 글 9건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
-
-## AI·xAI (1)
-
-- [OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight](https://broadbandbreakfast.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/) — broadbandbreakfast.com · 12-26 09:03
+갱신: 2026-12-28 15:23 (한국 시간) · 글 9건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## Starlink·통신 (4)
 
@@ -22,8 +18,9 @@
 - [Drive Tesla Download: Top Stories for December 21-27](https://driveteslacanada.ca/news/drive-tesla-download-december-21-27/?utm_source=rss&utm_medium=rss&utm_campaign=drive-tesla-download-december-21-27) — driveteslacanada.ca · 12-28 01:50
 - [SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says](https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/) — teslarati.com · 12-27 17:23
 
-## 기타 (1)
+## 기타 (2)
 
+- [SLS Short Stack primed for 39B testing ahead of Artemis III](https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/) — nasaspaceflight.com · 12-28 13:44
 - [What’s Happening in Space Policy December 27, 2026-January 3, 2027](https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/) — spacepolicyonline.com · 12-28 01:17
 
 ※ 제목·링크 모음입니다. 내용 확인과 신뢰도 판정은 봇·사람이 따로 합니다. 정보 제공용이며 투자 자문이 아닙니다.
