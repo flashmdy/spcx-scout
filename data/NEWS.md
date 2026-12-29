@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-29 07:24 (한국 시간) · 글 16건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-29 16:01 (한국 시간) · 글 16건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 금융·IPO (1)
 
@@ -10,12 +10,11 @@
 
 - [AI agents helped researchers beat human competitors in top cosmology contest](https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest) — space.com · 12-28 22:00
 
-## Starlink·통신 (4)
+## Starlink·통신 (3)
 
 - [Starlink hacked: TU Wien students take full control of the satellite dish](https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne) — tuwien.at · 12-28 22:09
 - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — ccc.de · 12-28 22:07
 - [SpaceX Resumes Falcon 9 Starlink Launches After 57-Day Gap](https://driveteslacanada.ca/news/spacex-resumes-falcon-9-starlink-launches/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-resumes-falcon-9-starlink-launches) — driveteslacanada.ca · 12-28 02:03
-- [All Nippon Airways Selects Starlink for Free Wi-Fi Starting in 2028](https://driveteslacanada.ca/news/ana-starlink-boeing-787/?utm_source=rss&utm_medium=rss&utm_campaign=ana-starlink-boeing-787) — driveteslacanada.ca · 12-27 08:42
 
 ## 발사·Starship (3)
 
@@ -28,8 +27,9 @@
 - [Drive Tesla Download: Top Stories for December 21-27](https://driveteslacanada.ca/news/drive-tesla-download-december-21-27/?utm_source=rss&utm_medium=rss&utm_campaign=drive-tesla-download-december-21-27) — driveteslacanada.ca · 12-28 01:50
 - [SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says](https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/) — teslarati.com · 12-27 17:23
 
-## 기타 (5)
+## 기타 (6)
 
+- [With 3 States Yet to Report, Nearly 555,000 Locations Eligible for BEAD Cleanup Round](https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/) — broadbandbreakfast.com · 12-29 05:13
 - [SpaceX’s year, and what it meant for Canada](https://spaceq.ca/spacex-canada-2026-year-in-review/) — spaceq.ca · 12-29 00:33
 - [Is Cable One Done? NYSE Halts Trading as the ISP Faces Delisting from the Big Board](https://broadbandbreakfast.com/is-cable-one-done-nyse-halts-trading-as-the-isp-faces-delisting-from-the-big-board/) — broadbandbreakfast.com · 12-28 22:57
 - [Top 5 of 2026: Nuclear](https://payloadspace.com/top-5-of-2026-nuclear/) — payloadspace.com · 12-28 22:30

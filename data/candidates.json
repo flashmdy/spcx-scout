@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T22:24:48+00:00",
+ "generated_at": "2026-12-29T07:01:48+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 490,
+  "candidates_seen_30d": 493,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 56,
+   "items_7d": 55,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1060.2
+   "score": 1041.6
   },
   {
    "domain": "9to5toys.com",
@@ -100,7 +100,7 @@
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
     "AI agents helped researchers beat human competitors in top cosmology contest",
-    "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it liv"
+    "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -119,7 +119,7 @@
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
     "AI agents helped researchers beat human competitors in top cosmology contest",
-    "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it liv"
+    "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -131,7 +131,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 175,
+   "citations": 173,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -147,11 +147,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 17.5
+   "score": 17.3
   },
   {
    "domain": "addtoany.com",
-   "citations": 126,
+   "citations": 124,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -168,7 +168,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.6
+   "score": 12.4
   },
   {
    "domain": "twitch.tv",
@@ -293,7 +293,7 @@
    "name": "Universe Today",
    "result": "성공",
    "items": 20,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Via Satellite",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 2
+   "spacex_items": 4
   },
   {
    "name": "Light Reading",
@@ -412,7 +412,7 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 20,
+   "items": 19,
    "spacex_items": 1
   },
   {
@@ -467,20 +467,20 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 39
+   "spacex_items": 36
   }
  ],
  "blocked_cited": {
-  "x.com": 48,
-  "twitter.com": 42,
+  "x.com": 47,
+  "twitter.com": 43,
   "t.co": 14,
-  "reddit.com": 11,
-  "cnbc.com": 7,
+  "reddit.com": 10,
+  "cnbc.com": 6,
   "google.com": 6,
   "arstechnica.com": 4,
   "bloomberg.com": 3,
   "reuters.com": 3,
-  "thehill.com": 3
+  "apnews.com": 3
  },
  "stats": {
   "requests": 162,
