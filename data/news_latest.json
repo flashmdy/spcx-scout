@@ -1,8 +1,232 @@
 {
- "generated_at": "2026-12-30T06:18:54+00:00",
- "count_48h": 22,
- "new_this_run": 3,
+ "generated_at": "2026-12-30T23:21:49+00:00",
+ "count_48h": 28,
+ "new_this_run": 17,
  "items": [
+  {
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "domains": [
+    "nasa.gov"
+   ],
+   "published": "2026-12-30T19:21+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": true,
+   "score": 3
+  },
+  {
+   "title": "The NYT on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+   "url": "https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude",
+   "domains": [
+    "daringfireball.net"
+   ],
+   "published": "2026-12-30T22:43+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Democrats’ Promises to Get Tough on Data Centers Face a Big Test in Booming Texas",
+   "url": "https://broadbandbreakfast.com/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-30T20:45+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "domains": [
+    "nytimes.com"
+   ],
+   "published": "2026-12-30T18:09+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "published": "2026-12-30T17:35+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets",
+   "url": "https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports",
+   "domains": [
+    "circleid.com"
+   ],
+   "published": "2026-12-30T16:18+00:00",
+   "topics": [
+    "Starlink·통신",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "domains": [
+    "electrek.co"
+   ],
+   "published": "2026-12-30T16:08+00:00",
+   "topics": [
+    "AI·xAI",
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-30T16:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Universal Service Faced Another Legal Challenge in 2026",
+   "url": "https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-30T15:30+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Wants to Build a Satellite Network Around the Moon",
+   "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
+   "domains": [
+    "gizmodo.com"
+   ],
+   "published": "2026-12-30T14:44+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable",
+   "url": "https://www.gadgetreview.com/starlink-dish-hacked-by-two-students-through-an-ordinary-ethernet-cable",
+   "domains": [
+    "gadgetreview.com"
+   ],
+   "published": "2026-12-30T14:20+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Wants to Build 605-Satellite Communications Network Around the Moon",
+   "url": "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-30T14:06+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
+   "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-30T14:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Lunarlink would dwarf NASA and ESA’s Moon networks",
+   "url": "https://spaceq.ca/spacex-lunarlink-fcc-moon-satellites-itu/",
+   "domains": [
+    "spaceq.ca"
+   ],
+   "published": "2026-12-30T12:06+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "domains": [
+    "crunchbase.com"
+   ],
+   "published": "2026-12-30T12:00+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+   "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+   "domains": [
+    "datacenterdynamics.com"
+   ],
+   "published": "2026-12-30T08:00+00:00",
+   "topics": [
+    "정부·규제"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "domains": [
+    "europeanspaceflight.com"
+   ],
+   "published": "2026-12-30T07:29+00:00",
+   "topics": [
+    "국방"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
    "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
@@ -144,149 +368,6 @@
    "published": "2026-12-29T12:11+00:00",
    "topics": [
     "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "With 3 States Yet to Report, Nearly 555,000 Locations Eligible for BEAD Cleanup Round",
-   "url": "https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-28T20:13+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Flight 16 Starship 43 landing catch from these angles looks breathtaking (videos)",
-   "url": "https://www.teslaoracle.com/2026/12/28/flight-16-starship-43-landing-catch-from-these-angles-looks-breathtaking-videos/",
-   "domains": [
-    "teslaoracle.com"
-   ],
-   "published": "2026-12-28T19:08+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Avio’s Vega C launches all-Italian radar constellation",
-   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-28T16:38+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX’s year, and what it meant for Canada",
-   "url": "https://spaceq.ca/spacex-canada-2026-year-in-review/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-28T15:33+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Is Cable One Done? NYSE Halts Trading as the ISP Faces Delisting from the Big Board",
-   "url": "https://broadbandbreakfast.com/is-cable-one-done-nyse-halts-trading-as-the-isp-faces-delisting-from-the-big-board/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-28T13:57+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Top 5 of 2026: Nuclear",
-   "url": "https://payloadspace.com/top-5-of-2026-nuclear/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-28T13:30+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink hacked: TU Wien students take full control of the satellite dish",
-   "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne",
-   "domains": [
-    "tuwien.at"
-   ],
-   "published": "2026-12-28T13:09+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "domains": [
-    "ccc.de"
-   ],
-   "published": "2026-12-28T13:07+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "AI agents helped researchers beat human competitors in top cosmology contest",
-   "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-28T13:00+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
-   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-28T12:00+00:00",
-   "topics": [
-    "금융·IPO"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
-   "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-28T11:00+00:00",
-   "topics": [
-    "발사·Starship"
    ],
    "official": false,
    "score": 1

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T06:18:54+00:00",
+ "generated_at": "2026-12-30T23:21:49+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 493,
+  "candidates_seen_30d": 500,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -23,16 +23,16 @@
    ],
    "sample": "https://9to5mac.com/",
    "titles": [
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
    ],
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
-   "items_7d": 100,
+   "items_7d": 83,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2504.8
+   "score": 2083.2
   },
   {
    "domain": "9to5google.com",
@@ -42,16 +42,16 @@
    ],
    "sample": "https://9to5google.com/",
    "titles": [
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
    ],
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 54,
+   "items_7d": 56,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1023.0
+   "score": 1060.2
   },
   {
    "domain": "9to5toys.com",
@@ -61,8 +61,8 @@
    ],
    "sample": "https://9to5toys.com/",
    "titles": [
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
    ],
    "robots": "허용",
    "feed": "https://9to5toys.com/feed/",
@@ -80,16 +80,16 @@
    ],
    "sample": "https://dronedj.com",
    "titles": [
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
    ],
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 8,
+   "items_7d": 11,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 167.4
+   "score": 223.2
   },
   {
    "domain": "future-advertising.com",
@@ -99,8 +99,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-    "AI agents helped researchers beat human competitors in top cosmology contest"
+    "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyo",
+    "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -118,8 +118,8 @@
    ],
    "sample": "https://futureplc.com/future-member-terms-and-conditions/",
    "titles": [
-    "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-    "AI agents helped researchers beat human competitors in top cosmology contest"
+    "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyo",
+    "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -151,7 +151,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 123,
+   "citations": 124,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -168,7 +168,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.3
+   "score": 12.4
   },
   {
    "domain": "twitch.tv",
@@ -191,15 +191,15 @@
    "score": 9.6
   },
   {
-   "domain": "apple.news",
-   "citations": 93,
+   "domain": "domguzman.com",
+   "citations": 94,
    "cited_by": [
-    "Electrek SpaceX"
+    "Crunchbase News"
    ],
-   "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
+   "sample": "https://www.domguzman.com/",
    "titles": [
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock"
+    "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+    "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026"
    ],
    "robots": "허용",
    "feed": "",
@@ -207,7 +207,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 9.3
+   "score": 9.4
   }
  ],
  "seeds": [
@@ -226,8 +226,8 @@
   {
    "name": "Electrek SpaceX",
    "result": "성공",
-   "items": 87,
-   "spacex_items": 81
+   "items": 88,
+   "spacex_items": 82
   },
   {
    "name": "CBS News Technology",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 6
+   "spacex_items": 10
   },
   {
    "name": "Federal Register SpaceX",
@@ -305,7 +305,7 @@
    "name": "European Spaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Space Intel Report",
@@ -323,7 +323,7 @@
    "name": "SpaceQ",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Spaceflight Insider",
@@ -341,7 +341,7 @@
    "name": "NASA",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "US Space Force",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 5
+   "spacex_items": 7
   },
   {
    "name": "Light Reading",
@@ -389,7 +389,7 @@
    "name": "Breaking Defense",
    "result": "성공",
    "items": 15,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "DefenseScoop",
@@ -412,14 +412,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 20,
+   "items": 21,
    "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Tesla Oracle",
@@ -437,19 +437,19 @@
    "name": "The Decoder",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Crunchbase News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 5
   },
   {
    "name": "GDELT SpaceX",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 13
+   "spacex_items": 14
   }
  ],
  "blocked_cited": {
-  "x.com": 45,
-  "twitter.com": 41,
-  "t.co": 15,
-  "reddit.com": 10,
+  "x.com": 46,
+  "twitter.com": 43,
+  "t.co": 14,
+  "reddit.com": 11,
   "google.com": 6,
   "cnbc.com": 5,
-  "bloomberg.com": 4,
+  "bloomberg.com": 5,
   "arstechnica.com": 4,
-  "sec.gov": 3,
-  "apnews.com": 3
+  "apnews.com": 4,
+  "sec.gov": 3
  },
  "stats": {
-  "requests": 163,
+  "requests": 166,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 10,
+  "errors": 9,
   "blocked_contacted": 0
  }
 }
