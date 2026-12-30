@@ -1,8 +1,47 @@
 {
- "generated_at": "2026-12-29T19:55:49+00:00",
- "count_48h": 20,
- "new_this_run": 8,
+ "generated_at": "2026-12-30T06:18:54+00:00",
+ "count_48h": 22,
+ "new_this_run": 3,
  "items": [
+  {
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "domains": [
+    "nasaspaceflight.com"
+   ],
+   "published": "2026-12-29T22:41+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX Seeks Approval for 605 Lunarlink Satellites to Connect the Moon",
+   "url": "https://driveteslacanada.ca/news/spacex-lunarlink-fcc/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-lunarlink-fcc",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-29T22:41+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee",
+   "url": "https://broadbandbreakfast.com/turf-war-among-democrats-regarding-joint-select-artificial-intelligence-committee/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-29T22:20+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
+  },
   {
    "title": "BEAD Hit New Milestones in 2026, But Saw New Uncertainty About LEO Participants",
    "url": "https://broadbandbreakfast.com/bead-hit-new-milestones-in-2026-but-saw-new-uncertainty-about-leo-participants/",
@@ -248,19 +287,6 @@
    "published": "2026-12-28T11:00+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-   "domains": [
-    "nasaspaceflight.com"
-   ],
-   "published": "2026-12-28T04:44+00:00",
-   "topics": [
-    "기타"
    ],
    "official": false,
    "score": 1

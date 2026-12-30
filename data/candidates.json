@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T19:55:49+00:00",
+ "generated_at": "2026-12-30T06:18:54+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 495,
+  "candidates_seen_30d": 493,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 53,
+   "items_7d": 54,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1004.4
+   "score": 1023.0
   },
   {
    "domain": "9to5toys.com",
@@ -131,7 +131,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 173,
+   "citations": 171,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -147,11 +147,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 17.3
+   "score": 17.1
   },
   {
    "domain": "addtoany.com",
-   "citations": 124,
+   "citations": 123,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -168,7 +168,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.4
+   "score": 12.3
   },
   {
    "domain": "twitch.tv",
@@ -179,7 +179,7 @@
    ],
    "sample": "https://www.twitch.tv/spaceflightnow",
    "titles": [
-    "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+    "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
     "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays"
    ],
    "robots": "허용",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 8
   },
   {
    "name": "Advanced Television",
@@ -269,13 +269,13 @@
    "name": "NASASpaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 8
+   "spacex_items": 9
   },
   {
    "name": "Spaceflight Now",
    "result": "성공",
    "items": 10,
-   "spacex_items": 5
+   "spacex_items": 3
   },
   {
    "name": "SpacePolicyOnline",
@@ -293,7 +293,7 @@
    "name": "Universe Today",
    "result": "성공",
    "items": 20,
-   "spacex_items": 1
+   "spacex_items": 0
   },
   {
    "name": "Via Satellite",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 3
+   "spacex_items": 5
   },
   {
    "name": "Light Reading",
@@ -412,14 +412,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 19,
+   "items": 20,
    "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -467,25 +467,25 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 17
+   "spacex_items": 13
   }
  ],
  "blocked_cited": {
   "x.com": 45,
-  "twitter.com": 42,
-  "t.co": 13,
+  "twitter.com": 41,
+  "t.co": 15,
   "reddit.com": 10,
   "google.com": 6,
-  "cnbc.com": 4,
+  "cnbc.com": 5,
+  "bloomberg.com": 4,
   "arstechnica.com": 4,
   "sec.gov": 3,
-  "bloomberg.com": 3,
-  "thehill.com": 3
+  "apnews.com": 3
  },
  "stats": {
-  "requests": 161,
+  "requests": 163,
   "blocked_skipped": 0,
-  "robots_denied": 4,
+  "robots_denied": 3,
   "errors": 10,
   "blocked_contacted": 0
  }

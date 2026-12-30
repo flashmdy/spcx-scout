@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-30 04:55 (한국 시간) · 글 20건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-30 15:18 (한국 시간) · 글 22건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 금융·IPO (1)
 
@@ -36,14 +36,16 @@
 
 - [What has SpaceX become? How Elon Musk's company changed in a transformative 2026](https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026) — space.com · 12-29 22:00
 
-## 기타 (7)
+## 기타 (9)
 
+- [SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/) — nasaspaceflight.com · 12-30 07:41
+- [SpaceX Seeks Approval for 605 Lunarlink Satellites to Connect the Moon](https://driveteslacanada.ca/news/spacex-lunarlink-fcc/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-lunarlink-fcc) — driveteslacanada.ca · 12-30 07:41
+- [Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee](https://broadbandbreakfast.com/turf-war-among-democrats-regarding-joint-select-artificial-intelligence-committee/) — broadbandbreakfast.com · 12-30 07:20
 - [BEAD Hit New Milestones in 2026, But Saw New Uncertainty About LEO Participants](https://broadbandbreakfast.com/bead-hit-new-milestones-in-2026-but-saw-new-uncertainty-about-leo-participants/) — broadbandbreakfast.com · 12-30 04:36
 - [Top 5 of 2026: Satcom](https://payloadspace.com/top-5-of-2026-satcom/) — payloadspace.com · 12-29 22:30
 - [With 3 States Yet to Report, Nearly 555,000 Locations Eligible for BEAD Cleanup Round](https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/) — broadbandbreakfast.com · 12-29 05:13
 - [SpaceX’s year, and what it meant for Canada](https://spaceq.ca/spacex-canada-2026-year-in-review/) — spaceq.ca · 12-29 00:33
 - [Is Cable One Done? NYSE Halts Trading as the ISP Faces Delisting from the Big Board](https://broadbandbreakfast.com/is-cable-one-done-nyse-halts-trading-as-the-isp-faces-delisting-from-the-big-board/) — broadbandbreakfast.com · 12-28 22:57
 - [Top 5 of 2026: Nuclear](https://payloadspace.com/top-5-of-2026-nuclear/) — payloadspace.com · 12-28 22:30
-- [SLS Short Stack primed for 39B testing ahead of Artemis III](https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/) — nasaspaceflight.com · 12-28 13:44
 
 ※ 제목·링크 모음입니다. 내용 확인과 신뢰도 판정은 봇·사람이 따로 합니다. 정보 제공용이며 투자 자문이 아닙니다.
