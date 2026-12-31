@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T06:15:36+00:00",
- "count_48h": 31,
+ "generated_at": "2026-12-31T14:37:01+00:00",
+ "count_48h": 30,
  "new_this_run": 3,
  "items": [
   {
@@ -15,6 +15,45 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Tesla signs long-term Anthropic deal after data dispute, Musk says",
+   "url": "https://driveteslacanada.ca/news/tesla-anthropic-long-term-agreement-musk/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-anthropic-long-term-agreement-musk",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2026-12-31T13:55+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Texas Comptroller Huffines Issues Stern Broadband Reform Message Hours Before Leaving Office",
+   "url": "https://broadbandbreakfast.com/texas-comptroller-huffines-issues-stern-broadband-reform-message-hours-before-leaving-office/",
+   "domains": [
+    "broadbandbreakfast.com"
+   ],
+   "published": "2026-12-31T13:31+00:00",
+   "topics": [
+    "Starlink·통신"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Travel through cosmic time with the best astronomy images of 2026",
+   "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2026-12-31T11:00+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
@@ -355,58 +394,6 @@
    "published": "2026-12-29T17:03+00:00",
    "topics": [
     "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Top 5 of 2026: Satcom",
-   "url": "https://payloadspace.com/top-5-of-2026-satcom/",
-   "domains": [
-    "payloadspace.com"
-   ],
-   "published": "2026-12-29T13:30+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-29T13:00+00:00",
-   "topics": [
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Four appeals challenge SpaceX Colossus 3 data center in Arizona",
-   "url": "https://emergent.sh/news/four-appeals-challenge-spacex-colossus-3-data-center",
-   "domains": [
-    "emergent.sh"
-   ],
-   "published": "2026-12-29T12:37+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX drops request to delay Telesat’s FCC approval",
-   "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-29T12:11+00:00",
-   "topics": [
-    "정부·규제"
    ],
    "official": false,
    "score": 1
