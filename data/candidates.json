@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T14:37:01+00:00",
+ "generated_at": "2026-12-31T23:34:03+00:00",
  "signals": {
-  "candidates_passed": 0,
-  "candidates_seen_30d": 479,
+  "candidates_passed": 1,
+  "candidates_seen_30d": 486,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -30,28 +30,9 @@
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
    "items_7d": 81,
-   "kw_ratio": 0.0,
-   "verdict": "부분(SpaceX 글 없음)",
-   "score": 2033.6
-  },
-  {
-   "domain": "9to5google.com",
-   "citations": 93,
-   "cited_by": [
-    "Electrek SpaceX"
-   ],
-   "sample": "https://9to5google.com/",
-   "titles": [
-    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
-    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
-   ],
-   "robots": "허용",
-   "feed": "https://9to5google.com/feed/",
-   "has_dates": true,
-   "items_7d": 55,
-   "kw_ratio": 0.0,
-   "verdict": "부분(SpaceX 글 없음)",
-   "score": 1041.6
+   "kw_ratio": 0.01,
+   "verdict": "기계 시험 통과(본문·신뢰도는 봇이 확인)",
+   "score": 2135.28
   },
   {
    "domain": "9to5toys.com",
@@ -71,6 +52,25 @@
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
    "score": 948.6
+  },
+  {
+   "domain": "9to5google.com",
+   "citations": 93,
+   "cited_by": [
+    "Electrek SpaceX"
+   ],
+   "sample": "https://9to5google.com/",
+   "titles": [
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
+   ],
+   "robots": "허용",
+   "feed": "https://9to5google.com/feed/",
+   "has_dates": true,
+   "items_7d": 46,
+   "kw_ratio": 0.0,
+   "verdict": "부분(SpaceX 글 없음)",
+   "score": 874.2
   },
   {
    "domain": "dronedj.com",
@@ -120,7 +120,7 @@
    "sample": "https://api.whatsapp.com/send?text=MDA%20Space%20on%20Telesat%20Lightspeed%20delay%20and%20how%20it%27s%20positioning%20itself%20to%20win%20US%20and%20European%20military%20satellite%20business %0A%0A https%3A%2F%2Fwww.spaceintelreport.com%2Fmda-space-on-telesat-lightspeed-delay-and-how-its-positioning-itself-to-win-us-and-european-military-satellite-business%2F",
    "titles": [
     "After months of confusion, SpaceX details why it degraded Ukrainian Starlink capacty follo",
-    "ESA secures $190M for ISR network; signs MaiaSpace launch contract; says agency attracted "
+    "Flight 16 Starship 43 landing catch from these angles looks breathtaking (videos)"
    ],
    "robots": "허용",
    "feed": "",
@@ -132,7 +132,7 @@
   },
   {
    "domain": "addtoany.com",
-   "citations": 126,
+   "citations": 127,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -149,7 +149,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.6
+   "score": 12.7
   },
   {
    "domain": "domguzman.com",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 8
   },
   {
    "name": "Federal Register SpaceX",
@@ -262,14 +262,14 @@
   {
    "name": "SpaceNews",
    "result": "성공",
-   "items": 9,
+   "items": 8,
    "spacex_items": 0
   },
   {
    "name": "NASASpaceflight",
-   "result": "오류: HTTPError",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 10,
+   "spacex_items": 9
   },
   {
    "name": "Spaceflight Now",
@@ -299,7 +299,7 @@
    "name": "Via Satellite",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 5
   },
   {
    "name": "European Spaceflight",
@@ -311,7 +311,7 @@
    "name": "Space Intel Report",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 1
   },
   {
    "name": "Orbital Today",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 4
+   "spacex_items": 7
   },
   {
    "name": "Light Reading",
@@ -381,9 +381,9 @@
   },
   {
    "name": "Fierce Network",
-   "result": "robots 거부",
-   "items": 0,
-   "spacex_items": 0
+   "result": "성공",
+   "items": 25,
+   "spacex_items": 4
   },
   {
    "name": "Breaking Defense",
@@ -407,7 +407,7 @@
    "name": "Defense News",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "The War Zone",
@@ -419,7 +419,7 @@
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 3
   },
   {
    "name": "Tesla Oracle",
@@ -443,7 +443,7 @@
    "name": "Data Center Dynamics",
    "result": "성공",
    "items": 20,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Crunchbase News",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 35
+   "spacex_items": 19
   }
  ],
  "blocked_cited": {
-  "x.com": 43,
-  "twitter.com": 41,
+  "x.com": 51,
+  "twitter.com": 43,
+  "t.co": 15,
   "reddit.com": 12,
-  "t.co": 9,
   "google.com": 6,
-  "cnbc.com": 5,
   "bloomberg.com": 5,
-  "arstechnica.com": 5,
+  "cnbc.com": 4,
+  "reuters.com": 4,
   "sec.gov": 3,
-  "reuters.com": 3
+  "arstechnica.com": 3
  },
  "stats": {
-  "requests": 162,
+  "requests": 172,
   "blocked_skipped": 0,
-  "robots_denied": 4,
-  "errors": 9,
+  "robots_denied": 3,
+  "errors": 11,
   "blocked_contacted": 0
  }
 }
