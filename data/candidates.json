@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T23:21:49+00:00",
+ "generated_at": "2026-12-31T06:15:36+00:00",
  "signals": {
   "candidates_passed": 0,
-  "candidates_seen_30d": 500,
+  "candidates_seen_30d": 479,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -29,10 +29,10 @@
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
-   "items_7d": 83,
+   "items_7d": 81,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 2083.2
+   "score": 2033.6
   },
   {
    "domain": "9to5google.com",
@@ -48,10 +48,10 @@
    "robots": "허용",
    "feed": "https://9to5google.com/feed/",
    "has_dates": true,
-   "items_7d": 56,
+   "items_7d": 55,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 1060.2
+   "score": 1041.6
   },
   {
    "domain": "9to5toys.com",
@@ -111,27 +111,8 @@
    "score": 18.6
   },
   {
-   "domain": "futureplc.com",
-   "citations": 93,
-   "cited_by": [
-    "Space.com"
-   ],
-   "sample": "https://futureplc.com/future-member-terms-and-conditions/",
-   "titles": [
-    "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyo",
-    "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)"
-   ],
-   "robots": "허용",
-   "feed": "https://futureplc.com/feed/",
-   "has_dates": true,
-   "items_7d": 0,
-   "kw_ratio": 0.0,
-   "verdict": "부분(날짜·최신성 미달)",
-   "score": 18.6
-  },
-  {
    "domain": "whatsapp.com",
-   "citations": 171,
+   "citations": 169,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -147,11 +128,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 17.1
+   "score": 16.9
   },
   {
    "domain": "addtoany.com",
-   "citations": 124,
+   "citations": 126,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -168,7 +149,26 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.4
+   "score": 12.6
+  },
+  {
+   "domain": "domguzman.com",
+   "citations": 96,
+   "cited_by": [
+    "Crunchbase News"
+   ],
+   "sample": "https://www.domguzman.com/",
+   "titles": [
+    "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+    "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026"
+   ],
+   "robots": "허용",
+   "feed": "",
+   "has_dates": false,
+   "items_7d": 0,
+   "kw_ratio": 0.0,
+   "verdict": "부분(피드 없음)",
+   "score": 9.6
   },
   {
    "domain": "twitch.tv",
@@ -191,15 +191,15 @@
    "score": 9.6
   },
   {
-   "domain": "domguzman.com",
-   "citations": 94,
+   "domain": "apple.news",
+   "citations": 93,
    "cited_by": [
-    "Crunchbase News"
+    "Electrek SpaceX"
    ],
-   "sample": "https://www.domguzman.com/",
+   "sample": "https://apple.news/TDaZAAzogTHK5rrJYn3D6eQ",
    "titles": [
-    "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
-    "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026"
+    "Tesla lost access to Claude  after SpaceX used it to train Grok: report",
+    "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
    ],
    "robots": "허용",
    "feed": "",
@@ -207,7 +207,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 9.4
+   "score": 9.3
   }
  ],
  "seeds": [
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 10
+   "spacex_items": 9
   },
   {
    "name": "Federal Register SpaceX",
@@ -305,7 +305,7 @@
    "name": "European Spaceflight",
    "result": "성공",
    "items": 10,
-   "spacex_items": 2
+   "spacex_items": 3
   },
   {
    "name": "Space Intel Report",
@@ -395,7 +395,7 @@
    "name": "DefenseScoop",
    "result": "성공",
    "items": 10,
-   "spacex_items": 0
+   "spacex_items": 1
   },
   {
    "name": "Air & Space Forces",
@@ -467,26 +467,26 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 14
+   "spacex_items": 37
   }
  ],
  "blocked_cited": {
-  "x.com": 46,
-  "twitter.com": 43,
+  "x.com": 47,
+  "twitter.com": 45,
   "t.co": 14,
-  "reddit.com": 11,
+  "reddit.com": 12,
+  "cnbc.com": 6,
   "google.com": 6,
-  "cnbc.com": 5,
   "bloomberg.com": 5,
-  "arstechnica.com": 4,
+  "arstechnica.com": 5,
   "apnews.com": 4,
   "sec.gov": 3
  },
  "stats": {
-  "requests": 166,
+  "requests": 168,
   "blocked_skipped": 0,
   "robots_denied": 3,
-  "errors": 9,
+  "errors": 11,
   "blocked_contacted": 0
  }
 }

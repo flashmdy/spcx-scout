@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2026-12-31 08:21 (한국 시간) · 글 28건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2026-12-31 15:15 (한국 시간) · 글 31건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 정부·규제 (3)
 
@@ -8,8 +8,9 @@
 - [Leaders of Top AI Companies Are Set to Testify Before Congress in February](https://broadbandbreakfast.com/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february/) — broadbandbreakfast.com · 12-30 04:20
 - [SpaceX drops request to delay Telesat’s FCC approval](https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/) — spaceq.ca · 12-29 21:11
 
-## 국방 (2)
+## 국방 (3)
 
+- [Pentagon report lays out Chinese advancements in military aircraft and space systems](https://defensescoop.com/2026/12/30/2026-china-military-power-report/) — defensescoop.com · 12-31 08:26
 - [UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted](https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/) — europeanspaceflight.com · 12-30 16:29
 - [Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force](https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/) — spaceflightnow.com · 12-30 02:56
 
@@ -28,8 +29,9 @@
 - [Kremlin Warned Musk That Starlink Satellites Could Become Targets](https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports) — circleid.com · 12-31 01:18
 - [Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable](https://www.gadgetreview.com/starlink-dish-hacked-by-two-students-through-an-ordinary-ethernet-cable) — gadgetreview.com · 12-30 23:20
 
-## 발사·Starship (2)
+## 발사·Starship (3)
 
+- [Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through](https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/) — europeanspaceflight.com · 12-31 15:00
 - [Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond](https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond) — space.com · 12-31 01:00
 - [Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027](https://www.nasaspaceflight.com/2026/12/launch-preview-122926/) — nasaspaceflight.com · 12-30 02:03
 
@@ -37,9 +39,10 @@
 
 - [What has SpaceX become? How Elon Musk's company changed in a transformative 2026](https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026) — space.com · 12-29 22:00
 
-## 기타 (11)
+## 기타 (12)
 
 - 🏛 [NASA’s Artemis III Short Stack Tanking Test Countdown Explained](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/) — nasa.gov · 12-31 04:21
+- [For 2027: Workforce Training, Bankruptcy Bargains and the Copper-Fiber Transition](https://broadbandbreakfast.com/for-2027-workforce-training-bankruptcy-bargains-and-the-copper-fiber-transition/) — broadbandbreakfast.com · 12-31 08:52
 - [Universal Service Faced Another Legal Challenge in 2026](https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/) — broadbandbreakfast.com · 12-31 00:30
 - [SpaceX Wants to Build a Satellite Network Around the Moon](https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318) — gizmodo.com · 12-30 23:44
 - [SpaceX Wants to Build 605-Satellite Communications Network Around the Moon](https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/) — broadbandbreakfast.com · 12-30 23:06
