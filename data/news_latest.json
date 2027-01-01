@@ -1,20 +1,87 @@
 {
- "generated_at": "2027-01-01T06:49:39+00:00",
- "count_48h": 35,
- "new_this_run": 1,
+ "generated_at": "2027-01-01T19:49:34+00:00",
+ "count_48h": 26,
+ "new_this_run": 6,
  "items": [
   {
-   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "title": "Starcloud receives FCC approval to deploy 88,000 AI data centre satellites",
+   "url": "https://driveteslacanada.ca/news/fcc-starcloud-orbital-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=fcc-starcloud-orbital-data-centers",
    "domains": [
-    "nasa.gov"
+    "driveteslacanada.ca"
    ],
-   "published": "2026-12-30T19:21+00:00",
+   "published": "2027-01-01T18:19+00:00",
+   "topics": [
+    "정부·규제",
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "published": "2027-01-01T16:01+00:00",
+   "topics": [
+    "AI·xAI",
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+   "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+   "domains": [
+    "space.com"
+   ],
+   "published": "2027-01-01T16:00+00:00",
+   "topics": [
+    "발사·Starship"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "SpaceX unveils plans to sling satellites at the Moon",
+   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
+   "domains": [
+    "theregister.com"
+   ],
+   "published": "2027-01-01T15:23+00:00",
    "topics": [
     "기타"
    ],
-   "official": true,
-   "score": 3
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "published": "2027-01-01T14:58+00:00",
+   "topics": [
+    "AI·xAI"
+   ],
+   "official": false,
+   "score": 1
+  },
+  {
+   "title": "Top 5 of 2026: Reentry",
+   "url": "https://payloadspace.com/2026-top-5-reentry/",
+   "domains": [
+    "payloadspace.com"
+   ],
+   "published": "2027-01-01T13:30+00:00",
+   "topics": [
+    "기타"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022",
@@ -276,191 +343,6 @@
    "published": "2026-12-30T20:45+00:00",
    "topics": [
     "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "domains": [
-    "nytimes.com"
-   ],
-   "published": "2026-12-30T18:09+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "published": "2026-12-30T17:35+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets",
-   "url": "https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports",
-   "domains": [
-    "circleid.com"
-   ],
-   "published": "2026-12-30T16:18+00:00",
-   "topics": [
-    "Starlink·통신",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-   "domains": [
-    "electrek.co"
-   ],
-   "published": "2026-12-30T16:08+00:00",
-   "topics": [
-    "AI·xAI",
-    "테슬라·머스크"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-30T16:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Universal Service Faced Another Legal Challenge in 2026",
-   "url": "https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-30T15:30+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Wants to Build a Satellite Network Around the Moon",
-   "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
-   "domains": [
-    "gizmodo.com"
-   ],
-   "published": "2026-12-30T14:44+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable",
-   "url": "https://www.gadgetreview.com/starlink-dish-hacked-by-two-students-through-an-ordinary-ethernet-cable",
-   "domains": [
-    "gadgetreview.com"
-   ],
-   "published": "2026-12-30T14:20+00:00",
-   "topics": [
-    "Starlink·통신"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Wants to Build 605-Satellite Communications Network Around the Moon",
-   "url": "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-30T14:06+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-   "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
-   "domains": [
-    "space.com"
-   ],
-   "published": "2026-12-30T14:00+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "SpaceX Lunarlink would dwarf NASA and ESA’s Moon networks",
-   "url": "https://spaceq.ca/spacex-lunarlink-fcc-moon-satellites-itu/",
-   "domains": [
-    "spaceq.ca"
-   ],
-   "published": "2026-12-30T12:06+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
-   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
-   "domains": [
-    "crunchbase.com"
-   ],
-   "published": "2026-12-30T12:00+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
-   "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
-   "domains": [
-    "datacenterdynamics.com"
-   ],
-   "published": "2026-12-30T08:00+00:00",
-   "topics": [
-    "정부·규제"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
-   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
-   "domains": [
-    "europeanspaceflight.com"
-   ],
-   "published": "2026-12-30T07:29+00:00",
-   "topics": [
-    "국방"
    ],
    "official": false,
    "score": 1

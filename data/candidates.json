@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T06:49:39+00:00",
+ "generated_at": "2027-01-01T19:49:34+00:00",
  "signals": {
   "candidates_passed": 1,
-  "candidates_seen_30d": 481,
+  "candidates_seen_30d": 488,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -29,10 +29,10 @@
    "robots": "허용",
    "feed": "https://9to5mac.com/feed/",
    "has_dates": true,
-   "items_7d": 81,
+   "items_7d": 80,
    "kw_ratio": 0.01,
    "verdict": "기계 시험 통과(본문·신뢰도는 봇이 확인)",
-   "score": 2135.28
+   "score": 2109.24
   },
   {
    "domain": "9to5toys.com",
@@ -86,10 +86,10 @@
    "robots": "허용",
    "feed": "https://dronedj.com/feed/",
    "has_dates": true,
-   "items_7d": 11,
+   "items_7d": 10,
    "kw_ratio": 0.0,
    "verdict": "부분(SpaceX 글 없음)",
-   "score": 223.2
+   "score": 204.6
   },
   {
    "domain": "future-advertising.com",
@@ -99,8 +99,8 @@
    ],
    "sample": "https://go.future-advertising.com/Spacecom-Media-Kit.html",
    "titles": [
-    "Travel through cosmic time with the best astronomy images of 2026",
-    "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyo"
+    "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+    "Travel through cosmic time with the best astronomy images of 2026"
    ],
    "robots": "허용",
    "feed": "https://futureplc.com/feed/",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 7
+   "spacex_items": 10
   },
   {
    "name": "Federal Register SpaceX",
@@ -365,7 +365,7 @@
    "name": "Broadband Breakfast",
    "result": "성공",
    "items": 15,
-   "spacex_items": 7
+   "spacex_items": 5
   },
   {
    "name": "Light Reading",
@@ -419,7 +419,7 @@
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 4
+   "spacex_items": 1
   },
   {
    "name": "Tesla Oracle",
@@ -437,7 +437,7 @@
    "name": "The Decoder",
    "result": "성공",
    "items": 10,
-   "spacex_items": 1
+   "spacex_items": 2
   },
   {
    "name": "Data Center Dynamics",
@@ -471,9 +471,9 @@
   }
  ],
  "blocked_cited": {
-  "x.com": 50,
-  "twitter.com": 43,
-  "t.co": 15,
+  "x.com": 49,
+  "twitter.com": 44,
+  "t.co": 16,
   "reddit.com": 12,
   "google.com": 6,
   "bloomberg.com": 5,
@@ -483,7 +483,7 @@
   "sec.gov": 3
  },
  "stats": {
-  "requests": 172,
+  "requests": 171,
   "blocked_skipped": 0,
   "robots_denied": 3,
   "errors": 11,
