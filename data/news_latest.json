@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T23:34:03+00:00",
- "count_48h": 34,
- "new_this_run": 11,
+ "generated_at": "2027-01-01T06:49:39+00:00",
+ "count_48h": 35,
+ "new_this_run": 1,
  "items": [
   {
    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
@@ -15,6 +15,19 @@
    ],
    "official": true,
    "score": 3
+  },
+  {
+   "title": "Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022",
+   "url": "https://driveteslacanada.ca/news/tesla-stock-2026-annual-decline/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-stock-2026-annual-decline",
+   "domains": [
+    "driveteslacanada.ca"
+   ],
+   "published": "2027-01-01T00:08+00:00",
+   "topics": [
+    "테슬라·머스크"
+   ],
+   "official": false,
+   "score": 1
   },
   {
    "title": "SpaceX Wraps Up 2026 With 136 Falcon Missions and Five Starship Flights",

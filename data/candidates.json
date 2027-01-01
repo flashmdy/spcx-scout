@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T23:34:03+00:00",
+ "generated_at": "2027-01-01T06:49:39+00:00",
  "signals": {
   "candidates_passed": 1,
-  "candidates_seen_30d": 486,
+  "candidates_seen_30d": 481,
   "feeds_failing_3x": [
    "DoD Contracts",
    "GDELT SpaceX",
@@ -112,7 +112,7 @@
   },
   {
    "domain": "whatsapp.com",
-   "citations": 169,
+   "citations": 167,
    "cited_by": [
     "Space Intel Report",
     "Tesla Oracle"
@@ -128,11 +128,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 16.9
+   "score": 16.7
   },
   {
    "domain": "addtoany.com",
-   "citations": 127,
+   "citations": 131,
    "cited_by": [
     "Advanced Television",
     "Data Center Dynamics",
@@ -149,11 +149,11 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 12.7
+   "score": 13.1
   },
   {
    "domain": "domguzman.com",
-   "citations": 96,
+   "citations": 98,
    "cited_by": [
     "Crunchbase News"
    ],
@@ -168,7 +168,7 @@
    "items_7d": 0,
    "kw_ratio": 0.0,
    "verdict": "부분(피드 없음)",
-   "score": 9.6
+   "score": 9.8
   },
   {
    "domain": "twitch.tv",
@@ -239,7 +239,7 @@
    "name": "Space.com",
    "result": "성공",
    "items": 50,
-   "spacex_items": 9
+   "spacex_items": 8
   },
   {
    "name": "Advanced Television",
@@ -251,7 +251,7 @@
    "name": "Hacker News SpaceX",
    "result": "성공",
    "items": 50,
-   "spacex_items": 8
+   "spacex_items": 7
   },
   {
    "name": "Federal Register SpaceX",
@@ -412,14 +412,14 @@
   {
    "name": "The War Zone",
    "result": "성공",
-   "items": 21,
+   "items": 20,
    "spacex_items": 1
   },
   {
    "name": "Drive Tesla Canada",
    "result": "성공",
    "items": 10,
-   "spacex_items": 3
+   "spacex_items": 4
   },
   {
    "name": "Tesla Oracle",
@@ -467,20 +467,20 @@
    "name": "Hacker News Starlink",
    "result": "성공",
    "items": 50,
-   "spacex_items": 19
+   "spacex_items": 22
   }
  ],
  "blocked_cited": {
-  "x.com": 51,
+  "x.com": 50,
   "twitter.com": 43,
   "t.co": 15,
   "reddit.com": 12,
   "google.com": 6,
   "bloomberg.com": 5,
   "cnbc.com": 4,
+  "arstechnica.com": 4,
   "reuters.com": 4,
-  "sec.gov": 3,
-  "arstechnica.com": 3
+  "sec.gov": 3
  },
  "stats": {
   "requests": 172,

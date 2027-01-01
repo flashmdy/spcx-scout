@@ -1,6 +1,6 @@
 # SPCX 뉴스 모음 — 최근 48시간
 
-갱신: 2027-01-01 08:34 (한국 시간) · 글 34건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
+갱신: 2027-01-01 15:49 (한국 시간) · 글 35건 · 교차 확인 = 같은 소식을 낸 사이트 수 · 🏛 = 정부·공식 출처
 
 ## 정부·규제 (6)
 
@@ -40,8 +40,9 @@
 - [Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through](https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/) — europeanspaceflight.com · 12-31 15:00
 - [Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond](https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond) — space.com · 12-31 01:00
 
-## 테슬라·머스크 (2)
+## 테슬라·머스크 (3)
 
+- [Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022](https://driveteslacanada.ca/news/tesla-stock-2026-annual-decline/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-stock-2026-annual-decline) — driveteslacanada.ca · 01-01 09:08
 - [Tesla Recaps 2026 With Cybercab, Robotaxi, FSD and Optimus Milestones](https://driveteslacanada.ca/news/tesla-2026-year-in-review/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-2026-year-in-review) — driveteslacanada.ca · 01-01 06:45
 - [Tesla signs long-term Anthropic deal after data dispute, Musk says](https://driveteslacanada.ca/news/tesla-anthropic-long-term-agreement-musk/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-anthropic-long-term-agreement-musk) — driveteslacanada.ca · 12-31 22:55
 
