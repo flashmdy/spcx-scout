@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T19:49:34+00:00",
- "count_48h": 26,
- "new_this_run": 6,
+ "generated_at": "2027-01-02T06:05:42+00:00",
+ "count_48h": 21,
+ "new_this_run": 0,
  "items": [
   {
    "title": "Starcloud receives FCC approval to deploy 88,000 AI data centre satellites",
@@ -278,71 +278,6 @@
    "published": "2026-12-31T11:00+00:00",
    "topics": [
     "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
-   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
-   "domains": [
-    "europeanspaceflight.com"
-   ],
-   "published": "2026-12-31T06:00+00:00",
-   "topics": [
-    "발사·Starship"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "For 2027: Workforce Training, Bankruptcy Bargains and the Copper-Fiber Transition",
-   "url": "https://broadbandbreakfast.com/for-2027-workforce-training-bankruptcy-bargains-and-the-copper-fiber-transition/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-30T23:52+00:00",
-   "topics": [
-    "기타"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Pentagon report lays out Chinese advancements in military aircraft and space systems",
-   "url": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/",
-   "domains": [
-    "defensescoop.com"
-   ],
-   "published": "2026-12-30T23:26+00:00",
-   "topics": [
-    "국방"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "The NYT on SpaceX Distilling Claude to Train Grok on Programming Tasks",
-   "url": "https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude",
-   "domains": [
-    "daringfireball.net"
-   ],
-   "published": "2026-12-30T22:43+00:00",
-   "topics": [
-    "AI·xAI"
-   ],
-   "official": false,
-   "score": 1
-  },
-  {
-   "title": "Democrats’ Promises to Get Tough on Data Centers Face a Big Test in Booming Texas",
-   "url": "https://broadbandbreakfast.com/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas/",
-   "domains": [
-    "broadbandbreakfast.com"
-   ],
-   "published": "2026-12-30T20:45+00:00",
-   "topics": [
-    "AI·xAI"
    ],
    "official": false,
    "score": 1
